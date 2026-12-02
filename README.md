@@ -10,7 +10,7 @@
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/stargazers"><img src="https://img.shields.io/github/stars/farewellIamLoser/awesome-graph-security?style=flat&color=yellow" alt="Stars"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/commits/main"><img src="https://img.shields.io/github/last-commit/farewellIamLoser/awesome-graph-security?style=flat" alt="Last commit"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat" alt="PRs welcome"></a>
-    <img src="https://img.shields.io/badge/papers-46-blue?style=flat" alt="Papers">
+    <img src="https://img.shields.io/badge/papers-49-blue?style=flat" alt="Papers">
   </p>
 </div>
 
@@ -44,6 +44,7 @@
 <details open>
 <summary><h3 id="update-log">📢 Update Log (Beijing Time, UTC+8)</h3></summary>
 
+- 2026-12-03 04:33 · Added S&amp;P 2026 (3 papers)
 - 2026-12-03 04:30 · Added ICLR 2025 (13 papers)
 - 2026-12-03 04:26 · Added NDSS 2026 (3 papers)
 - 2026-12-03 04:21 · Added CCS 2025 (6 papers)
@@ -95,7 +96,7 @@
 |  | IJCAI — <sub>International Joint Conference on Artificial Intelligence</sub> | — | — | — |
 | NLP | ACL — <sub>Annual Meeting of the Association for Computational Linguistics</sub> | — | — | — |
 |  | EMNLP — <sub>Conference on Empirical Methods in Natural Language Processing</sub> | — | — | — |
-| Security &amp; Privacy | S&amp;P — <sub>IEEE Symposium on Security and Privacy</sub> | 1 | — | — |
+| Security &amp; Privacy | S&amp;P — <sub>IEEE Symposium on Security and Privacy</sub> | 1 | 3 | — |
 |  | USENIX Sec — <sub>USENIX Security Symposium</sub> | 3 | — | — |
 |  | CCS — <sub>ACM SIGSAC Conference on Computer and Communications Security</sub> | 6 | — | — |
 |  | NDSS — <sub>Network and Distributed System Security Symposium</sub> | 1 | 3 | — |
@@ -103,7 +104,7 @@
 | Databases | SIGMOD — <sub>ACM SIGMOD International Conference on Management of Data</sub> | — | — | — |
 |  | VLDB — <sub>Proceedings of the VLDB Endowment (PVLDB)</sub> | — | — | — |
 |  | ICDE — <sub>IEEE International Conference on Data Engineering</sub> | — | — | — |
-| **Total** | **46** | 43 | 3 | 0 |
+| **Total** | **49** | 43 | 6 | 0 |
 
 `—` = not yet included or not yet announced; `0` = checked, no matching papers.
 
@@ -112,10 +113,11 @@
 
 
 <details open>
-<summary><h2 id="adv-attack">⚔️ Adversarial Attacks (Evasion &amp; Poisoning) (4)</h2></summary>
+<summary><h2 id="adv-attack">⚔️ Adversarial Attacks (Evasion &amp; Poisoning) (5)</h2></summary>
 
 | **Pub.** | **Title** | **Key Idea** | **Links** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
+| S&amp;P<br><sup>2026</sup> | A Context Is Worth a Thousand Lies: Evading Intrusion Detectors via Intelligent Context Distortion `Contorter` <br> <sup><sub>*Magdy Nasr, Vansh Rastogi, Azadeh Tabiban*</sub></sup> | Contorter selects benign same-type nodes with similar learned contexts and replicates their edges around malicious nodes to shift embeddings and evade provenance-graph detectors. | [Paper](https://doi.org/10.1109/sp63933.2026.00202)\|[Code](https://github.com/focusResearchLab/Contorter) |
 | ICLR<br><sup>2025</sup> | GOttack: Universal Adversarial Attacks on Graph Neural Networks via Graph Orbits Learning `GOttack` <br> <sup><sub>*Zulfikar Alom, Tran Gia Bao Ngo, Murat Kantarcioglu, Cuneyt Akcora*</sub></sup> | GOttack exploits graph-orbit topology to select subtle structural modifications that cause GNNs to misclassify target nodes. | [Paper](https://openreview.net/forum?id=YbURbViE7l)\|[Code](https://github.com/cakcora/GOttack) |
 | KDD<br><sup>2025</sup> | Prompt as a Double-Edged Sword: A Dynamic Equilibrium Gradient-Assigned Attack against Graph Prompt Learning `MetaGpro` <br> <sup><sub>*Ju Jia, Jingxuan Yu, Di Wu, Cong Wu, Hengjie Zhu, Lina Wang*</sub></sup> | Uses a surrogate graph-prompt learner with over-robust contrastive training and dynamically reweights topology-perturbation gradients toward nodes near misclassification. | [Paper](https://doi.org/10.1145/3711896.3737091) |
 | KDD<br><sup>2025</sup> | Revisiting Graph Adversarial Attack: A Perspective of Budget Optimization `BRAF` <br> <sup><sub>*Xiangchao Wen, Zhen Liu, Yuxin You*</sub></sup> | Filters ineffective perturbations from existing graph evasion and poisoning attacks to reduce the attack budget without retaining redundant graph edits. | [Paper](https://doi.org/10.1145/3711896.3737107)\|[Code](https://github.com/Xiangchao-Wen/Filter-Graph-Attack) |
@@ -128,10 +130,11 @@
 
 
 <details open>
-<summary><h2 id="robustness">🛡️ Adversarial Robustness &amp; Defenses (6)</h2></summary>
+<summary><h2 id="robustness">🛡️ Adversarial Robustness &amp; Defenses (7)</h2></summary>
 
 | **Pub.** | **Title** | **Key Idea** | **Links** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
+| S&amp;P<br><sup>2026</sup> | Are LLM-Enhanced Graph Neural Networks Robust Against Poisoning Attacks? <br> <sup><sub>*Yuhang Ma, Jie Wang, Zheng Yan*</sub></sup> | The framework varies language-model feature enhancers and GNN backbones under structural and character-, word-, and sentence-level poisoning to measure robustness and its causes. | [Paper](https://doi.org/10.1109/sp63933.2026.00212)\|[arXiv](https://arxiv.org/abs/2603.26105)\|[Code](https://github.com/CyberAlSec/LLMEGNNRP) |
 | ICLR<br><sup>2025</sup> | GPromptShield: Elevating Resilience in Graph Prompt Tuning Against Adversarial Attacks `GPromptShield` <br> <sup><sub>*Shuhan Song, Ping Li, Ming Dun, Maolei Huang, Huawei Cao, Xiaochun Ye*</sub></sup> | GPromptShield combines hybrid feature-space defense prompts with robust tuning that suppresses unreliable downstream graph information and amplifies valid signals. | [Paper](https://openreview.net/forum?id=yCN4yI6zhH)\|[arXiv](https://arxiv.org/abs/2611.20621)\|[Code](https://github.com/GTLSysGraph/GPromptShield) |
 | ICLR<br><sup>2025</sup> | Towards Generalization Bounds of GCNs for Adversarially Robust Node Classification <br> <sup><sub>*Wen Wen, Han Li, Tieliang Gong, Hong Chen*</sub></sup> | Adversarial transductive Rademacher bounds connect GCN generalization under norm-bounded feature perturbations to feature dimension, graph normalization and weight regularization. | [Paper](https://openreview.net/forum?id=cp3aW7C5tD) |
 | KDD<br><sup>2025</sup> | Can Large Language Models Improve the Adversarial Robustness of Graph Neural Networks? `LLM4RGNN` <br> <sup><sub>*Zhongjian Zhang, Xiao Wang, Huichi Zhou, Yue Yu, Mengmei Zhang, Cheng Yang, et al.*</sub></sup> | Distills GPT-4 reasoning into a local LLM to detect malicious edges and uses a language-model edge predictor to restore missing edges before GNN inference. | [Paper](https://doi.org/10.1145/3690624.3709256)\|[arXiv](https://arxiv.org/abs/2408.08685)\|[Code](https://github.com/zhongjian-zhang/LLM4RGNN) |
@@ -266,9 +269,11 @@
 
 
 <details open>
-<summary><h2 id="kg-rag">🕸️ Knowledge Graph &amp; Graph RAG Security (0)</h2></summary>
+<summary><h2 id="kg-rag">🕸️ Knowledge Graph &amp; Graph RAG Security (1)</h2></summary>
 
-_No papers yet._
+| **Pub.** | **Title** | **Key Idea** | **Links** |
+| :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
+| S&amp;P<br><sup>2026</sup> | GraphRAG Under Fire `GRAGPoison` <br> <sup><sub>*Jiacheng Liang, Yuhui Wang, Changjiang Li, Tanqiu Jiang, Rongyi Zhu, Neil Gong, et al.*</sub></sup> | GRAGPoison targets relations shared across queries, injecting and reinforcing false knowledge-graph relations through coherent poisoned narratives to corrupt multiple GraphRAG answers. | [Paper](https://doi.org/10.1109/sp63933.2026.00070)\|[arXiv](https://arxiv.org/abs/2501.14050)\|[Code](https://github.com/JACKPURCELL/GraphRAG_Under_Fire) |
 
 </details>
 

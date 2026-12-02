@@ -1,0 +1,70 @@
+{
+  "venue": "SP",
+  "year": 2026,
+  "edition": "47th IEEE Symposium on Security and Privacy (S&P 2026), San Francisco",
+  "checked_on": "2026-12-02",
+  "sources": [
+    "https://sp2026.ieee-security.org/accepted-papers.html",
+    "https://sp2026.ieee-security.org/program.html",
+    "https://api.crossref.org/works?filter=prefix%3A10.1109%2Cfrom-pub-date%3A2026-01-01%2Cuntil-pub-date%3A2026-12-31&query.container-title=2026+IEEE+Symposium+on+Security+and+Privacy+%28SP%29&rows=1000",
+    "https://api.crossref.org/works/10.1109/SP63933.2026.00070",
+    "https://api.crossref.org/works/10.1109/SP63933.2026.00202",
+    "https://api.crossref.org/works/10.1109/SP63933.2026.00212"
+  ],
+  "notes": "Enumerated 254 main-conference papers: 118 in Cycle 1, 135 in Cycle 2, and one explicitly listed 2025-cycle rollover; the program contains the same 254 titles. Reconciled all papers one-to-one with 262 exact-container IEEE Crossref records after excluding eight front-matter records. Screened all titles and 203 available cached abstracts; 65 keyword candidates plus 35 manual topic checks were abstract-reviewed. OpenAlex rate limiting left 51 non-candidate titles without cached abstracts; coverage gaps are explicit in the log/cache. Included Contorter because it attacks learned provenance-graph detectors themselves, unlike graph-based IDS/fraud detection tools. Titles/capitalization and author order use publisher-deposited proceedings records; GraphRAG's final author order differs from the accepted-list/arXiv metadata and agrees with the arXiv v4 paper HTML. arXiv export API title search returned HTTP 429; stopped and verified two exact-title public arXiv pages instead; no matching Contorter arXiv version found. All three code links are paper-linked and returned HTTP 200. No dagger cases. See work/logs/SP-2026.md for decisions, source limitations and validation.",
+  "papers": [
+    {
+      "title": "A Context Is Worth a Thousand Lies: Evading Intrusion Detectors via Intelligent Context Distortion",
+      "authors": [
+        "Magdy Nasr",
+        "Vansh Rastogi",
+        "Azadeh Tabiban"
+      ],
+      "status": "official",
+      "topic": "adv-attack",
+      "tag": "Contorter",
+      "idea_en": "Contorter selects benign same-type nodes with similar learned contexts and replicates their edges around malicious nodes to shift embeddings and evade provenance-graph detectors.",
+      "idea_zh": "Contorter 选择同类型且学习上下文相似的良性节点，将其边复制到恶意节点周围以改变嵌入，从而逃避溯源图检测器。",
+      "code": "https://github.com/focusResearchLab/Contorter",
+      "paper": "https://doi.org/10.1109/sp63933.2026.00202",
+      "evidence": "https://sp2026.ieee-security.org/accepted-papers.html"
+    },
+    {
+      "title": "Are LLM-Enhanced Graph Neural Networks Robust Against Poisoning Attacks?",
+      "authors": [
+        "Yuhang Ma",
+        "Jie Wang",
+        "Zheng Yan"
+      ],
+      "status": "official",
+      "topic": "robustness",
+      "idea_en": "The framework varies language-model feature enhancers and GNN backbones under structural and character-, word-, and sentence-level poisoning to measure robustness and its causes.",
+      "idea_zh": "该框架组合不同语言模型特征增强器与 GNN 骨干，在结构及字符、词、句子级投毒下评估鲁棒性并分析其成因。",
+      "arxiv": "https://arxiv.org/abs/2603.26105",
+      "code": "https://github.com/CyberAlSec/LLMEGNNRP",
+      "paper": "https://doi.org/10.1109/sp63933.2026.00212",
+      "evidence": "https://sp2026.ieee-security.org/accepted-papers.html"
+    },
+    {
+      "title": "GraphRAG Under Fire",
+      "authors": [
+        "Jiacheng Liang",
+        "Yuhui Wang",
+        "Changjiang Li",
+        "Tanqiu Jiang",
+        "Rongyi Zhu",
+        "Neil Gong",
+        "Ting Wang"
+      ],
+      "status": "official",
+      "topic": "kg-rag",
+      "tag": "GRAGPoison",
+      "idea_en": "GRAGPoison targets relations shared across queries, injecting and reinforcing false knowledge-graph relations through coherent poisoned narratives to corrupt multiple GraphRAG answers.",
+      "idea_zh": "GRAGPoison 针对多个查询共享的关系，通过连贯的投毒叙事注入并强化虚假知识图谱关系，同时误导多个 GraphRAG 回答。",
+      "arxiv": "https://arxiv.org/abs/2501.14050",
+      "code": "https://github.com/JACKPURCELL/GraphRAG_Under_Fire",
+      "paper": "https://doi.org/10.1109/sp63933.2026.00070",
+      "evidence": "https://sp2026.ieee-security.org/accepted-papers.html"
+    }
+  ]
+}

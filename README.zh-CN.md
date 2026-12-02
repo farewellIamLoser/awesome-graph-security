@@ -11,7 +11,7 @@
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/stargazers"><img src="https://img.shields.io/github/stars/farewellIamLoser/awesome-graph-security?style=flat&color=yellow" alt="Stars"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/commits/main"><img src="https://img.shields.io/github/last-commit/farewellIamLoser/awesome-graph-security?style=flat" alt="Last commit"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat" alt="PRs welcome"></a>
-    <img src="https://img.shields.io/badge/papers-46-blue?style=flat" alt="Papers">
+    <img src="https://img.shields.io/badge/papers-49-blue?style=flat" alt="Papers">
   </p>
 </div>
 
@@ -45,6 +45,7 @@
 <details open>
 <summary><h3 id="update-log">📢 更新日志（北京时间）</h3></summary>
 
+- 2026-12-03 04:33 · 新增 S&amp;P 2026（3 篇）
 - 2026-12-03 04:30 · 新增 ICLR 2025（13 篇）
 - 2026-12-03 04:26 · 新增 NDSS 2026（3 篇）
 - 2026-12-03 04:21 · 新增 CCS 2025（6 篇）
@@ -96,7 +97,7 @@
 |  | IJCAI — <sub>International Joint Conference on Artificial Intelligence</sub> | — | — | — |
 | 自然语言处理 | ACL — <sub>Annual Meeting of the Association for Computational Linguistics</sub> | — | — | — |
 |  | EMNLP — <sub>Conference on Empirical Methods in Natural Language Processing</sub> | — | — | — |
-| 安全与隐私 | S&amp;P — <sub>IEEE Symposium on Security and Privacy</sub> | 1 | — | — |
+| 安全与隐私 | S&amp;P — <sub>IEEE Symposium on Security and Privacy</sub> | 1 | 3 | — |
 |  | USENIX Sec — <sub>USENIX Security Symposium</sub> | 3 | — | — |
 |  | CCS — <sub>ACM SIGSAC Conference on Computer and Communications Security</sub> | 6 | — | — |
 |  | NDSS — <sub>Network and Distributed System Security Symposium</sub> | 1 | 3 | — |
@@ -104,7 +105,7 @@
 | 数据库 | SIGMOD — <sub>ACM SIGMOD International Conference on Management of Data</sub> | — | — | — |
 |  | VLDB — <sub>Proceedings of the VLDB Endowment (PVLDB)</sub> | — | — | — |
 |  | ICDE — <sub>IEEE International Conference on Data Engineering</sub> | — | — | — |
-| **合计** | **46** | 43 | 3 | 0 |
+| **合计** | **49** | 43 | 6 | 0 |
 
 `—` = 尚未收录或尚未公布；`0` = 已核查，无相关论文。
 
@@ -113,10 +114,11 @@
 
 
 <details open>
-<summary><h2 id="adv-attack">⚔️ 对抗攻击（逃逸与投毒） (4)</h2></summary>
+<summary><h2 id="adv-attack">⚔️ 对抗攻击（逃逸与投毒） (5)</h2></summary>
 
 | **发表** | **标题** | **核心思路** | **链接** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
+| S&amp;P<br><sup>2026</sup> | A Context Is Worth a Thousand Lies: Evading Intrusion Detectors via Intelligent Context Distortion `Contorter` <br> <sup><sub>*Magdy Nasr, Vansh Rastogi, Azadeh Tabiban*</sub></sup> | Contorter 选择同类型且学习上下文相似的良性节点，将其边复制到恶意节点周围以改变嵌入，从而逃避溯源图检测器。 | [论文](https://doi.org/10.1109/sp63933.2026.00202)\|[代码](https://github.com/focusResearchLab/Contorter) |
 | ICLR<br><sup>2025</sup> | GOttack: Universal Adversarial Attacks on Graph Neural Networks via Graph Orbits Learning `GOttack` <br> <sup><sub>*Zulfikar Alom, Tran Gia Bao Ngo, Murat Kantarcioglu, Cuneyt Akcora*</sub></sup> | GOttack 利用图轨道拓扑选择隐蔽的结构修改，使 GNN 错分目标节点。 | [论文](https://openreview.net/forum?id=YbURbViE7l)\|[代码](https://github.com/cakcora/GOttack) |
 | KDD<br><sup>2025</sup> | Prompt as a Double-Edged Sword: A Dynamic Equilibrium Gradient-Assigned Attack against Graph Prompt Learning `MetaGpro` <br> <sup><sub>*Ju Jia, Jingxuan Yu, Di Wu, Cong Wu, Hengjie Zhu, Lina Wang*</sub></sup> | MetaGpro 对代理图提示模型采用过鲁棒对比训练，并动态调整拓扑扰动梯度权重，重点攻击接近误分类区域的节点。 | [论文](https://doi.org/10.1145/3711896.3737091) |
 | KDD<br><sup>2025</sup> | Revisiting Graph Adversarial Attack: A Perspective of Budget Optimization `BRAF` <br> <sup><sub>*Xiangchao Wen, Zhen Liu, Yuxin You*</sub></sup> | BRAF 从已有图逃逸攻击和投毒攻击中筛除无效扰动，去掉冗余图修改以减少攻击预算。 | [论文](https://doi.org/10.1145/3711896.3737107)\|[代码](https://github.com/Xiangchao-Wen/Filter-Graph-Attack) |
@@ -129,10 +131,11 @@
 
 
 <details open>
-<summary><h2 id="robustness">🛡️ 对抗鲁棒性与防御 (6)</h2></summary>
+<summary><h2 id="robustness">🛡️ 对抗鲁棒性与防御 (7)</h2></summary>
 
 | **发表** | **标题** | **核心思路** | **链接** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
+| S&amp;P<br><sup>2026</sup> | Are LLM-Enhanced Graph Neural Networks Robust Against Poisoning Attacks? <br> <sup><sub>*Yuhang Ma, Jie Wang, Zheng Yan*</sub></sup> | 该框架组合不同语言模型特征增强器与 GNN 骨干，在结构及字符、词、句子级投毒下评估鲁棒性并分析其成因。 | [论文](https://doi.org/10.1109/sp63933.2026.00212)\|[arXiv](https://arxiv.org/abs/2603.26105)\|[代码](https://github.com/CyberAlSec/LLMEGNNRP) |
 | ICLR<br><sup>2025</sup> | GPromptShield: Elevating Resilience in Graph Prompt Tuning Against Adversarial Attacks `GPromptShield` <br> <sup><sub>*Shuhan Song, Ping Li, Ming Dun, Maolei Huang, Huawei Cao, Xiaochun Ye*</sub></sup> | GPromptShield 结合特征空间中的混合防御提示与鲁棒调优，抑制下游图中的不可靠信息并增强有效信号。 | [论文](https://openreview.net/forum?id=yCN4yI6zhH)\|[arXiv](https://arxiv.org/abs/2611.20621)\|[代码](https://github.com/GTLSysGraph/GPromptShield) |
 | ICLR<br><sup>2025</sup> | Towards Generalization Bounds of GCNs for Adversarially Robust Node Classification <br> <sup><sub>*Wen Wen, Han Li, Tieliang Gong, Hong Chen*</sub></sup> | 对抗传导 Rademacher 界将 GCN 在范数有界特征扰动下的泛化误差与特征维度、图归一化及权重正则化联系起来。 | [论文](https://openreview.net/forum?id=cp3aW7C5tD) |
 | KDD<br><sup>2025</sup> | Can Large Language Models Improve the Adversarial Robustness of Graph Neural Networks? `LLM4RGNN` <br> <sup><sub>*Zhongjian Zhang, Xiao Wang, Huichi Zhou, Yue Yu, Mengmei Zhang, Cheng Yang, et al.*</sub></sup> | LLM4RGNN 将 GPT-4 推理能力蒸馏到本地大模型以识别恶意边，并用语言模型边预测器补回重要缺失边来修复图结构。 | [论文](https://doi.org/10.1145/3690624.3709256)\|[arXiv](https://arxiv.org/abs/2408.08685)\|[代码](https://github.com/zhongjian-zhang/LLM4RGNN) |
@@ -267,9 +270,11 @@
 
 
 <details open>
-<summary><h2 id="kg-rag">🕸️ 知识图谱与 Graph RAG 安全 (0)</h2></summary>
+<summary><h2 id="kg-rag">🕸️ 知识图谱与 Graph RAG 安全 (1)</h2></summary>
 
-_暂无论文。_
+| **发表** | **标题** | **核心思路** | **链接** |
+| :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
+| S&amp;P<br><sup>2026</sup> | GraphRAG Under Fire `GRAGPoison` <br> <sup><sub>*Jiacheng Liang, Yuhui Wang, Changjiang Li, Tanqiu Jiang, Rongyi Zhu, Neil Gong, et al.*</sub></sup> | GRAGPoison 针对多个查询共享的关系，通过连贯的投毒叙事注入并强化虚假知识图谱关系，同时误导多个 GraphRAG 回答。 | [论文](https://doi.org/10.1109/sp63933.2026.00070)\|[arXiv](https://arxiv.org/abs/2501.14050)\|[代码](https://github.com/JACKPURCELL/GraphRAG_Under_Fire) |
 
 </details>
 
