@@ -10,7 +10,7 @@
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/stargazers"><img src="https://img.shields.io/github/stars/farewellIamLoser/awesome-graph-security?style=flat&color=yellow" alt="Stars"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/commits/main"><img src="https://img.shields.io/github/last-commit/farewellIamLoser/awesome-graph-security?style=flat" alt="Last commit"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat" alt="PRs welcome"></a>
-    <img src="https://img.shields.io/badge/papers-21-blue?style=flat" alt="Papers">
+    <img src="https://img.shields.io/badge/papers-24-blue?style=flat" alt="Papers">
   </p>
 </div>
 
@@ -44,6 +44,7 @@
 <details open>
 <summary><h3 id="update-log">📢 Update Log (Beijing Time, UTC+8)</h3></summary>
 
+- 2026-12-03 04:16 · Added USENIX Sec 2025 (3 papers)
 - 2026-12-03 04:14 · Added KDD 2025 (19 papers)
 - 2026-12-03 04:13 · Added S&amp;P 2025 (1 paper)
 - 2026-12-03 04:06 · Added NDSS 2025 (1 paper)
@@ -92,14 +93,14 @@
 | NLP | ACL — <sub>Annual Meeting of the Association for Computational Linguistics</sub> | — | — | — |
 |  | EMNLP — <sub>Conference on Empirical Methods in Natural Language Processing</sub> | — | — | — |
 | Security &amp; Privacy | S&amp;P — <sub>IEEE Symposium on Security and Privacy</sub> | 1 | — | — |
-|  | USENIX Sec — <sub>USENIX Security Symposium</sub> | — | — | — |
+|  | USENIX Sec — <sub>USENIX Security Symposium</sub> | 3 | — | — |
 |  | CCS — <sub>ACM SIGSAC Conference on Computer and Communications Security</sub> | — | — | — |
 |  | NDSS — <sub>Network and Distributed System Security Symposium</sub> | 1 | — | — |
 |  | PoPETs — <sub>Proceedings on Privacy Enhancing Technologies</sub> | — | — | — |
 | Databases | SIGMOD — <sub>ACM SIGMOD International Conference on Management of Data</sub> | — | — | — |
 |  | VLDB — <sub>Proceedings of the VLDB Endowment (PVLDB)</sub> | — | — | — |
 |  | ICDE — <sub>IEEE International Conference on Data Engineering</sub> | — | — | — |
-| **Total** | **21** | 21 | 0 | 0 |
+| **Total** | **24** | 24 | 0 | 0 |
 
 `—` = not yet included or not yet announced; `0` = checked, no matching papers.
 
@@ -138,9 +139,11 @@
 
 
 <details open>
-<summary><h2 id="certified">📐 Certified Robustness (0)</h2></summary>
+<summary><h2 id="certified">📐 Certified Robustness (1)</h2></summary>
 
-_No papers yet._
+| **Pub.** | **Title** | **Key Idea** | **Links** |
+| :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
+| USENIX Sec<br><sup>2025</sup> | AGNNCert: Defending Graph Neural Networks against Arbitrary Perturbations with Deterministic Certification `AGNNCert` <br> <sup><sub>*Jiate Li, Binghui Wang*</sub></sup> | AGNNCert bounds changes in GNN subgraph votes to deterministically certify node and graph predictions against combined edge, node, and node-feature perturbations. | [Paper](https://www.usenix.org/conference/usenixsecurity25/presentation/li-jiate)\|[arXiv](https://arxiv.org/abs/2502.00765)\|[Code](https://github.com/JetRichardLee/AGNNCert) |
 
 </details>
 
@@ -190,7 +193,7 @@ _No papers yet._
 
 
 <details open>
-<summary><h2 id="private-learning">🔐 Differential Privacy, Federated &amp; Private Graph Analytics (8)</h2></summary>
+<summary><h2 id="private-learning">🔐 Differential Privacy, Federated &amp; Private Graph Analytics (10)</h2></summary>
 
 | **Pub.** | **Title** | **Key Idea** | **Links** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
@@ -202,6 +205,8 @@ _No papers yet._
 | KDD<br><sup>2025</sup> | GuardFGL: Similarity-driven Federated Graph Learning with Adversarial Robustness and Membership Privacy `GuardFGL` <br> <sup><sub>*Luying Zhong, Xuan Lai, Junjie Zhang, Zhiqin Huang, Zheyi Chen*</sub></sup> | Selects task-relevant graph edges and features and uses similarity-driven federated aggregation to resist polluted graphs and adversarial attacks while protecting membership privacy. | [Paper](https://doi.org/10.1145/3711896.3736994) |
 | KDD<br><sup>2025</sup> | PrivDPR: Synthetic Graph Publishing with Deep PageRank under Differential Privacy `PrivDPR` <br> <sup><sub>*Sen Zhang, Haibo Hu, Qingqing Ye, Jianliang Xu*</sub></sup> | Adds noise to a selected weight gradient in a deep PageRank model and uses weight normalization and depth to control sensitivity for node-DP synthetic graph release. | [Paper](https://doi.org/10.1145/3690624.3709334)\|[arXiv](https://arxiv.org/abs/2501.02354) |
 | S&amp;P<br><sup>2025</sup> | GRID: Protecting Training Graph from Link Stealing Attacks on GNN Models `GRID` <br> <sup><sub>*Jiadong Lou, Xu Yuan, Rui Zhang, Xingliang Yuan, Neil Zhenqiang Gong, Nian-Feng Tzeng*</sub></sup> | GRID perturbs prediction vectors of core nodes covering all links so adjacent nodes resemble indirect neighbors, hiding GNN training-graph links while preserving predicted labels. | [Paper](https://doi.org/10.1109/SP61157.2025.00059)\|[arXiv](https://arxiv.org/abs/2501.10985) |
+| USENIX Sec<br><sup>2025</sup> | Distributed Private Aggregation in Graph Neural Networks `DPA-GNN` <br> <sup><sub>*Huanhuan Jia, Yuanbo Zhao, Kai Dong, Zhen Ling, Ming Yang, Junzhou Luo, et al.*</sub></sup> | DPA-GNN uses secure multiparty computation for distributed neighborhood aggregation to provide node-level differential privacy without exposing private graph information. | [Paper](https://www.usenix.org/conference/usenixsecurity25/presentation/jia-huanhuan)\|[Code](https://zenodo.org/records/14710401) |
+| USENIX Sec<br><sup>2025</sup> | GraphAce: Secure Two-Party Graph Analysis Achieving Communication Efficiency `GraphAce` <br> <sup><sub>*Jiping Yu, Kun Chen, Yunyi Chen, Xiaoyu Fan, Xiaowei Zhu, Cheng Hong, et al.*</sub></sup> | GraphAce combines homomorphic encryption, secret sharing, and ChaosTable to compute jointly on private graphs while eliminating edge-related communication. | [Paper](https://www.usenix.org/conference/usenixsecurity25/presentation/yu-jiping)\|[Code](https://zenodo.org/records/14720419) |
 
 </details>
 
