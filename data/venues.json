@@ -1,0 +1,128 @@
+[
+  {
+    "key": "ICLR",
+    "chip": "ICLR",
+    "name": "International Conference on Learning Representations",
+    "area": "Machine Learning"
+  },
+  {
+    "key": "ICML",
+    "chip": "ICML",
+    "name": "International Conference on Machine Learning",
+    "area": "Machine Learning"
+  },
+  {
+    "key": "NeurIPS",
+    "chip": "NeurIPS",
+    "name": "Conference on Neural Information Processing Systems",
+    "area": "Machine Learning"
+  },
+  {
+    "key": "LoG",
+    "chip": "LoG",
+    "name": "Learning on Graphs Conference",
+    "area": "Machine Learning"
+  },
+  {
+    "key": "KDD",
+    "chip": "KDD",
+    "name": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
+    "area": "Data Mining & Web"
+  },
+  {
+    "key": "WWW",
+    "chip": "WWW",
+    "name": "The Web Conference",
+    "area": "Data Mining & Web"
+  },
+  {
+    "key": "CIKM",
+    "chip": "CIKM",
+    "name": "ACM International Conference on Information and Knowledge Management",
+    "area": "Data Mining & Web"
+  },
+  {
+    "key": "WSDM",
+    "chip": "WSDM",
+    "name": "ACM International Conference on Web Search and Data Mining",
+    "area": "Data Mining & Web"
+  },
+  {
+    "key": "ICDM",
+    "chip": "ICDM",
+    "name": "IEEE International Conference on Data Mining",
+    "area": "Data Mining & Web"
+  },
+  {
+    "key": "AAAI",
+    "chip": "AAAI",
+    "name": "AAAI Conference on Artificial Intelligence",
+    "area": "Artificial Intelligence"
+  },
+  {
+    "key": "IJCAI",
+    "chip": "IJCAI",
+    "name": "International Joint Conference on Artificial Intelligence",
+    "area": "Artificial Intelligence"
+  },
+  {
+    "key": "ACL",
+    "chip": "ACL",
+    "name": "Annual Meeting of the Association for Computational Linguistics",
+    "area": "NLP"
+  },
+  {
+    "key": "EMNLP",
+    "chip": "EMNLP",
+    "name": "Conference on Empirical Methods in Natural Language Processing",
+    "area": "NLP"
+  },
+  {
+    "key": "SP",
+    "chip": "S&P",
+    "name": "IEEE Symposium on Security and Privacy",
+    "area": "Security & Privacy"
+  },
+  {
+    "key": "USENIXSec",
+    "chip": "USENIX Sec",
+    "name": "USENIX Security Symposium",
+    "area": "Security & Privacy"
+  },
+  {
+    "key": "CCS",
+    "chip": "CCS",
+    "name": "ACM SIGSAC Conference on Computer and Communications Security",
+    "area": "Security & Privacy"
+  },
+  {
+    "key": "NDSS",
+    "chip": "NDSS",
+    "name": "Network and Distributed System Security Symposium",
+    "area": "Security & Privacy"
+  },
+  {
+    "key": "PoPETs",
+    "chip": "PoPETs",
+    "name": "Proceedings on Privacy Enhancing Technologies",
+    "area": "Security & Privacy"
+  },
+  {
+    "key": "SIGMOD",
+    "chip": "SIGMOD",
+    "name": "ACM SIGMOD International Conference on Management of Data",
+    "area": "Databases"
+  },
+  {
+    "key": "VLDB",
+    "chip": "VLDB",
+    "name": "Proceedings of the VLDB Endowment (PVLDB)",
+    "area": "Databases"
+  },
+  {
+    "key": "ICDE",
+    "chip": "ICDE",
+    "name": "IEEE International Conference on Data Engineering",
+    "area": "Databases"
+  }
+]
