@@ -10,7 +10,7 @@
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/stargazers"><img src="https://img.shields.io/github/stars/farewellIamLoser/awesome-graph-security?style=flat&color=yellow" alt="Stars"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/commits/main"><img src="https://img.shields.io/github/last-commit/farewellIamLoser/awesome-graph-security?style=flat" alt="Last commit"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat" alt="PRs welcome"></a>
-    <img src="https://img.shields.io/badge/papers-2-blue?style=flat" alt="Papers">
+    <img src="https://img.shields.io/badge/papers-21-blue?style=flat" alt="Papers">
   </p>
 </div>
 
@@ -44,6 +44,7 @@
 <details open>
 <summary><h3 id="update-log">📢 Update Log (Beijing Time, UTC+8)</h3></summary>
 
+- 2026-12-03 04:14 · Added KDD 2025 (19 papers)
 - 2026-12-03 04:13 · Added S&amp;P 2025 (1 paper)
 - 2026-12-03 04:06 · Added NDSS 2025 (1 paper)
 - 2026-12-03 04:05 · Initial release: data schema, generator scripts, bilingual README, CONTRIBUTING and CC0 license
@@ -81,7 +82,7 @@
 |  | ICML — <sub>International Conference on Machine Learning</sub> | — | — | — |
 |  | NeurIPS — <sub>Conference on Neural Information Processing Systems</sub> | — | — | — |
 |  | LoG — <sub>Learning on Graphs Conference</sub> | — | — | — |
-| Data Mining &amp; Web | KDD — <sub>ACM SIGKDD Conference on Knowledge Discovery and Data Mining</sub> | — | — | — |
+| Data Mining &amp; Web | KDD — <sub>ACM SIGKDD Conference on Knowledge Discovery and Data Mining</sub> | 19 | — | — |
 |  | WWW — <sub>The Web Conference</sub> | — | — | — |
 |  | CIKM — <sub>ACM International Conference on Information and Knowledge Management</sub> | — | — | — |
 |  | WSDM — <sub>ACM International Conference on Web Search and Data Mining</sub> | — | — | — |
@@ -98,7 +99,7 @@
 | Databases | SIGMOD — <sub>ACM SIGMOD International Conference on Management of Data</sub> | — | — | — |
 |  | VLDB — <sub>Proceedings of the VLDB Endowment (PVLDB)</sub> | — | — | — |
 |  | ICDE — <sub>IEEE International Conference on Data Engineering</sub> | — | — | — |
-| **Total** | **2** | 2 | 0 | 0 |
+| **Total** | **21** | 21 | 0 | 0 |
 
 `—` = not yet included or not yet announced; `0` = checked, no matching papers.
 
@@ -107,9 +108,13 @@
 
 
 <details open>
-<summary><h2 id="adv-attack">⚔️ Adversarial Attacks (Evasion &amp; Poisoning) (0)</h2></summary>
+<summary><h2 id="adv-attack">⚔️ Adversarial Attacks (Evasion &amp; Poisoning) (3)</h2></summary>
 
-_No papers yet._
+| **Pub.** | **Title** | **Key Idea** | **Links** |
+| :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
+| KDD<br><sup>2025</sup> | Prompt as a Double-Edged Sword: A Dynamic Equilibrium Gradient-Assigned Attack against Graph Prompt Learning `MetaGpro` <br> <sup><sub>*Ju Jia, Jingxuan Yu, Di Wu, Cong Wu, Hengjie Zhu, Lina Wang*</sub></sup> | Uses a surrogate graph-prompt learner with over-robust contrastive training and dynamically reweights topology-perturbation gradients toward nodes near misclassification. | [Paper](https://doi.org/10.1145/3711896.3737091) |
+| KDD<br><sup>2025</sup> | Revisiting Graph Adversarial Attack: A Perspective of Budget Optimization `BRAF` <br> <sup><sub>*Xiangchao Wen, Zhen Liu, Yuxin You*</sub></sup> | Filters ineffective perturbations from existing graph evasion and poisoning attacks to reduce the attack budget without retaining redundant graph edits. | [Paper](https://doi.org/10.1145/3711896.3737107)\|[Code](https://github.com/Xiangchao-Wen/Filter-Graph-Attack) |
+| KDD<br><sup>2025</sup> | Robustness Evaluation of Graph-based News Detection Using Network Structural Information `SI2AF` <br> <sup><sub>*Xianghua Zeng, Hao Peng, Angsheng Li*</sub></sup> | Uses structural entropy to partition social graphs and coordinates malicious-account agents to manipulate target-news subgraphs against black-box GNN detectors. | [Paper](https://doi.org/10.1145/3711896.3737113)\|[arXiv](https://arxiv.org/abs/2505.14453) |
 
 </details>
 
@@ -118,9 +123,13 @@ _No papers yet._
 
 
 <details open>
-<summary><h2 id="robustness">🛡️ Adversarial Robustness &amp; Defenses (0)</h2></summary>
+<summary><h2 id="robustness">🛡️ Adversarial Robustness &amp; Defenses (3)</h2></summary>
 
-_No papers yet._
+| **Pub.** | **Title** | **Key Idea** | **Links** |
+| :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
+| KDD<br><sup>2025</sup> | Can Large Language Models Improve the Adversarial Robustness of Graph Neural Networks? `LLM4RGNN` <br> <sup><sub>*Zhongjian Zhang, Xiao Wang, Huichi Zhou, Yue Yu, Mengmei Zhang, Cheng Yang, et al.*</sub></sup> | Distills GPT-4 reasoning into a local LLM to detect malicious edges and uses a language-model edge predictor to restore missing edges before GNN inference. | [Paper](https://doi.org/10.1145/3690624.3709256)\|[arXiv](https://arxiv.org/abs/2408.08685)\|[Code](https://github.com/zhongjian-zhang/LLM4RGNN) |
+| KDD<br><sup>2025</sup> | On Measuring Unnoticeability of Graph Adversarial Attacks: Observations, New Measure, and Applications `HideNSeek` <br> <sup><sub>*Hyeonsoo Jo, Hyunjin Hwang, Fanchen Bu, Soo Yong Lee, Chanyoung Park, Kijung Shin*</sub></sup> | Learns an edge scorer to distinguish original from adversarial edges and aggregates its scores with imbalance awareness to measure attack noticeability and purify graphs. | [Paper](https://doi.org/10.1145/3690624.3709163)\|[arXiv](https://arxiv.org/abs/2501.05015)\|[Code](https://github.com/HyeonsooJo/Resources-for-HideNSeek) |
+| KDD<br><sup>2025</sup> | TrustGLM: Evaluating the Robustness of GraphLLMs Against Prompt, Text, and Structure Attacks `TrustGLM` <br> <sup><sub>*Qihai Zhang, Xinyue Sheng, Yuanfu Sun, Qiaoyu Tan*</sub></sup> | Benchmarks GraphLLMs under node-text, graph-structure, and prompt attacks, then tests data augmentation and adversarial training defenses for each attack surface. | [Paper](https://doi.org/10.1145/3711896.3737429)\|[arXiv](https://arxiv.org/abs/2506.11844)\|[Code](https://github.com/Palasonic5/TrustGLM.git) |
 
 </details>
 
@@ -140,10 +149,11 @@ _No papers yet._
 
 
 <details open>
-<summary><h2 id="backdoor">🚪 Backdoor Attacks &amp; Defenses (1)</h2></summary>
+<summary><h2 id="backdoor">🚪 Backdoor Attacks &amp; Defenses (2)</h2></summary>
 
 | **Pub.** | **Title** | **Key Idea** | **Links** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
+| KDD<br><sup>2025</sup> | Are You Using Reliable Graph Prompts? Trojan Prompt Attacks on Graph Neural Networks `TGPA` <br> <sup><sub>*Minhua Lin, Zhiwei Zhang, Enyan Dai, Zongyu Wu, Yilong Wang, Xiang Zhang, et al.*</sub></sup> | Poisons graph prompts with hidden triggers while freezing the pretrained GNN encoder, using finetuning-resistant poisoning to preserve the backdoor after downstream adaptation. | [Paper](https://doi.org/10.1145/3711896.3736845)\|[arXiv](https://arxiv.org/abs/2410.13974)\|[Code](https://github.com/ventr1c/TPGA) |
 | NDSS<br><sup>2025</sup> | DShield: Defending against Backdoor Attacks on Graph Neural Networks via Discrepancy Learning `DShield` <br> <sup><sub>*Hao Yu, Chuan Ma, Xinhang Wan, Jun Wang, Tao Xiang, Meng Shen, et al.*</sub></sup> | DShield compares self-supervised and backdoored GNNs to detect semantic and attribute-importance discrepancies, filters poisoned nodes, and trains clean models on the retained nodes. | [Paper](https://www.ndss-symposium.org/ndss-paper/dshield-defending-against-backdoor-attacks-on-graph-neural-networks-via-discrepancy-learning/)\|[Code](https://github.com/csyuhao/DShield-Official) |
 
 </details>
@@ -153,32 +163,44 @@ _No papers yet._
 
 
 <details open>
-<summary><h2 id="privacy-attack">🔍 Privacy Attacks: Membership, Attribute &amp; Link Inference, Reconstruction (0)</h2></summary>
-
-_No papers yet._
-
-</details>
-
-
----
-
-
-<details open>
-<summary><h2 id="model-stealing">🥷 Model Extraction &amp; Stealing (0)</h2></summary>
-
-_No papers yet._
-
-</details>
-
-
----
-
-
-<details open>
-<summary><h2 id="private-learning">🔐 Differential Privacy, Federated &amp; Private Graph Analytics (1)</h2></summary>
+<summary><h2 id="privacy-attack">🔍 Privacy Attacks: Membership, Attribute &amp; Link Inference, Reconstruction (2)</h2></summary>
 
 | **Pub.** | **Title** | **Key Idea** | **Links** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
+| KDD<br><sup>2025</sup> | GRAND : Graph Reconstruction from Potential Partial Adjacency and Neighborhood Data `GRAND` <br> <sup><sub>*Sofiane Azogagh, Zelma Aubin Birba, Josée Desharnais, Sébastien Gambs, Marc-Olivier Killijian, Nadia Tawbi*</sub></sup> | Reconstructs graph adjacency from the released common-neighbor matrix, optionally using partial edge knowledge, exposing structural leakage from secure graph computation. | [Paper](https://doi.org/10.1145/3711896.3736988)\|[arXiv](https://arxiv.org/abs/2412.02329) |
+| KDD<br><sup>2025</sup> | Stealing Training Graphs from Graph Neural Networks `GraphSteal` <br> <sup><sub>*Minhua Lin, Enyan Dai, Junjie Xu, Jinyuan Jia, Xiang Zhang, Suhang Wang*</sub></sup> | Optimizes diffusion noise to generate candidate graphs, then uses the trained GNN parameters to select graphs resembling its private training set. | [Paper](https://doi.org/10.1145/3690624.3709289)\|[arXiv](https://arxiv.org/abs/2411.11197)\|[Code](https://github.com/ventr1c/GraphSteal) |
+
+</details>
+
+
+---
+
+
+<details open>
+<summary><h2 id="model-stealing">🥷 Model Extraction &amp; Stealing (1)</h2></summary>
+
+| **Pub.** | **Title** | **Key Idea** | **Links** |
+| :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
+| KDD<br><sup>2025</sup> | ATOM: A Framework of Detecting Query-Based Model Extraction Attacks for Graph Neural Networks `ATOM` <br> <sup><sub>*Zhan Cheng, Bolin Shen, Tianming Sha, Yuan Gao, Shibo Li, Yushun Dong*</sub></sup> | Combines sequential query modeling, reinforcement learning, and k-core graph embeddings to detect evolving GNN model-extraction attacks online. | [Paper](https://doi.org/10.1145/3711896.3736848)\|[arXiv](https://arxiv.org/abs/2503.16693)\|[Code](https://github.com/LabRAI/ATOM) |
+
+</details>
+
+
+---
+
+
+<details open>
+<summary><h2 id="private-learning">🔐 Differential Privacy, Federated &amp; Private Graph Analytics (8)</h2></summary>
+
+| **Pub.** | **Title** | **Key Idea** | **Links** |
+| :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
+| KDD<br><sup>2025</sup> | Benchmarking Fraud Detectors on Private Graph Data <br> <sup><sub>*Alexander Goldberg, Giulia Fanti, Nihar Shah, Steven Wu*</sub></sup> | Tests de-anonymization from released graph-detector scores and compares subsample-and-aggregate with DP synthetic graphs to expose the graph-distortion/noise utility trade-off. | [Paper](https://doi.org/10.1145/3690624.3709170)\|[arXiv](https://arxiv.org/abs/2507.22347)\|[Code](https://github.com/akgoldberg/private_fraud_benchmarking) |
+| KDD<br><sup>2025</sup> | Federated Continual Graph Learning `POWER` <br> <sup><sub>*Yinlin Zhu, Miao Hu, Di Wu*</sub></sup> | Keeps coverage-maximizing replay nodes on each client and reconstructs server-side pseudo-prototypes for trajectory-aware transfer across private evolving graphs. | [Paper](https://doi.org/10.1145/3711896.3736956)\|[arXiv](https://arxiv.org/abs/2411.18919) |
+| KDD<br><sup>2025</sup> | FedMetro: Efficient Metro Passenger Flow Prediction via Federated Graph Learning `FedMetro` <br> <sup><sub>*Tianlong Zhang, Xiaoxi He, Yuxiang Wang, Yi Xu, Rendi Wu, Zhifei Wang, et al.*</sub></sup> | Trains dynamic graph models across isolated metro-line data with cross-attention and compresses federated inference messages using learned dynamic masks. | [Paper](https://doi.org/10.1145/3711896.3737218) |
+| KDD<br><sup>2025</sup> | Generalizing Personalized Federated Graph Augmentation via Min-max Adversarial Learning `PFGA` <br> <sup><sub>*Liang Zhang, Tao Long, Yang Liu, Lei Zhang, Laizhong Cui, Qingjiang Shi*</sub></sup> | Aggregates client graph generators and trains them adversarially with personalized graph encoders to exchange cross-client structure without sharing raw graphs. | [Paper](https://doi.org/10.1145/3690624.3709311) |
+| KDD<br><sup>2025</sup> | GRASP: Differentially Private Graph Reconstruction Defense with Structured Perturbation `GRASP` <br> <sup><sub>*Zhiyu Guo, Yang Liu, Xiang Ao, Qing He*</sub></sup> | Mixes shared and independent noise through Bernoulli sampling to shift node-embedding similarities in both directions and disrupt graph reconstruction rankings. | [Paper](https://doi.org/10.1145/3711896.3736992)\|[Code](https://github.com/ZhiyuZone/GRASP/) |
+| KDD<br><sup>2025</sup> | GuardFGL: Similarity-driven Federated Graph Learning with Adversarial Robustness and Membership Privacy `GuardFGL` <br> <sup><sub>*Luying Zhong, Xuan Lai, Junjie Zhang, Zhiqin Huang, Zheyi Chen*</sub></sup> | Selects task-relevant graph edges and features and uses similarity-driven federated aggregation to resist polluted graphs and adversarial attacks while protecting membership privacy. | [Paper](https://doi.org/10.1145/3711896.3736994) |
+| KDD<br><sup>2025</sup> | PrivDPR: Synthetic Graph Publishing with Deep PageRank under Differential Privacy `PrivDPR` <br> <sup><sub>*Sen Zhang, Haibo Hu, Qingqing Ye, Jianliang Xu*</sub></sup> | Adds noise to a selected weight gradient in a deep PageRank model and uses weight normalization and depth to control sensitivity for node-DP synthetic graph release. | [Paper](https://doi.org/10.1145/3690624.3709334)\|[arXiv](https://arxiv.org/abs/2501.02354) |
 | S&amp;P<br><sup>2025</sup> | GRID: Protecting Training Graph from Link Stealing Attacks on GNN Models `GRID` <br> <sup><sub>*Jiadong Lou, Xu Yuan, Rui Zhang, Xingliang Yuan, Neil Zhenqiang Gong, Nian-Feng Tzeng*</sub></sup> | GRID perturbs prediction vectors of core nodes covering all links so adjacent nodes resemble indirect neighbors, hiding GNN training-graph links while preserving predicted labels. | [Paper](https://doi.org/10.1109/SP61157.2025.00059)\|[arXiv](https://arxiv.org/abs/2501.10985) |
 
 </details>
@@ -188,9 +210,11 @@ _No papers yet._
 
 
 <details open>
-<summary><h2 id="unlearning">🧹 Graph Unlearning (0)</h2></summary>
+<summary><h2 id="unlearning">🧹 Graph Unlearning (1)</h2></summary>
 
-_No papers yet._
+| **Pub.** | **Title** | **Key Idea** | **Links** |
+| :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
+| KDD<br><sup>2025</sup> | Verification of Incomplete Graph Unlearning through Adversarial Perturbations `PANDA` <br> <sup><sub>*Kun Wu, Wendy Hui Wang*</sub></sup> | Injects challenge edges that jointly alter token-node predictions, then requests their deletion and checks prediction changes to detect incomplete edge unlearning. | [Paper](https://doi.org/10.1145/3711896.3737179)\|[Code](https://github.com/kunwu522/unlearning-verification-gnn) |
 
 </details>
 
@@ -199,9 +223,11 @@ _No papers yet._
 
 
 <details open>
-<summary><h2 id="ip-protection">💧 Watermarking, Fingerprinting &amp; IP Protection (0)</h2></summary>
+<summary><h2 id="ip-protection">💧 Watermarking, Fingerprinting &amp; IP Protection (1)</h2></summary>
 
-_No papers yet._
+| **Pub.** | **Title** | **Key Idea** | **Links** |
+| :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
+| KDD<br><sup>2025</sup> | PreGIP: Watermarking the Pretraining of Graph Neural Networks for Deep IP Protection `PreGIP` <br> <sup><sub>*Enyan Dai, Minhua Lin, Suhang Wang*</sub></sup> | Embeds a task-free watermarking loss into GNN pretraining and uses finetuning-resistant injection so ownership marks survive downstream adaptation. | [Paper](https://doi.org/10.1145/3711896.3737089)\|[arXiv](https://arxiv.org/abs/2402.04435)\|[Code](https://github.com/ventr1c/PreGIP) |
 
 </details>
 
