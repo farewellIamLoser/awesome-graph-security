@@ -11,7 +11,7 @@
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/stargazers"><img src="https://img.shields.io/github/stars/farewellIamLoser/awesome-graph-security?style=flat&color=yellow" alt="Stars"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/commits/main"><img src="https://img.shields.io/github/last-commit/farewellIamLoser/awesome-graph-security?style=flat" alt="Last commit"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat" alt="PRs welcome"></a>
-    <img src="https://img.shields.io/badge/papers-30-blue?style=flat" alt="Papers">
+    <img src="https://img.shields.io/badge/papers-33-blue?style=flat" alt="Papers">
   </p>
 </div>
 
@@ -45,6 +45,7 @@
 <details open>
 <summary><h3 id="update-log">📢 更新日志（北京时间）</h3></summary>
 
+- 2026-12-03 04:26 · 新增 NDSS 2026（3 篇）
 - 2026-12-03 04:21 · 新增 CCS 2025（6 篇）
 - 2026-12-03 04:16 · 新增 USENIX Sec 2025（3 篇）
 - 2026-12-03 04:14 · 新增 KDD 2025（19 篇）
@@ -97,12 +98,12 @@
 | 安全与隐私 | S&amp;P — <sub>IEEE Symposium on Security and Privacy</sub> | 1 | — | — |
 |  | USENIX Sec — <sub>USENIX Security Symposium</sub> | 3 | — | — |
 |  | CCS — <sub>ACM SIGSAC Conference on Computer and Communications Security</sub> | 6 | — | — |
-|  | NDSS — <sub>Network and Distributed System Security Symposium</sub> | 1 | — | — |
+|  | NDSS — <sub>Network and Distributed System Security Symposium</sub> | 1 | 3 | — |
 |  | PoPETs — <sub>Proceedings on Privacy Enhancing Technologies</sub> | — | — | — |
 | 数据库 | SIGMOD — <sub>ACM SIGMOD International Conference on Management of Data</sub> | — | — | — |
 |  | VLDB — <sub>Proceedings of the VLDB Endowment (PVLDB)</sub> | — | — | — |
 |  | ICDE — <sub>IEEE International Conference on Data Engineering</sub> | — | — | — |
-| **合计** | **30** | 30 | 0 | 0 |
+| **合计** | **33** | 30 | 3 | 0 |
 
 `—` = 尚未收录或尚未公布；`0` = 已核查，无相关论文。
 
@@ -196,10 +197,13 @@
 
 
 <details open>
-<summary><h2 id="private-learning">🔐 差分隐私、联邦图学习与隐私图分析 (15)</h2></summary>
+<summary><h2 id="private-learning">🔐 差分隐私、联邦图学习与隐私图分析 (18)</h2></summary>
 
 | **发表** | **标题** | **核心思路** | **链接** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
+| NDSS<br><sup>2026</sup> | Convergent Privacy Framework for Multi-layer GNNs through Contractive Message Passing `CARIBOU` <br> <sup><sub>*Yu Zheng, Chenang Li, Zhou Li, Qingsong Wang*</sub></sup> | CARIBOU 在加噪消息传递中结合收缩图层与隐私放大，使多层 GNN 的隐私开销随深度收敛，而非线性增长。 | [论文](https://www.ndss-symposium.org/ndss-paper/convergent-privacy-framework-for-multi-layer-gnns-through-contractive-message-passing/)\|[arXiv](https://arxiv.org/abs/2506.22727)\|[代码](https://github.com/yuzhengcuhk/caribou-public) |
+| NDSS<br><sup>2026</sup> | Entente: Cross-silo Intrusion Detection on Network Log Graphs with Federated Learning `ENTENTE` <br> <sup><sub>*Jiacen Xu, Chenang Li, Yu Zheng, Zhou Li*</sub></sup> | ENTENTE 结合参考图合成、图草图与自适应贡献缩放，在不集中日志的情况下训练跨机构 GNN，并限制投毒影响。 | [论文](https://www.ndss-symposium.org/ndss-paper/entente-cross-silo-intrusion-detection-on-network-log-graphs-with-federated-learning/)\|[arXiv](https://arxiv.org/abs/2503.14284)\|[代码](https://github.com/uci-dsp-lab/ENTENTE) |
+| NDSS<br><sup>2026</sup> | PACS: Privacy-Preserving Attribute-Driven Community Search over Attributed Graphs `PACS` <br> <sup><sub>*Fangyuan Sun, Yaxi Yang, Jia Yu, Jianying Zhou*</sub></sup> | PACS 以内积加密的社区索引评估加密属性分数，并用 BGN 加密边表检索社区，避免暴露图结构和搜索结果。 | [论文](https://www.ndss-symposium.org/ndss-paper/pacs-privacy-preserving-attribute-driven-community-search-over-attributed-graphs/)\|[代码](https://github.com/sakurasfy/PACS) |
 | KDD<br><sup>2025</sup> | Benchmarking Fraud Detectors on Private Graph Data <br> <sup><sub>*Alexander Goldberg, Giulia Fanti, Nihar Shah, Steven Wu*</sub></sup> | 研究图检测器评测分数造成的去匿名泄露，并比较子采样聚合与差分隐私合成图，揭示图失真和噪声带来的效用权衡。 | [论文](https://doi.org/10.1145/3690624.3709170)\|[arXiv](https://arxiv.org/abs/2507.22347)\|[代码](https://github.com/akgoldberg/private_fraud_benchmarking) |
 | KDD<br><sup>2025</sup> | Federated Continual Graph Learning `POWER` <br> <sup><sub>*Yinlin Zhu, Miao Hu, Di Wu*</sub></sup> | POWER 在各客户端保留覆盖度最大的回放节点，并在服务器重建伪原型进行轨迹感知知识迁移，支持私有动态图上的联邦持续学习。 | [论文](https://doi.org/10.1145/3711896.3736956)\|[arXiv](https://arxiv.org/abs/2411.18919) |
 | KDD<br><sup>2025</sup> | FedMetro: Efficient Metro Passenger Flow Prediction via Federated Graph Learning `FedMetro` <br> <sup><sub>*Tianlong Zhang, Xiaoxi He, Yuxiang Wang, Yi Xu, Rendi Wu, Zhifei Wang, et al.*</sub></sup> | FedMetro 在数据隔离的地铁线路间联邦训练带交叉注意力的动态图模型，并用学习到的动态掩码压缩联邦推理通信。 | [论文](https://doi.org/10.1145/3711896.3737218) |

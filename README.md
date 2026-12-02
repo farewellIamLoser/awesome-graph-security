@@ -10,7 +10,7 @@
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/stargazers"><img src="https://img.shields.io/github/stars/farewellIamLoser/awesome-graph-security?style=flat&color=yellow" alt="Stars"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/commits/main"><img src="https://img.shields.io/github/last-commit/farewellIamLoser/awesome-graph-security?style=flat" alt="Last commit"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat" alt="PRs welcome"></a>
-    <img src="https://img.shields.io/badge/papers-30-blue?style=flat" alt="Papers">
+    <img src="https://img.shields.io/badge/papers-33-blue?style=flat" alt="Papers">
   </p>
 </div>
 
@@ -44,6 +44,7 @@
 <details open>
 <summary><h3 id="update-log">📢 Update Log (Beijing Time, UTC+8)</h3></summary>
 
+- 2026-12-03 04:26 · Added NDSS 2026 (3 papers)
 - 2026-12-03 04:21 · Added CCS 2025 (6 papers)
 - 2026-12-03 04:16 · Added USENIX Sec 2025 (3 papers)
 - 2026-12-03 04:14 · Added KDD 2025 (19 papers)
@@ -96,12 +97,12 @@
 | Security &amp; Privacy | S&amp;P — <sub>IEEE Symposium on Security and Privacy</sub> | 1 | — | — |
 |  | USENIX Sec — <sub>USENIX Security Symposium</sub> | 3 | — | — |
 |  | CCS — <sub>ACM SIGSAC Conference on Computer and Communications Security</sub> | 6 | — | — |
-|  | NDSS — <sub>Network and Distributed System Security Symposium</sub> | 1 | — | — |
+|  | NDSS — <sub>Network and Distributed System Security Symposium</sub> | 1 | 3 | — |
 |  | PoPETs — <sub>Proceedings on Privacy Enhancing Technologies</sub> | — | — | — |
 | Databases | SIGMOD — <sub>ACM SIGMOD International Conference on Management of Data</sub> | — | — | — |
 |  | VLDB — <sub>Proceedings of the VLDB Endowment (PVLDB)</sub> | — | — | — |
 |  | ICDE — <sub>IEEE International Conference on Data Engineering</sub> | — | — | — |
-| **Total** | **30** | 30 | 0 | 0 |
+| **Total** | **33** | 30 | 3 | 0 |
 
 `—` = not yet included or not yet announced; `0` = checked, no matching papers.
 
@@ -195,10 +196,13 @@
 
 
 <details open>
-<summary><h2 id="private-learning">🔐 Differential Privacy, Federated &amp; Private Graph Analytics (15)</h2></summary>
+<summary><h2 id="private-learning">🔐 Differential Privacy, Federated &amp; Private Graph Analytics (18)</h2></summary>
 
 | **Pub.** | **Title** | **Key Idea** | **Links** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
+| NDSS<br><sup>2026</sup> | Convergent Privacy Framework for Multi-layer GNNs through Contractive Message Passing `CARIBOU` <br> <sup><sub>*Yu Zheng, Chenang Li, Zhou Li, Qingsong Wang*</sub></sup> | CARIBOU uses contractive graph layers and privacy amplification during noisy message passing so multi-layer GNN privacy costs converge rather than grow linearly with depth. | [Paper](https://www.ndss-symposium.org/ndss-paper/convergent-privacy-framework-for-multi-layer-gnns-through-contractive-message-passing/)\|[arXiv](https://arxiv.org/abs/2506.22727)\|[Code](https://github.com/yuzhengcuhk/caribou-public) |
+| NDSS<br><sup>2026</sup> | Entente: Cross-silo Intrusion Detection on Network Log Graphs with Federated Learning `ENTENTE` <br> <sup><sub>*Jiacen Xu, Chenang Li, Yu Zheng, Zhou Li*</sub></sup> | ENTENTE combines reference-graph synthesis, graph sketching and adaptive contribution scaling to train cross-silo GNNs without centralizing logs while limiting poisoning. | [Paper](https://www.ndss-symposium.org/ndss-paper/entente-cross-silo-intrusion-detection-on-network-log-graphs-with-federated-learning/)\|[arXiv](https://arxiv.org/abs/2503.14284)\|[Code](https://github.com/uci-dsp-lab/ENTENTE) |
+| NDSS<br><sup>2026</sup> | PACS: Privacy-Preserving Attribute-Driven Community Search over Attributed Graphs `PACS` <br> <sup><sub>*Fangyuan Sun, Yaxi Yang, Jia Yu, Jianying Zhou*</sub></sup> | PACS uses an inner-product-encrypted community index to score encrypted attributes and a BGN-encrypted edge table to retrieve communities without exposing graph structure or search results. | [Paper](https://www.ndss-symposium.org/ndss-paper/pacs-privacy-preserving-attribute-driven-community-search-over-attributed-graphs/)\|[Code](https://github.com/sakurasfy/PACS) |
 | KDD<br><sup>2025</sup> | Benchmarking Fraud Detectors on Private Graph Data <br> <sup><sub>*Alexander Goldberg, Giulia Fanti, Nihar Shah, Steven Wu*</sub></sup> | Tests de-anonymization from released graph-detector scores and compares subsample-and-aggregate with DP synthetic graphs to expose the graph-distortion/noise utility trade-off. | [Paper](https://doi.org/10.1145/3690624.3709170)\|[arXiv](https://arxiv.org/abs/2507.22347)\|[Code](https://github.com/akgoldberg/private_fraud_benchmarking) |
 | KDD<br><sup>2025</sup> | Federated Continual Graph Learning `POWER` <br> <sup><sub>*Yinlin Zhu, Miao Hu, Di Wu*</sub></sup> | Keeps coverage-maximizing replay nodes on each client and reconstructs server-side pseudo-prototypes for trajectory-aware transfer across private evolving graphs. | [Paper](https://doi.org/10.1145/3711896.3736956)\|[arXiv](https://arxiv.org/abs/2411.18919) |
 | KDD<br><sup>2025</sup> | FedMetro: Efficient Metro Passenger Flow Prediction via Federated Graph Learning `FedMetro` <br> <sup><sub>*Tianlong Zhang, Xiaoxi He, Yuxiang Wang, Yi Xu, Rendi Wu, Zhifei Wang, et al.*</sub></sup> | Trains dynamic graph models across isolated metro-line data with cross-attention and compresses federated inference messages using learned dynamic masks. | [Paper](https://doi.org/10.1145/3711896.3737218) |

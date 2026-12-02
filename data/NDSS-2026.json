@@ -1,0 +1,72 @@
+{
+  "venue": "NDSS",
+  "year": 2026,
+  "edition": "NDSS Symposium 2026, San Diego",
+  "checked_on": "2026-12-02",
+  "sources": [
+    "https://www.ndss-symposium.org/ndss2026/accepted-papers/",
+    "https://api.crossref.org/works?query.container-title=Proceedings+2026+Network+and+Distributed+System+Security+Symposium&filter=prefix%3A10.14722%2Cfrom-pub-date%3A2026-01-01%2Cuntil-pub-date%3A2026-12-31&rows=1000",
+    "https://www.ndss-symposium.org/ndss-paper/a-deep-dive-into-function-inlining-and-its-security-implications-for-ml-based-binary-analysis/",
+    "https://www.ndss-symposium.org/ndss-paper/cat-can-trust-be-predicted-with-context-awareness-in-dynamic-heterogeneous-networks/",
+    "https://www.ndss-symposium.org/ndss-paper/convergent-privacy-framework-for-multi-layer-gnns-through-contractive-message-passing/",
+    "https://www.ndss-symposium.org/ndss-paper/entente-cross-silo-intrusion-detection-on-network-log-graphs-with-federated-learning/",
+    "https://www.ndss-symposium.org/ndss-paper/pacs-privacy-preserving-attribute-driven-community-search-over-attributed-graphs/",
+    "https://www.ndss-symposium.org/ndss-paper/vigtext-deepfake-image-detection-with-vision-language-model-explanations-and-graph-neural-networks/"
+  ],
+  "notes": "Enumerated all 265 official accepted main-conference papers and reconciled them one-to-one with 265 Crossref NDSS proceedings records; excluded 114 workshop/SOUPS records. Screened all 265 titles and abstracts (213 OpenAlex abstracts and 52 official-page abstracts): 71 permissive keyword candidates plus 37 supplemental title-review cases, 108 reviewed in total. Six official papers are included: three robustness and three private-learning. CAT, ViGText and the function-inlining study are retained because their papers explicitly attack/evaluate/defend graph-learning models, not solely use them as security tools; ENTENTE has graph-specific federated privacy motivation and poisoning defenses. Official names/order are taken from the accepted list, avoiding duplicate/corrupt Crossref author entries. NDSS returned HTTP 403 to urllib but was readable via the web tool. Exact-title arXiv API searches returned four HTTP 429 responses, one HTTP 503 and one valid feed; no retries or protection bypass were used, and five preprints were title/author-matched on arXiv pages. PACS has no verified arXiv version, so that optional field is omitted. Zenodo could not be opened by the web tool but its linked official code archives opened with HTTP 200 via urllib. All six code URLs were verified HTTP 200. Detailed scope decisions, source limitations and validation results are in work/logs/NDSS-2026.md. Reviewer decision: excluded 'A Deep Dive into Function Inlining...' (evasion of binary-analysis models in general), 'CAT' (trust prediction is the main contribution; robustness is secondary) and 'ViGText' (deepfake image detection, a vision application) under the main-contribution scope rule.",
+  "papers": [
+    {
+      "title": "Convergent Privacy Framework for Multi-layer GNNs through Contractive Message Passing",
+      "authors": [
+        "Yu Zheng",
+        "Chenang Li",
+        "Zhou Li",
+        "Qingsong Wang"
+      ],
+      "status": "official",
+      "tag": "CARIBOU",
+      "topic": "private-learning",
+      "idea_en": "CARIBOU uses contractive graph layers and privacy amplification during noisy message passing so multi-layer GNN privacy costs converge rather than grow linearly with depth.",
+      "idea_zh": "CARIBOU 在加噪消息传递中结合收缩图层与隐私放大，使多层 GNN 的隐私开销随深度收敛，而非线性增长。",
+      "arxiv": "https://arxiv.org/abs/2506.22727",
+      "code": "https://github.com/yuzhengcuhk/caribou-public",
+      "paper": "https://www.ndss-symposium.org/ndss-paper/convergent-privacy-framework-for-multi-layer-gnns-through-contractive-message-passing/",
+      "evidence": "https://www.ndss-symposium.org/ndss2026/accepted-papers/"
+    },
+    {
+      "title": "Entente: Cross-silo Intrusion Detection on Network Log Graphs with Federated Learning",
+      "authors": [
+        "Jiacen Xu",
+        "Chenang Li",
+        "Yu Zheng",
+        "Zhou Li"
+      ],
+      "status": "official",
+      "tag": "ENTENTE",
+      "topic": "private-learning",
+      "idea_en": "ENTENTE combines reference-graph synthesis, graph sketching and adaptive contribution scaling to train cross-silo GNNs without centralizing logs while limiting poisoning.",
+      "idea_zh": "ENTENTE 结合参考图合成、图草图与自适应贡献缩放，在不集中日志的情况下训练跨机构 GNN，并限制投毒影响。",
+      "arxiv": "https://arxiv.org/abs/2503.14284",
+      "code": "https://github.com/uci-dsp-lab/ENTENTE",
+      "paper": "https://www.ndss-symposium.org/ndss-paper/entente-cross-silo-intrusion-detection-on-network-log-graphs-with-federated-learning/",
+      "evidence": "https://www.ndss-symposium.org/ndss2026/accepted-papers/"
+    },
+    {
+      "title": "PACS: Privacy-Preserving Attribute-Driven Community Search over Attributed Graphs",
+      "authors": [
+        "Fangyuan Sun",
+        "Yaxi Yang",
+        "Jia Yu",
+        "Jianying Zhou"
+      ],
+      "status": "official",
+      "tag": "PACS",
+      "topic": "private-learning",
+      "idea_en": "PACS uses an inner-product-encrypted community index to score encrypted attributes and a BGN-encrypted edge table to retrieve communities without exposing graph structure or search results.",
+      "idea_zh": "PACS 以内积加密的社区索引评估加密属性分数，并用 BGN 加密边表检索社区，避免暴露图结构和搜索结果。",
+      "code": "https://github.com/sakurasfy/PACS",
+      "paper": "https://www.ndss-symposium.org/ndss-paper/pacs-privacy-preserving-attribute-driven-community-search-over-attributed-graphs/",
+      "evidence": "https://www.ndss-symposium.org/ndss2026/accepted-papers/"
+    }
+  ]
+}
