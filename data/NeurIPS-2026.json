@@ -1,0 +1,571 @@
+{
+  "venue": "NeurIPS",
+  "year": 2026,
+  "edition": "NeurIPS 2026",
+  "checked_on": "2026-12-02",
+  "sources": [
+    "https://neurips.cc/Conferences/2026",
+    "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+    "https://neurips.cc/static/virtual/data/neurips-2026-abstracts.json",
+    "https://neurips.cc/virtual/2026/loc/sydney/papers.html",
+    "https://proceedings.neurips.cc/",
+    "https://proceedings.neurips.cc/paper_files/paper/2026",
+    "https://neurips.cc/Conferences/2026/CallForPositionPapers",
+    "https://neurips.cc/Conferences/2026/CallForReproducibility",
+    "https://neurips.cc/Conferences/2026/CallForCreativeAI",
+    "https://neurips.cc/public/JournalToConference",
+    "https://neurips.cc/virtual/2026/loc/sydney/events/2026-bridging-the-future",
+    "https://neurips.cc/virtual/2026/poster/154064",
+    "https://neurips.cc/virtual/2026/poster/148248",
+    "https://neurips.cc/virtual/2026/poster/152211",
+    "https://neurips.cc/virtual/2026/poster/150131",
+    "https://neurips.cc/virtual/2026/poster/151860",
+    "https://neurips.cc/virtual/2026/poster/154095",
+    "https://neurips.cc/virtual/2026/poster/148620",
+    "https://neurips.cc/virtual/2026/poster/155141",
+    "https://neurips.cc/virtual/2026/poster/153757",
+    "https://neurips.cc/virtual/2026/poster/152765",
+    "https://neurips.cc/virtual/2026/poster/155040",
+    "https://neurips.cc/virtual/2026/poster/153685",
+    "https://neurips.cc/virtual/2026/poster/139174",
+    "https://neurips.cc/virtual/2026/poster/148359",
+    "https://neurips.cc/virtual/2026/poster/152626",
+    "https://neurips.cc/virtual/2026/poster/139781",
+    "https://neurips.cc/virtual/2026/poster/149991",
+    "https://neurips.cc/virtual/2026/poster/153448",
+    "https://neurips.cc/virtual/2026/poster/151773",
+    "https://neurips.cc/virtual/2026/poster/149634",
+    "https://neurips.cc/virtual/2026/poster/152990",
+    "https://neurips.cc/virtual/2026/poster/148741",
+    "https://neurips.cc/virtual/2026/poster/152517",
+    "https://neurips.cc/virtual/2026/poster/155782",
+    "https://neurips.cc/virtual/2026/poster/154202",
+    "https://neurips.cc/virtual/2026/poster/155149",
+    "https://neurips.cc/virtual/2026/poster/156112",
+    "https://neurips.cc/virtual/2026/poster/152350",
+    "https://neurips.cc/virtual/2026/poster/155171"
+  ],
+  "notes": "Enumerated 9,003 unique accepted archival papers from the official virtual JSON: 7,896 Main, 970 Evaluations & Datasets, and 137 Position. All 9,003 official abstracts were cached and searched; 1,049 permissive graph/security keyword matches and their scope decisions are preserved in the candidate TSV. The 133 oral records repeat poster papers; 87 journal-track presentation records, 16 MLRC/TMLR presentations and 36 Bridging the Future presentation records are not NeurIPS archival papers. The Creative AI call explicitly makes its 2026 track non-archival. The 2026 proceedings URL returned HTTP 404 and the proceedings index ended at 2025, so paper links use official-list OpenReview forums and acceptance evidence uses official virtual pages. All 29 inclusions have official evidence; no dagger or under-review entries. OpenReview forum checks returned browser-verification challenges, so metadata and acceptance were independently confirmed on all 29 official NeurIPS virtual pages without bypassing protection. All FGL is included, including fairness, clustering, personalization and efficiency methods. Nine arXiv versions were exact-title/author-order matched through five export API title-search batches; optional code links are author-linked and verified HTTP 200. Official author-name spelling/capitalization and initials are retained rather than expanded speculatively. Boundary decisions include sensitive-attribute GNN editing as unlearning, Fed-AGA as federated anchor-graph learning, CB-RBM as graph-injection detection, and ProvRT as graph-edit attacks explicitly modeling GNN message passing. General hallucination/factuality methods, noisy-label continual learning, non-adversarial expressivity, generic recommendation unlearning and public-attribution-graph DP are excluded; see the log for reasons and reachability limitations. Reviewer decision: Fed-AGA (federated unaligned multi-view clustering) excluded — clients hold multi-view feature data; anchor graphs are a clustering tool, so this is not federated graph learning (same rule as ICML 2025 EFIMVC/FIMCFG).",
+  "papers": [
+    {
+      "title": "A Solver-Efficient Neural Adversarial Attack on Subgraph Matching Models",
+      "authors": [
+        "Ninad Gandhi",
+        "Mayukh Mondal",
+        "Brian S Mackwan",
+        "Soumen Chakrabarti",
+        "Abir De"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "adv-attack",
+      "idea_en": "Learns which node pairs admit relevance-preserving edge edits and uses active learning to reduce solver calls while attacking neural subgraph matching.",
+      "idea_zh": "SEAGRAM 学习哪些节点对允许保持相关性标签的边修改，并通过主动学习减少求解器调用，从而攻击神经子图匹配模型。",
+      "paper": "https://openreview.net/forum?id=GSvgUIyvAD",
+      "evidence": "https://neurips.cc/virtual/2026/poster/154064",
+      "tag": "SEAGRAM"
+    },
+    {
+      "title": "Adversarial Corpus Selection to Attack Subgraph Matching based Graph Retrieval",
+      "authors": [
+        "Ninad Gandhi",
+        "Mayukh Mondal",
+        "Brian S Mackwan",
+        "Soumen Chakrabarti",
+        "Abir De"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "adv-attack",
+      "idea_en": "Greedily selects corpus graphs under a budget and optimizes their edge perturbations to corrupt relevance rankings or displace top-K subgraph retrieval results.",
+      "idea_zh": "GRAP 在预算内贪心选择语料图并优化其边扰动，以破坏相关性排序或挤出子图检索的前 K 个结果。",
+      "paper": "https://openreview.net/forum?id=zIypQATU6I",
+      "evidence": "https://neurips.cc/virtual/2026/poster/148248",
+      "tag": "GRAP"
+    },
+    {
+      "title": "Consistency-Verified Backdoor Defense for Federated Graph Learning via Cross-Layer Drift",
+      "authors": [
+        "Yanwen Jia",
+        "Yinuo Zhang",
+        "Zitong Shi",
+        "Yuxin Wu",
+        "Zihan Tan",
+        "Xuankun Rong",
+        "Liangtao Zheng",
+        "Wenke Huang",
+        "Mang Ye"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "backdoor",
+      "idea_en": "Scores clients by node-level cross-layer GNN drift, verifies risk against submitted updates, and downweights suspicious updates to suppress federated graph backdoors.",
+      "idea_zh": "VeriDrift 根据节点在 GNN 跨层传播中的漂移评估客户端风险，核验风险与上传更新的一致性，再降低可疑更新权重以抑制联邦图后门。",
+      "paper": "https://openreview.net/forum?id=UjxaVYw25d",
+      "evidence": "https://neurips.cc/virtual/2026/poster/152211",
+      "tag": "VeriDrift"
+    },
+    {
+      "title": "Contrastive Adversarial Training for Robust Graph Neural Networks under Label Poisoning",
+      "authors": [
+        "Manshika C Bissessur",
+        "Melis Ilayda Bal",
+        "Michael Muehlebach"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "robustness",
+      "idea_en": "Detects label-structure inconsistencies with contrastive embeddings and uses high-risk nodes for adversarial label-flipping training that sanitizes graph label poisoning.",
+      "idea_zh": "CoLAT 用对比嵌入识别标签与结构的不一致，并针对高风险节点进行对抗标签翻转训练，从而净化图标签投毒。",
+      "paper": "https://openreview.net/forum?id=kS90WnGV9B",
+      "evidence": "https://neurips.cc/virtual/2026/poster/150131",
+      "tag": "CoLAT",
+      "arxiv": "https://arxiv.org/abs/2610.24685",
+      "code": "https://github.com/ManshikaBissessur/CoLAT"
+    },
+    {
+      "title": "Dynamic Spectral Federated Graph-Level Clustering",
+      "authors": [
+        "Wenxin Zhang",
+        "Zihao Lin",
+        "Guangzhen Yao",
+        "Feng Zhou",
+        "Cuicui Luo",
+        "Renxiang Guan",
+        "Zonghao Ying",
+        "Xiaojian Lin",
+        "yangchen zeng",
+        "Renda Han"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "private-learning",
+      "idea_en": "Learns polynomial spectral filters with contrastive reconstruction and updates frequency-specific server-client consensus to cluster distributed graphs without centralizing them.",
+      "idea_zh": "DySFGC 结合可学习多项式谱滤波、对比重构与分频服务器—客户端共识更新，在不集中图数据的情况下进行联邦图级聚类。",
+      "paper": "https://openreview.net/forum?id=XNONEf2JZB",
+      "evidence": "https://neurips.cc/virtual/2026/poster/151860",
+      "tag": "DySFGC"
+    },
+    {
+      "title": "E²Gen: Evidential Energy-Based Generation for Fair Federated Graph Learning",
+      "authors": [
+        "Yuxin Wu",
+        "Jingbo Wang",
+        "Zitong Shi",
+        "Zihan Tan",
+        "Qiqi Lin",
+        "Xuankun Rong",
+        "Liangtao Zheng",
+        "Wenke Huang",
+        "Mang Ye"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "private-learning",
+      "idea_en": "Generates representations for structurally deficient nodes with conditional energy models, filters them by evidential quality, and reweights federated aggregation by fairness gaps.",
+      "idea_zh": "E²Gen 用条件能量模型为结构信息不足的节点生成表示，以证据质量筛选样本，再按公平性差距调整联邦聚合权重。",
+      "paper": "https://openreview.net/forum?id=GHWnfQjNIO",
+      "evidence": "https://neurips.cc/virtual/2026/poster/154095",
+      "tag": "E²Gen"
+    },
+    {
+      "title": "Feature-Context Consistency: Unsupervised Adversarial Detection with Drift Stability on Attributed Graphs",
+      "authors": [
+        "Firas Bayram",
+        "Maxime Cordy"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "robustness",
+      "idea_en": "Measures the free-energy reduction supplied by neighbor context and flags injected nodes with inconsistent features, while calibrating thresholds to tolerate graph drift.",
+      "idea_zh": "CB-RBM 测量邻域上下文带来的自由能下降，检测特征与邻域不一致的注入节点，并通过阈值校准适应图分布漂移。",
+      "paper": "https://openreview.net/forum?id=wOczaNixQw",
+      "evidence": "https://neurips.cc/virtual/2026/poster/148620",
+      "tag": "CB-RBM",
+      "arxiv": "https://arxiv.org/abs/2610.16694",
+      "code": "https://github.com/serval-uni-lu/CB-RBM"
+    },
+    {
+      "title": "FedCAG: Federated Causality-Aware Graph Learning for Multi-Cloud Workload Forecasting",
+      "authors": [
+        "Yongcan Luo",
+        "Zhengjie Yang",
+        "Jiahao Zheng",
+        "Hao Wang",
+        "Wei Bao",
+        "Dapeng Wu"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "private-learning",
+      "idea_en": "Federates predictors and causal graph priors from private cloud telemetry, combining causal representation fusion, adaptive graph refinement and client personalization.",
+      "idea_zh": "FedCAG 从私有云遥测中联合学习联邦预测器与因果图先验，并结合因果表示融合、自适应图细化和客户端个性化。",
+      "paper": "https://openreview.net/forum?id=IvCj0BCLBL",
+      "evidence": "https://neurips.cc/virtual/2026/poster/153757",
+      "tag": "FedCAG"
+    },
+    {
+      "title": "Federated Graph Learning with Local Message Compensation",
+      "authors": [
+        "Ye Zhou",
+        "Bangqi Li",
+        "Haodi Wang",
+        "Yu Guo",
+        "Libin Jiao",
+        "Rongfang Bie"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "private-learning",
+      "idea_en": "Uses local semantic surrogates and community anchors to compensate for missing cross-client messages without exchanging node information or requiring global adjacency.",
+      "idea_zh": "FedLMC 用本地语义替身和社区锚点补偿缺失的跨客户端消息，无需交换节点信息或获取全局邻接结构。",
+      "paper": "https://openreview.net/forum?id=QXvATxXC7l",
+      "evidence": "https://neurips.cc/virtual/2026/poster/152765",
+      "tag": "FedLMC"
+    },
+    {
+      "title": "FedProG: Federated Graph Learning via Server-Side LLM Semantic Bridging and Uncertainty-Aware Distillation",
+      "authors": [
+        "Haitao Wang",
+        "Haozhao Wang",
+        "Wenchao Xu",
+        "Yichen Li",
+        "Xiaoquan Yi",
+        "Tianzhe Xiao",
+        "Jingcai Guo",
+        "Ruixuan Li"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "private-learning",
+      "idea_en": "Maps client graph features to server-side LLM soft prompts to generate virtual neighbors, then filters uncertain outputs and projects semantics to retain utility under DP.",
+      "idea_zh": "FedProG 将客户端图特征映射为服务器端 LLM 软提示以生成虚拟邻居，再通过不确定性过滤和语义投影维持差分隐私下的效用。",
+      "paper": "https://openreview.net/forum?id=8tUxcQWc2X",
+      "evidence": "https://neurips.cc/virtual/2026/poster/155040",
+      "tag": "FedProG"
+    },
+    {
+      "title": "Gradient-Free Editing for Attribute Invariance in Graph Neural Networks",
+      "authors": [
+        "Aastha A Verma",
+        "Vishakha Agarwal",
+        "Sahil Manchanda",
+        "Sayan Ranu"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "unlearning",
+      "idea_en": "Finds attribute-sensitive influential nodes, isolates a low-rank sensitive activation subspace, and solves a closed-form GNN weight edit to remove attribute dependence.",
+      "idea_zh": "该方法定位对敏感属性敏感的结构关键节点，分离低秩敏感激活子空间，再以闭式 GNN 权重编辑消除对该属性的依赖。",
+      "paper": "https://openreview.net/forum?id=JYwUlKcoxQ",
+      "evidence": "https://neurips.cc/virtual/2026/poster/153685"
+    },
+    {
+      "title": "GraphIP–Bench: How Hard Is It to Steal a Graph Neural Network, and Can We Stop It?",
+      "authors": [
+        "Kaixiang Zhao",
+        "Bolin Shen",
+        "Yuyang Dai",
+        "Shayok Chakraborty",
+        "Yushun Dong"
+      ],
+      "status": "official",
+      "track": "Evaluations & Datasets",
+      "topic": "model-stealing",
+      "idea_en": "Crosses twelve GNN extraction attacks with twelve ownership defenses under shared graphs, tasks and query budgets to measure fidelity and watermark survival after theft.",
+      "idea_zh": "GraphIP-Bench 在统一图、任务和查询预算下交叉评估十二种 GNN 抽取攻击与十二种所有权防御，测量窃取保真度和水印存活率。",
+      "paper": "https://openreview.net/forum?id=gVarjIBpLT",
+      "evidence": "https://neurips.cc/virtual/2026/poster/139174",
+      "tag": "GraphIP-Bench",
+      "arxiv": "https://arxiv.org/abs/2605.12827",
+      "code": "https://github.com/LabRAI/GraphIP-Bench"
+    },
+    {
+      "title": "Heterogeneous Graph Federated Learning with Structure-Aware Data-Free Distillation",
+      "authors": [
+        "Lili Guo",
+        "Qi Li",
+        "Ruoyu Wang",
+        "Chao Li",
+        "Shifei Ding"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "private-learning",
+      "idea_en": "Uses structure-aware bidirectional data-free distillation, adversarially training a generator and global GNN to transfer reliable knowledge across heterogeneous client subgraphs.",
+      "idea_zh": "该方法进行结构感知的双向无数据蒸馏，通过生成器与全局 GNN 的对抗训练，在异质客户端子图间传递可靠知识。",
+      "paper": "https://openreview.net/forum?id=yTrxnbFQo7",
+      "evidence": "https://neurips.cc/virtual/2026/poster/148359"
+    },
+    {
+      "title": "Joint Certification for Attributed Graphs: Beyond Topology-Only Robustness",
+      "authors": [
+        "Blaise Delattre",
+        "Hengyu WU",
+        "Wei Yang Bryan Lim",
+        "Yang Cao"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "certified",
+      "idea_en": "Couples edge randomized smoothing with continuous-feature smoothing and Neyman-Pearson optimization to certify GNN predictions against joint edge flips and feature changes.",
+      "idea_zh": "该方法耦合边随机平滑、连续特征平滑与 Neyman-Pearson 优化，认证 GNN 预测在联合边翻转和特征修改下的鲁棒性。",
+      "paper": "https://openreview.net/forum?id=RhmrtYOQxz",
+      "evidence": "https://neurips.cc/virtual/2026/poster/152626",
+      "code": "https://github.com/tdsai-lab/hybrid-rs-graph"
+    },
+    {
+      "title": "Lethe: Link Inference Attacks For Evaluation of Edge Unlearning Methods",
+      "authors": [
+        "Andrea D'Angelo",
+        "Francesco Gullo",
+        "Davide Mottin",
+        "Sayan Ranu",
+        "Giovanni Stilo"
+      ],
+      "status": "official",
+      "track": "Evaluations & Datasets",
+      "topic": "unlearning",
+      "idea_en": "Benchmarks edge-unlearning methods on large graphs using link-inference attacks to measure residual edge influence rather than relying on prediction-accuracy proxies.",
+      "idea_zh": "Lethe 在大图上用链接推断攻击评测边遗忘后的残留影响，而非仅依赖预测准确率等替代指标。",
+      "paper": "https://openreview.net/forum?id=5Fexig0zwY",
+      "evidence": "https://neurips.cc/virtual/2026/poster/139781",
+      "tag": "Lethe",
+      "arxiv": "https://arxiv.org/abs/2610.21869",
+      "code": "https://github.com/dangeloandrea14/Lethe"
+    },
+    {
+      "title": "Malicious Node Injection: A Transferable Adversarial Attack on GNN Fairness",
+      "authors": [
+        "Haotian Zhang",
+        "He Huang",
+        "Shuang Cui",
+        "Yu-e Sun"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "adv-attack",
+      "idea_en": "Injects malicious nodes near vulnerable decision boundaries and manipulates shared GNN propagation mechanisms to amplify group disparities while preserving utility.",
+      "idea_zh": "UFA 在脆弱决策边界附近注入恶意节点，操纵不同 GNN 共有的传播机制，在保持效用的同时扩大群体差异。",
+      "paper": "https://openreview.net/forum?id=le01Y0W1ec",
+      "evidence": "https://neurips.cc/virtual/2026/poster/149991",
+      "tag": "UFA"
+    },
+    {
+      "title": "One-Shot Federated Graph Learning via High-Fidelity Proxies and Transferability-Guided Collaboration",
+      "authors": [
+        "Jia Jiang",
+        "Zihan Tan",
+        "Wenke Huang",
+        "Bin Yang",
+        "Mang Ye"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "private-learning",
+      "idea_en": "Refines shareable graph proxies to preserve local topology and semantics, then personalizes one-shot federation using estimated cross-client transferability.",
+      "idea_zh": "FedHFT 细化可共享的图代理以保留本地拓扑和语义，再根据跨客户端知识可迁移性实现一次通信的个性化联邦学习。",
+      "paper": "https://openreview.net/forum?id=LEYRzmVnb3",
+      "evidence": "https://neurips.cc/virtual/2026/poster/153448",
+      "tag": "FedHFT",
+      "arxiv": "https://arxiv.org/abs/2611.12131",
+      "code": "https://github.com/Jumpy-Juice/FedHFT"
+    },
+    {
+      "title": "Online Learning with Certified Unlearning over Graphs",
+      "authors": [
+        "Ruijie Du",
+        "Yanning Shen"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "unlearning",
+      "idea_en": "Applies localized second-order retroactive corrections using recent batches to certify node, edge and feature deletions interleaved with online graph updates.",
+      "idea_zh": "OLUG 利用近期批次执行局部二阶追溯修正，在在线图更新交替进行时认证节点、边和特征删除。",
+      "paper": "https://openreview.net/forum?id=Y9ZVSXcXaD",
+      "evidence": "https://neurips.cc/virtual/2026/poster/151773",
+      "tag": "OLUG"
+    },
+    {
+      "title": "Publishing Below-Threshold Triangle Counts under Local Weight Differential Privacy",
+      "authors": [
+        "Kevin Pfisterer",
+        "Quentin Hillebrand",
+        "Vorapong Suppakitpaisarn"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "private-learning",
+      "idea_en": "Uses public topology in a two-round local weight-DP protocol to count below-threshold triangles, reducing covariance and computing smooth sensitivity efficiently.",
+      "idea_zh": "该方法在两轮局部边权差分隐私协议中利用公开拓扑统计阈值以下的三角形，降低协方差并高效计算平滑敏感度。",
+      "paper": "https://openreview.net/forum?id=ocQWtpw7Ib",
+      "evidence": "https://neurips.cc/virtual/2026/poster/149634",
+      "arxiv": "https://arxiv.org/abs/2601.01710"
+    },
+    {
+      "title": "Rethinking Molecular Graph Backdoors under Chemistry-aware Admission",
+      "authors": [
+        "Thinh Nguyen",
+        "Sze Jue Yang",
+        "Khoa D Doan",
+        "Chee Seng Chan",
+        "Kok-Seng Wong"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "backdoor",
+      "idea_en": "Checks molecular string-graph consistency and sanitizability, then attaches chemically feasible trigger motifs ranked by similarity to clean target-class molecules.",
+      "idea_zh": "ChemBack 在分子字符串—图一致性与化学有效性检查下附加可行触发基团，并按其与干净目标类分子的相似度筛选投毒样本。",
+      "paper": "https://openreview.net/forum?id=Oo98xlurzU",
+      "evidence": "https://neurips.cc/virtual/2026/poster/152990",
+      "tag": "ChemBack",
+      "arxiv": "https://arxiv.org/abs/2606.23361",
+      "code": "https://github.com/sail-research/chemback-backdoor-molecule"
+    },
+    {
+      "title": "RGDM: Robust Graph Diffusion Model",
+      "authors": [
+        "Yancheng Wang",
+        "Ping Li",
+        "Dongfang Sun",
+        "Yingzhen Yang"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "robustness",
+      "idea_en": "Combines edge selection and low-rank latent regularization in a robust graph autoencoder with latent diffusion to generate clean structures that defend attacked GNNs.",
+      "idea_zh": "RGDM 在鲁棒图自编码器中结合边选择与低秩潜表示正则，再用潜扩散生成干净结构，以防御受攻击的 GNN。",
+      "paper": "https://openreview.net/forum?id=vOiJjNCLXY",
+      "evidence": "https://neurips.cc/virtual/2026/poster/148741",
+      "tag": "RGDM",
+      "arxiv": "https://arxiv.org/abs/2611.04146",
+      "code": "https://github.com/Statistical-Deep-Learning/RGDM"
+    },
+    {
+      "title": "Robust and Hard-to-Remove GNN Watermarking via Topological Invariant Perception",
+      "authors": [
+        "JIPENG LI",
+        "Yanning Shen"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "ip-protection",
+      "idea_en": "Trains a shared GNN to predict algebraic connectivity on private carrier graphs, encoding multi-bit ownership signals verifiable through scalar outputs or task logits.",
+      "idea_zh": "InvGNN-WM 训练共享 GNN 预测私有载体图的代数连通度，编码可通过标量输出或任务 logits 验证的多比特所有权信号。",
+      "paper": "https://openreview.net/forum?id=SXZrjQXtkB",
+      "evidence": "https://neurips.cc/virtual/2026/poster/152517",
+      "tag": "InvGNN-WM"
+    },
+    {
+      "title": "Test-Time Graph Recalibration: Enhancing Robust Zero-Shot Inference for Graph Foundation Models",
+      "authors": [
+        "Chunchun Chen",
+        "Zhen Luo",
+        "Xing Wei",
+        "Yuxing Zhang",
+        "Xiaofeng Cao",
+        "Rui Fan",
+        "Ambuj K Singh",
+        "Wei Ye"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "robustness",
+      "idea_en": "Triggers test-time recalibration from spectral-entropy misalignment and flips edges using pretrained text-semantic anchors to neutralize attacks on graph foundation models.",
+      "idea_zh": "TRACE 根据谱熵错位触发测试时重校准，利用预训练文本语义锚点引导边翻转，以消除对图基础模型的攻击。",
+      "paper": "https://openreview.net/forum?id=2vn2dWrcD4",
+      "evidence": "https://neurips.cc/virtual/2026/poster/155782",
+      "tag": "TRACE"
+    },
+    {
+      "title": "Towards Universal Black-box Attacks on Graph Neural Networks",
+      "authors": [
+        "Runze Li",
+        "Di Jin",
+        "Xiaobao Wang",
+        "Bingdao Feng",
+        "Dongxiao He"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "adv-attack",
+      "idea_en": "Learns transferable attacks across source graphs using unified representations, a graph variational autoencoder and joint structure-representation anchor selection.",
+      "idea_zh": "该方法借助统一表示、图变分自编码器及结构—表示联合锚点选择，在多个源图上学习可迁移到未知图的黑盒攻击。",
+      "paper": "https://openreview.net/forum?id=FQl3bhUOHb",
+      "evidence": "https://neurips.cc/virtual/2026/poster/154202"
+    },
+    {
+      "title": "Trapping Attacker in Dilemma: Examining Internal Correlations and External Influences of Trigger for Defending GNN Backdoors",
+      "authors": [
+        "Fan Yang",
+        "Binyan Xu",
+        "Di Tang",
+        "Kehuan Zhang"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "backdoor",
+      "idea_en": "Detects large correlated trigger subgraphs and nodes with disproportionate external influence, forcing GNN backdoors to trade attack success against detectability.",
+      "idea_zh": "Praetorian 检测内部高度相关的大型触发子图及外部影响异常的节点，迫使 GNN 后门在攻击成功率和可检测性之间权衡。",
+      "paper": "https://openreview.net/forum?id=7xWSWpsU5J",
+      "evidence": "https://neurips.cc/virtual/2026/poster/155149",
+      "tag": "Praetorian",
+      "arxiv": "https://arxiv.org/abs/2605.08278"
+    },
+    {
+      "title": "When Graph Anomalies Learn to Hide: Test-Time Cloaking in Graph-Level Anomaly Detection",
+      "authors": [
+        "Jinyu Cai",
+        "Glynnis Lim",
+        "See-Kiong Ng"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "adv-attack",
+      "idea_en": "Minimizes graph anomaly scores through budgeted graph edits, then defends detectors with adversarial local score regularization on normal training graphs.",
+      "idea_zh": "SGC 通过预算受限的图编辑降低异常分数以逃逸检测，AST 则在正常训练图上施加对抗局部分数正则以增强防御。",
+      "paper": "https://openreview.net/forum?id=0IiGVatU7k",
+      "evidence": "https://neurips.cc/virtual/2026/poster/156112",
+      "tag": "SGC / AST"
+    },
+    {
+      "title": "When Poison Meets Structure: Topology-based Defense against Poisoning Attack on Graph-based Retrieval-Augmented Generation",
+      "authors": [
+        "Qizhi Chen",
+        "Junhao Wen",
+        "Shuang Liang",
+        "Jiakai Li",
+        "Yizhuo Ma",
+        "Rongzheng Wang",
+        "Ke Qin"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "kg-rag",
+      "idea_en": "Ranks conflicting retrieved subgraphs by topological cross-validation support and removes sparsely supported poisoned evidence before GraphRAG generation.",
+      "idea_zh": "TDP 根据拓扑交叉验证支持度对冲突检索子图排序，在 GraphRAG 生成前移除结构支持稀疏的投毒证据。",
+      "paper": "https://openreview.net/forum?id=TirVWlIdjG",
+      "evidence": "https://neurips.cc/virtual/2026/poster/152350",
+      "tag": "TDP"
+    },
+    {
+      "title": "Who Watches the Watchers? Semantically-Constrained Reinforcement Learning for Red-Teaming Provenance Intrusion Detectors",
+      "authors": [
+        "Brayden Killeen",
+        "Derui Wang",
+        "Nasrin Sohrabi",
+        "Qin Wang",
+        "Zahir Tari",
+        "Minhui Xue"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "adv-attack",
+      "idea_en": "Learns semantically constrained graph-edit chains with a recurrent RL policy that models multi-step message passing to evade provenance-graph intrusion detectors.",
+      "idea_zh": "ProvRT 用循环强化学习策略建模多步消息传递，学习语义约束下的图编辑链，以逃逸溯源图入侵检测器。",
+      "paper": "https://openreview.net/forum?id=7lUWeTEm0T",
+      "evidence": "https://neurips.cc/virtual/2026/poster/155171",
+      "tag": "ProvRT"
+    }
+  ]
+}
