@@ -11,7 +11,7 @@
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/stargazers"><img src="https://img.shields.io/github/stars/farewellIamLoser/awesome-graph-security?style=flat&color=yellow" alt="Stars"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/commits/main"><img src="https://img.shields.io/github/last-commit/farewellIamLoser/awesome-graph-security?style=flat" alt="Last commit"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat" alt="PRs welcome"></a>
-    <img src="https://img.shields.io/badge/papers-86-blue?style=flat" alt="Papers">
+    <img src="https://img.shields.io/badge/papers-101-blue?style=flat" alt="Papers">
   </p>
 </div>
 
@@ -45,6 +45,7 @@
 <details open>
 <summary><h3 id="update-log">📢 更新日志（北京时间）</h3></summary>
 
+- 2026-12-03 04:51 · 新增 ICML 2025（15 篇）
 - 2026-12-03 04:41 · 新增 NeurIPS 2025（23 篇）
 - 2026-12-03 04:36 · 新增 ICLR 2026（9 篇）
 - 2026-12-03 04:33 · 新增 USENIX Sec 2026（5 篇）
@@ -88,7 +89,7 @@
 | 领域 | 会议 | 2025 | 2026 | 2027 |
 | :--- | :--- | :---: | :---: | :---: |
 | 机器学习 | ICLR — <sub>International Conference on Learning Representations</sub> | 13 | 9 | — |
-|  | ICML — <sub>International Conference on Machine Learning</sub> | — | — | — |
+|  | ICML — <sub>International Conference on Machine Learning</sub> | 15 | — | — |
 |  | NeurIPS — <sub>Conference on Neural Information Processing Systems</sub> | 23 | — | — |
 |  | LoG — <sub>Learning on Graphs Conference</sub> | — | — | — |
 | 数据挖掘与 Web | KDD — <sub>ACM SIGKDD Conference on Knowledge Discovery and Data Mining</sub> | 19 | — | — |
@@ -108,7 +109,7 @@
 | 数据库 | SIGMOD — <sub>ACM SIGMOD International Conference on Management of Data</sub> | — | — | — |
 |  | VLDB — <sub>Proceedings of the VLDB Endowment (PVLDB)</sub> | — | — | — |
 |  | ICDE — <sub>IEEE International Conference on Data Engineering</sub> | — | — | — |
-| **合计** | **86** | 66 | 20 | 0 |
+| **合计** | **101** | 81 | 20 | 0 |
 
 `—` = 尚未收录或尚未公布；`0` = 已核查，无相关论文。
 
@@ -117,7 +118,7 @@
 
 
 <details open>
-<summary><h2 id="adv-attack">⚔️ 对抗攻击（逃逸与投毒） (7)</h2></summary>
+<summary><h2 id="adv-attack">⚔️ 对抗攻击（逃逸与投毒） (9)</h2></summary>
 
 | **发表** | **标题** | **核心思路** | **链接** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
@@ -125,6 +126,8 @@
 | ICLR<br><sup>2026</sup> | GNN Explanations that do not Explain and How to find Them <br> <sup><sub>*Steve Azzolin, Stefano Teso, Bruno Lepri, Andrea Passerini, Sagar Malhotra*</sub></sup> | 揭示恶意植入的 SE-GNN 解释如何在保持预测准确时隐藏敏感属性的使用，并用忠实度指标识别这类退化解释。 | [论文](https://openreview.net/forum?id=HBcgLe6NZD)\|[arXiv](https://arxiv.org/abs/2601.20815)\|[代码](https://github.com/steveazzolin/gnn_deg_expl) |
 | S&amp;P<br><sup>2026</sup> | A Context Is Worth a Thousand Lies: Evading Intrusion Detectors via Intelligent Context Distortion `Contorter` <br> <sup><sub>*Magdy Nasr, Vansh Rastogi, Azadeh Tabiban*</sub></sup> | Contorter 选择同类型且学习上下文相似的良性节点，将其边复制到恶意节点周围以改变嵌入，从而逃避溯源图检测器。 | [论文](https://doi.org/10.1109/sp63933.2026.00202)\|[代码](https://github.com/focusResearchLab/Contorter) |
 | ICLR<br><sup>2025</sup> | GOttack: Universal Adversarial Attacks on Graph Neural Networks via Graph Orbits Learning `GOttack` <br> <sup><sub>*Zulfikar Alom, Tran Gia Bao Ngo, Murat Kantarcioglu, Cuneyt Akcora*</sub></sup> | GOttack 利用图轨道拓扑选择隐蔽的结构修改，使 GNN 错分目标节点。 | [论文](https://openreview.net/forum?id=YbURbViE7l)\|[代码](https://github.com/cakcora/GOttack) |
+| ICML<br><sup>2025</sup> | HyperNear: Unnoticeable Node Injection Attacks on Hypergraph Neural Networks `HyperNear` <br> <sup><sub>*Tingyi Cai, Yunliang Jiang, Ming Li, Lu Bai, Changqin Huang, Yi Wang*</sub></sup> | HyperNear 在保持同配性的同时向超图注入对抗节点，联合优化对 HNN 的攻击效果与结构修改的隐蔽性。 | [论文](https://proceedings.mlr.press/v267/cai25b.html)\|[代码](https://github.com/ca1man-2022/HyperNear) |
+| ICML<br><sup>2025</sup> | MemFreezing: A Novel Adversarial Attack on Temporal Graph Neural Networks under Limited Future Knowledge `MemFreezing` <br> <sup><sub>*Yue Dai, Liang Liu, Xulong Tang, Youtao Zhang, Jun Yang*</sub></sup> | MemFreezing 注入伪造节点或边以冻结时序 GNN 的记忆，削弱其对后续事件的响应，并经邻居传播持久干扰。 | [论文](https://proceedings.mlr.press/v267/dai25j.html) |
 | KDD<br><sup>2025</sup> | Prompt as a Double-Edged Sword: A Dynamic Equilibrium Gradient-Assigned Attack against Graph Prompt Learning `MetaGpro` <br> <sup><sub>*Ju Jia, Jingxuan Yu, Di Wu, Cong Wu, Hengjie Zhu, Lina Wang*</sub></sup> | MetaGpro 对代理图提示模型采用过鲁棒对比训练，并动态调整拓扑扰动梯度权重，重点攻击接近误分类区域的节点。 | [论文](https://doi.org/10.1145/3711896.3737091) |
 | KDD<br><sup>2025</sup> | Revisiting Graph Adversarial Attack: A Perspective of Budget Optimization `BRAF` <br> <sup><sub>*Xiangchao Wen, Zhen Liu, Yuxin You*</sub></sup> | BRAF 从已有图逃逸攻击和投毒攻击中筛除无效扰动，去掉冗余图修改以减少攻击预算。 | [论文](https://doi.org/10.1145/3711896.3737107)\|[代码](https://github.com/Xiangchao-Wen/Filter-Graph-Attack) |
 | KDD<br><sup>2025</sup> | Robustness Evaluation of Graph-based News Detection Using Network Structural Information `SI2AF` <br> <sup><sub>*Xianghua Zeng, Hao Peng, Angsheng Li*</sub></sup> | SI2AF 用结构熵划分社交图，并协调控制恶意账号的智能体操纵目标新闻子图，对黑盒 GNN 检测器实施逃逸攻击。 | [论文](https://doi.org/10.1145/3711896.3737113)\|[arXiv](https://arxiv.org/abs/2505.14453) |
@@ -136,7 +139,7 @@
 
 
 <details open>
-<summary><h2 id="robustness">🛡️ 对抗鲁棒性与防御 (13)</h2></summary>
+<summary><h2 id="robustness">🛡️ 对抗鲁棒性与防御 (15)</h2></summary>
 
 | **发表** | **标题** | **核心思路** | **链接** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
@@ -146,6 +149,8 @@
 | USENIX Sec<br><sup>2026</sup> | TopFeaRe: Locating Critical State of Adversarial Resilience for Graphs Regarding Topology-Feature Entanglement `TopFeaRe` <br> <sup><sub>*Xinxin Fan, Wenxiong Chen, Quanliang Jing, Chi Lin, Shaoye Luo, Wenbo Song, et al.*</sub></sup> | TopFeaRe 将拓扑与特征的联合扰动建模为动力系统，并利用平衡点理论定位具有对抗韧性的图状态。 | [论文](https://www.usenix.org/conference/usenixsecurity26/presentation/fan)\|[arXiv](https://arxiv.org/abs/2604.15370)\|[代码](https://zenodo.org/records/17920431) |
 | ICLR<br><sup>2025</sup> | GPromptShield: Elevating Resilience in Graph Prompt Tuning Against Adversarial Attacks `GPromptShield` <br> <sup><sub>*Shuhan Song, Ping Li, Ming Dun, Maolei Huang, Huawei Cao, Xiaochun Ye*</sub></sup> | GPromptShield 结合特征空间中的混合防御提示与鲁棒调优，抑制下游图中的不可靠信息并增强有效信号。 | [论文](https://openreview.net/forum?id=yCN4yI6zhH)\|[arXiv](https://arxiv.org/abs/2611.20621)\|[代码](https://github.com/GTLSysGraph/GPromptShield) |
 | ICLR<br><sup>2025</sup> | Towards Generalization Bounds of GCNs for Adversarially Robust Node Classification <br> <sup><sub>*Wen Wen, Han Li, Tieliang Gong, Hong Chen*</sub></sup> | 对抗传导 Rademacher 界将 GCN 在范数有界特征扰动下的泛化误差与特征维度、图归一化及权重正则化联系起来。 | [论文](https://openreview.net/forum?id=cp3aW7C5tD) |
+| ICML<br><sup>2025</sup> | Adversarial Robust Generalization of Graph Neural Networks <br> <sup><sub>*Chang Cao, Han Li, Yulong Wang, Rui Wu, Hong Chen*</sub></sup> | 通过覆盖数分析为 GNN 的特征扰动集合构建覆盖，约束对抗泛化差距，并揭示与架构相关的鲁棒性因素。 | [论文](https://proceedings.mlr.press/v267/cao25e.html) |
+| ICML<br><sup>2025</sup> | Self-supervised Adversarial Purification for Graph Neural Networks `GPR-GAE` <br> <sup><sub>*Woohyun Lee, Hogun Park*</sub></sup> | GPR-GAE 用多个 Generalized PageRank 滤波器自监督训练图净化器，在 GNN 分类前迭代重建图结构。 | [论文](https://proceedings.mlr.press/v267/lee25af.html)\|[arXiv](https://arxiv.org/abs/2605.23239)\|[代码](https://github.com/woodavid31/GPR-GAE) |
 | NeurIPS<br><sup>2025</sup> | Enhancing Graph Classification Robustness with Singular Pooling `RS-Pool` <br> <sup><sub>*Sofiane Ennadir, Oleg Smirnov, Yassine ABBAHADDOU, Lele Cao, Johannes F. Lutzeyer*</sub></sup> | RS-Pool 利用节点嵌入矩阵的主奇异向量构建图级表示，降低池化操作对对抗性图扰动的敏感性。 | [论文](https://proceedings.neurips.cc/paper_files/paper/2025/hash/cc428c83959d08cd07b52583991ae7aa-Abstract-Conference.html)\|[arXiv](https://arxiv.org/abs/2510.22643)\|[代码](https://github.com/king/rs-pool) |
 | NeurIPS<br><sup>2025</sup> | Robust Explanations of Graph Neural Networks via Graph Curvatures <br> <sup><sub>*Yazheng Liu, Xi Zhang, Sihong Xie, Hui Xiong*</sub></sup> | 利用边曲率和电阻性质指导已有 GNN 解释的优化，在不重新训练预测模型的情况下约束并降低解释对图扰动的敏感性。 | [论文](https://proceedings.neurips.cc/paper_files/paper/2025/hash/2c2e95b75a10adbd2359f8ed5c0a38cd-Abstract-Conference.html)\|[代码](https://github.com/yazhengliu/Robust_explanation_curvature) |
 | NeurIPS<br><sup>2025</sup> | Robust Graph Condensation via Classification Complexity Mitigation `MRGC` <br> <sup><sub>*Jiayi Luo, Qingyun Sun, Beining Yang, Haonan Yuan, Xingcheng Fu, Yanbiao Ma, et al.*</sub></sup> | MRGC 将凝缩图约束在平滑、低维且类别分离的流形上，使其在源图受到对抗污染时仍保持较低的分类复杂度。 | [论文](https://proceedings.neurips.cc/paper_files/paper/2025/hash/ce1a7774429d5c06cc744ff4260a8e9f-Abstract-Conference.html)\|[arXiv](https://arxiv.org/abs/2510.26451)\|[代码](https://github.com/RingBDStack/MRGC) |
@@ -214,10 +219,11 @@
 
 
 <details open>
-<summary><h2 id="model-stealing">🥷 模型窃取 (2)</h2></summary>
+<summary><h2 id="model-stealing">🥷 模型窃取 (3)</h2></summary>
 
 | **发表** | **标题** | **核心思路** | **链接** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
+| ICML<br><sup>2025</sup> | CEGA: A Cost-Effective Approach for Graph-Based Model Extraction and Acquisition `CEGA` <br> <sup><sub>*Zebin Wang, Menghan Lin, Bolin Shen, Ken Anderson, Molei Liu, Tianxi Cai, et al.*</sub></sup> | CEGA 利用先前查询与学习周期的反馈自适应选择信息量大的节点，在严格查询预算下复制已部署的 GNN。 | [论文](https://proceedings.mlr.press/v267/wang25bn.html)\|[arXiv](https://arxiv.org/abs/2506.17709)\|[代码](https://github.com/LabRAI/CEGA) |
 | NeurIPS<br><sup>2025</sup> | Data-Free Model Extraction for Black-box Recommender Systems via Graph Convolutions `DBGRME` <br> <sup><sub>*Zeyu Wang, Yidan Song, Shihao Qin, Shanqing Yu, Yujin Huang, Qi Xuan, et al.*</sub></sup> | DBGRME 生成合成用户—物品交互，并训练具备泛化感知能力的图卷积替代模型，在无成员或替代数据时窃取黑盒推荐器。 | [论文](https://proceedings.neurips.cc/paper_files/paper/2025/hash/cce7576bf51b6a156346156c0976e7f6-Abstract-Conference.html)\|[代码](https://github.com/Vencent-Won/DBGRME) |
 | KDD<br><sup>2025</sup> | ATOM: A Framework of Detecting Query-Based Model Extraction Attacks for Graph Neural Networks `ATOM` <br> <sup><sub>*Zhan Cheng, Bolin Shen, Tianming Sha, Yuan Gao, Shibo Li, Yushun Dong*</sub></sup> | ATOM 结合查询序列建模、强化学习和 k-core 图嵌入，在线检测不断演化的 GNN 模型抽取攻击。 | [论文](https://doi.org/10.1145/3711896.3736848)\|[arXiv](https://arxiv.org/abs/2503.16693)\|[代码](https://github.com/LabRAI/ATOM) |
 
@@ -228,7 +234,7 @@
 
 
 <details open>
-<summary><h2 id="private-learning">🔐 差分隐私、联邦图学习与隐私图分析 (39)</h2></summary>
+<summary><h2 id="private-learning">🔐 差分隐私、联邦图学习与隐私图分析 (47)</h2></summary>
 
 | **发表** | **标题** | **核心思路** | **链接** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
@@ -243,6 +249,14 @@
 | ICLR<br><sup>2025</sup> | On the Price of Differential Privacy for Hierarchical Clustering <br> <sup><sub>*Chengyuan Deng, Jie Gao, Jalaj Upadhyay, Chen Wang, Samson Zhou*</sub></sup> | 在图边权至少为一的条件下，边权隐私层次聚类以多对数级乘性误差实现差分隐私。 | [论文](https://openreview.net/forum?id=yLhJYvkKA0)\|[arXiv](https://arxiv.org/abs/2504.15580) |
 | ICLR<br><sup>2025</sup> | Subgraph Federated Learning for Local Generalization `FedLoG` <br> <sup><sub>*Sungwon Kim, Yoonho Lee, Yunhak Oh, Namkyeong Lee, Sukwon Yun, Junseok Lee, et al.*</sub></sup> | FedLoG 将各客户端的类别表示与图结构凝缩成全局合成数据，再用其训练本地模型以补充缺失知识并缓解本地过拟合。 | [论文](https://openreview.net/forum?id=cH65nS5sOz)\|[arXiv](https://arxiv.org/abs/2503.03995)\|[代码](https://github.com/sung-won-kim/FedLoG) |
 | ICLR<br><sup>2025</sup> | Temporal Heterogeneous Graph Generation with Privacy, Utility, and Efficiency `THePUff` <br> <sup><sub>*Xinyu He, Dongqi Fu, Hanghang Tong, Ross Maciejewski, Jingrui He*</sub></sup> | THePUff 对时序异构图施加差分隐私扰动，再利用原图与扰动图对抗训练生成器，以兼顾隐私与效用。 | [论文](https://openreview.net/forum?id=tj5xJInWty)\|[代码](https://github.com/xinyuu-he/THePUff) |
+| ICML<br><sup>2025</sup> | $S^2$FGL: Spatial Spectral Federated Graph Learning `S2FGL` <br> <sup><sub>*Zihan Tan, Suyuan Huang, Guancheng Wan, Wenke Huang, He Li, Mang Ye*</sub></sup> | S2FGL 结合全局知识库修复受损的标签信号，并通过频率对齐减少子图联邦学习中的频谱客户端漂移。 | [论文](https://proceedings.mlr.press/v267/tan25d.html)\|[arXiv](https://arxiv.org/abs/2507.02409)\|[代码](https://github.com/Wonder7racer/S2FGL) |
+| ICML<br><sup>2025</sup> | Breaking the $n^1.5$ Additive Error Barrier for Private and Efficient Graph Sparsification via Private Expander Decomposition <br> <sup><sub>*Anders Aamand, Justin Y. Chen, Mina Dalirrooyfard, Slobodan Mitrović, Yuriy Nevmyvaka, Sandeep Silwal, et al.*</sub></sup> | 利用私有扩展图分解，在多项式时间内生成满足差分隐私的合成图，以更小的加性误差近似原图的全部割。 | [论文](https://proceedings.mlr.press/v267/aamand25b.html)\|[arXiv](https://arxiv.org/abs/2507.01873) |
+| ICML<br><sup>2025</sup> | EAGLES: Towards Effective, Efficient, and Economical Federated Graph Learning via Unified Sparsification `EAGLES` <br> <sup><sub>*Zitong Shi, Guancheng Wan, Wenke Huang, Guibin Zhang, He Li, Carl Yang, et al.*</sub></sup> | EAGLES 将客户端共识参数稀疏化与图稀疏化、图协同专家结合，利用上下文结构相似性高效共享联邦图知识。 | [论文](https://proceedings.mlr.press/v267/shi25j.html)\|[代码](https://github.com/ZitongShi/EAGLES) |
+| ICML<br><sup>2025</sup> | Federated Node-Level Clustering Network with Cross-Subgraph Link Mending `FedNCN` <br> <sup><sub>*Jingxin Liu, Renda Han, Wenxuan Tu, Haotian Wang, Junlong Wu, Jieren Cheng*</sub></sup> | FedNCN 交换聚类信号以修复跨客户端子图链接，再用 GNN 生成器学习共识原型，改善隐私联邦节点聚类。 | [论文](https://proceedings.mlr.press/v267/liu25v.html) |
+| ICML<br><sup>2025</sup> | FicGCN: Unveiling the Homomorphic Encryption Efficiency from Irregular Graph Convolutional Networks `FicGCN` <br> <sup><sub>*Zhaoxuan Kan, Husheng Han, Shangyi Shi, Tenghui Hua, Hang Lu, Xiaowei Li, et al.*</sub></sup> | FicGCN 通过延迟感知打包、稀疏密文内聚合和邻接结构引导的数据重排，减少同态加密 GCN 的旋转开销。 | [论文](https://proceedings.mlr.press/v267/kan25a.html)\|[arXiv](https://arxiv.org/abs/2506.10399) |
+| ICML<br><sup>2025</sup> | GHOST: Generalizable One-Shot Federated Graph Learning with Proxy-Based Topology Knowledge Retention `GHOST` <br> <sup><sub>*Jiaru Qian, Guancheng Wan, Wenke Huang, Guibin Zhang, Yuxin Wu, Bo Du, et al.*</sub></sup> | GHOST 在一轮通信中利用客户端代理模型训练全局 GNN，并巩固拓扑关键参数以保留本地结构知识。 | [论文](https://proceedings.mlr.press/v267/qian25a.html)\|[代码](https://github.com/JiaruQian/GHOST) |
+| ICML<br><sup>2025</sup> | Going Deeper into Locally Differentially Private Graph Neural Networks `UPGNET` <br> <sup><sub>*Longzhu He, Chaozhuo Li, Peng Tang, Sen Su*</sub></sup> | UPGNET 将节点特征的局部隐私扰动与高阶聚合、节点特征正则化结合，在保护敏感属性的同时恢复学习效用。 | [论文](https://proceedings.mlr.press/v267/he25k.html) |
+| ICML<br><sup>2025</sup> | Less is More: Federated Graph Learning with Alleviating Topology Heterogeneity from A Causal Perspective `FedATH` <br> <sup><sub>*Lele Fu, Bowen Deng, Sheng Huang, Tianchi Liao, Shirui Pan, Chuan Chen*</sub></sup> | FedATH 用边评估器将本地图划分为因果与偏置子图，再分离双 GNN 的表示以缓解联邦图学习中的拓扑异质性。 | [论文](https://proceedings.mlr.press/v267/fu25a.html) |
 | NeurIPS<br><sup>2025</sup> | A Generalized Binary Tree Mechanism for Private Approximation of All-Pair Shortest Distances <br> <sup><sub>*Zongrui Zou, Chenglin Fan, Michael Dinitz, Jingcheng Liu, Jalaj Upadhyay*</sub></sup> | 将二叉树机制推广到具有递归分隔结构的图，在差分隐私保护敏感边权的同时发布所有点对的最短距离估计。 | [论文](https://proceedings.neurips.cc/paper_files/paper/2025/hash/33f2c200b71ce947d356d171022458ec-Abstract-Conference.html) |
 | NeurIPS<br><sup>2025</sup> | Controlling The Spread of Epidemics on Networks with Differential Privacy <br> <sup><sub>*Dũng Nguyen, Aravind Srinivasan, Renata Valieva, Anil Vullikanti, Jiayi Wu*</sub></sup> | 通过差分隐私多重集合多重覆盖算法选择接种节点，在保护敏感接触边的同时降低网络的最大度或谱半径。 | [论文](https://proceedings.neurips.cc/paper_files/paper/2025/hash/4f347493f34e4a88fecf6783dbaabfb9-Abstract-Conference.html)\|[arXiv](https://arxiv.org/abs/2506.00745) |
 | NeurIPS<br><sup>2025</sup> | Differentially Private Gomory-Hu Trees <br> <sup><sub>*Anders Aamand, Justin Chen, Mina Dalirrooyfard, Slobodan Mitrovic, Yuriy Nevmyvaka, Sandeep Silwal, et al.*</sub></sup> | 通过私有最小隔离割算法及有界重叠隐私组合构建近似 Gomory–Hu 树，在隐私约束下保留所有点对的最小割。 | [论文](https://proceedings.neurips.cc/paper_files/paper/2025/hash/ed2fb79f2664c3d9ba878be7e575b2af-Abstract-Conference.html)\|[arXiv](https://arxiv.org/abs/2408.01798) |
@@ -279,12 +293,13 @@
 
 
 <details open>
-<summary><h2 id="unlearning">🧹 图遗忘 (4)</h2></summary>
+<summary><h2 id="unlearning">🧹 图遗忘 (5)</h2></summary>
 
 | **发表** | **标题** | **核心思路** | **链接** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
 | ICLR<br><sup>2026</sup> | Is Graph Unlearning Ready for Practice? A Benchmark on Efficiency, Utility, and Forgetting <br> <sup><sub>*Samyak Jain, Ronak Kalvani, sainyam galhotra, Sayan Ranu*</sub></sup> | 在不同删除工作负载下，将图遗忘与重新训练对照，衡量运行开销、预测一致性及残留影响，揭示效率、效用与遗忘效果的权衡。 | [论文](https://openreview.net/forum?id=gSPkuTTWgU)\|[代码](https://github.com/idea-iitd/Unlearning_Benchmark) |
 | ICLR<br><sup>2025</sup> | Scalable and Certifiable Graph Unlearning: Overcoming the Approximation Error Barrier `ScaleGUN` <br> <sup><sub>*Lu Yi, Zhewei Wei*</sub></sup> | ScaleGUN 将近似图传播纳入认证遗忘并约束近似误差，高效实现节点、边和特征删除。 | [论文](https://openreview.net/forum?id=pPyJyeLriR)\|[arXiv](https://arxiv.org/abs/2408.09212)\|[代码](https://github.com/luyi256/ScaleGUN) |
+| ICML<br><sup>2025</sup> | A Cognac Shot To Forget Bad Memories: Corrective Unlearning for Graph Neural Networks `Cognac` <br> <sup><sub>*Varshita Kolipaka, Akshit Sinha, Debangan Mishra, Sumit Kumar, Arvindh Arun, Shashwat Goel, et al.*</sub></sup> | Cognac 交替执行对比学习以分离受影响邻居与待删实体，并解耦待删数据上的梯度上升和保留数据上的梯度下降。 | [论文](https://proceedings.mlr.press/v267/kolipaka25a.html)\|[arXiv](https://arxiv.org/abs/2412.00789)\|[代码](https://github.com/cognac-gnn-unlearning/corrective-unlearning-for-gnns) |
 | NeurIPS<br><sup>2025</sup> | OpenGU: A Comprehensive Benchmark for Graph Unlearning `OpenGU` <br> <sup><sub>*Bowen Fan, Yuming Ai, Xunkai Li, Zhilin Guo, LEI ZHU, Guang Zeng, et al.*</sub></sup> | OpenGU 在 37 个数据集和 13 种 GNN 骨干上统一评估 16 种图遗忘算法，支持灵活的节点、边和特征删除请求。 | [论文](https://proceedings.neurips.cc/paper_files/paper/2025/hash/45d7dc2e7d8db0dbc13a88a4d6c08c5a-Abstract-Datasets_and_Benchmarks_Track.html)\|[arXiv](https://arxiv.org/abs/2501.02728)\|[代码](https://github.com/bwfan-bit/OpenGU) |
 | KDD<br><sup>2025</sup> | Verification of Incomplete Graph Unlearning through Adversarial Perturbations `PANDA` <br> <sup><sub>*Kun Wu, Wendy Hui Wang*</sub></sup> | PANDA 注入共同改变标记节点预测的挑战边，再请求删除这些边并检查预测变化，以验证是否发生不完整的边遗忘。 | [论文](https://doi.org/10.1145/3711896.3737179)\|[代码](https://github.com/kunwu522/unlearning-verification-gnn) |
 
@@ -295,11 +310,12 @@
 
 
 <details open>
-<summary><h2 id="ip-protection">💧 水印、指纹与知识产权保护 (2)</h2></summary>
+<summary><h2 id="ip-protection">💧 水印、指纹与知识产权保护 (3)</h2></summary>
 
 | **发表** | **标题** | **核心思路** | **链接** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
 | ICLR<br><sup>2026</sup> | CheckMate! Watermarking Graph Diffusion Models in Polynomial Time `CheckWate` <br> <sup><sub>*Roberto Gheda, Abele Mălan, Robert Birke, Maksim Kitsak, Lydia Chen*</sub></sup> | CheckWate 在图扩散潜变量中嵌入同构不变的特征值水印，通过基于特征向量的反量化检测水印，并用潜变量稀疏化抵抗图修改。 | [论文](https://openreview.net/forum?id=92fliNrbxY)\|[代码](https://github.com/r-gheda/checkwate) |
+| ICML<br><sup>2025</sup> | KGMark: A Diffusion Watermark for Knowledge Graphs `KGMark` <br> <sup><sub>*Hongrui Peng, Haolang Lu, Yuanlong Yu, Weiye Fu, Kun Wang, Guoshun Nan*</sub></sup> | KGMark 通过聚类对齐、冗余嵌入和可学习掩码向动态图谱嵌入扩散指纹，在保持透明性的同时抵抗结构变化。 | [论文](https://proceedings.mlr.press/v267/peng25c.html)\|[arXiv](https://arxiv.org/abs/2505.23873)\|[代码](https://github.com/phrara/kgmark) |
 | KDD<br><sup>2025</sup> | PreGIP: Watermarking the Pretraining of Graph Neural Networks for Deep IP Protection `PreGIP` <br> <sup><sub>*Enyan Dai, Minhua Lin, Suhang Wang*</sub></sup> | PreGIP 在 GNN 预训练中加入任务无关水印损失，并采用抗微调注入，使所有权标记在下游适配后仍可保留。 | [论文](https://doi.org/10.1145/3711896.3737089)\|[arXiv](https://arxiv.org/abs/2402.04435)\|[代码](https://github.com/ventr1c/PreGIP) |
 
 </details>

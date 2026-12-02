@@ -1,0 +1,328 @@
+{
+  "venue": "ICML",
+  "year": 2025,
+  "edition": "ICML 2025, Vancouver",
+  "checked_on": "2026-12-02",
+  "sources": [
+    "https://proceedings.mlr.press/",
+    "https://proceedings.mlr.press/v267/",
+    "https://icml.cc/static/virtual/data/icml-2025-orals-posters.json",
+    "https://proceedings.mlr.press/v267/tan25d.html",
+    "https://proceedings.mlr.press/v267/kolipaka25a.html",
+    "https://proceedings.mlr.press/v267/cao25e.html",
+    "https://proceedings.mlr.press/v267/aamand25b.html",
+    "https://proceedings.mlr.press/v267/wang25bn.html",
+    "https://proceedings.mlr.press/v267/shi25j.html",
+    "https://proceedings.mlr.press/v267/liu25cq.html",
+    "https://proceedings.mlr.press/v267/chao25a.html",
+    "https://proceedings.mlr.press/v267/liu25v.html",
+    "https://proceedings.mlr.press/v267/kan25a.html",
+    "https://proceedings.mlr.press/v267/qian25a.html",
+    "https://proceedings.mlr.press/v267/he25k.html",
+    "https://proceedings.mlr.press/v267/cai25b.html",
+    "https://proceedings.mlr.press/v267/peng25c.html",
+    "https://proceedings.mlr.press/v267/fu25a.html",
+    "https://proceedings.mlr.press/v267/dai25j.html",
+    "https://proceedings.mlr.press/v267/lee25af.html"
+  ],
+  "notes": "Enumerated 3,331 unique official main-conference accepted papers: all 3,330 PMLR volume 267 papers plus one virtual-list-only, out-of-scope paper (PhySpec); 3,258 Research and 73 Position papers. The virtual JSON has 3,459 display rows: 120 duplicate oral displays and 8 journal displays excluded. All 3,330 PMLR papers matched official-list abstracts by OpenReview ID/title. Screened 228 title-and-abstract keyword candidates, 58 additional federated-learning papers, 27 synonym hits and 11 manual borderline checks (324 decisions; 17 included). Applied strict main-contribution exclusions and the explicit all-FGL exception, including federated anchor-graph and GCN multi-view clustering. All inclusions verified on individual PMLR pages; full citation metadata retained. arXiv export API returned 429 on the initial title-search probe and was not retried; eight matching public arXiv pages were independently opened and cached instead. Nine other arXiv versions and seven code repositories were not found and omitted. All ten included author-official code URLs returned HTTP 200. Cognac mechanism detail was additionally checked in the authors' arXiv full text; its latest abstract title matches the final proceedings. The purification preprint was uploaded in 2026 but matches the 2025 official paper. No dagger or under-review cases. See work/logs/ICML-2025.md for scope decisions and validation. Reviewer decision: EFIMVC and FIMCFG (federated multi-view clustering) excluded — clients hold multi-view feature data, not graphs; anchor / fused graphs are only a clustering tool, so this is not federated graph learning.",
+  "papers": [
+    {
+      "title": "$S^2$FGL: Spatial Spectral Federated Graph Learning",
+      "authors": [
+        "Zihan Tan",
+        "Suyuan Huang",
+        "Guancheng Wan",
+        "Wenke Huang",
+        "He Li",
+        "Mang Ye"
+      ],
+      "tag": "S2FGL",
+      "status": "official",
+      "track": "Research",
+      "topic": "private-learning",
+      "idea_en": "S2FGL combines a global knowledge repository that repairs disrupted label signals with frequency alignment that reduces spectral client drift in subgraph federated learning.",
+      "idea_zh": "S2FGL 结合全局知识库修复受损的标签信号，并通过频率对齐减少子图联邦学习中的频谱客户端漂移。",
+      "paper": "https://proceedings.mlr.press/v267/tan25d.html",
+      "arxiv": "https://arxiv.org/abs/2507.02409",
+      "code": "https://github.com/Wonder7racer/S2FGL",
+      "evidence": "https://proceedings.mlr.press/v267/tan25d.html"
+    },
+    {
+      "title": "A Cognac Shot To Forget Bad Memories: Corrective Unlearning for Graph Neural Networks",
+      "authors": [
+        "Varshita Kolipaka",
+        "Akshit Sinha",
+        "Debangan Mishra",
+        "Sumit Kumar",
+        "Arvindh Arun",
+        "Shashwat Goel",
+        "Ponnurangam Kumaraguru"
+      ],
+      "tag": "Cognac",
+      "status": "official",
+      "track": "Research",
+      "topic": "unlearning",
+      "idea_en": "Cognac alternates contrastive separation of affected graph neighbors from deletion entities with decoupled gradient ascent on deleted data and descent on retained data.",
+      "idea_zh": "Cognac 交替执行对比学习以分离受影响邻居与待删实体，并解耦待删数据上的梯度上升和保留数据上的梯度下降。",
+      "paper": "https://proceedings.mlr.press/v267/kolipaka25a.html",
+      "arxiv": "https://arxiv.org/abs/2412.00789",
+      "code": "https://github.com/cognac-gnn-unlearning/corrective-unlearning-for-gnns",
+      "evidence": "https://proceedings.mlr.press/v267/kolipaka25a.html"
+    },
+    {
+      "title": "Adversarial Robust Generalization of Graph Neural Networks",
+      "authors": [
+        "Chang Cao",
+        "Han Li",
+        "Yulong Wang",
+        "Rui Wu",
+        "Hong Chen"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "robustness",
+      "idea_en": "Covering-number analysis constructs a cover over GNN feature-perturbation sets to bound adversarial generalization gaps and expose architecture-dependent robustness factors.",
+      "idea_zh": "通过覆盖数分析为 GNN 的特征扰动集合构建覆盖，约束对抗泛化差距，并揭示与架构相关的鲁棒性因素。",
+      "paper": "https://proceedings.mlr.press/v267/cao25e.html",
+      "evidence": "https://proceedings.mlr.press/v267/cao25e.html"
+    },
+    {
+      "title": "Breaking the $n^1.5$ Additive Error Barrier for Private and Efficient Graph Sparsification via Private Expander Decomposition",
+      "authors": [
+        "Anders Aamand",
+        "Justin Y. Chen",
+        "Mina Dalirrooyfard",
+        "Slobodan Mitrović",
+        "Yuriy Nevmyvaka",
+        "Sandeep Silwal",
+        "Yinzhan Xu"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "private-learning",
+      "idea_en": "A private expander decomposition yields a polynomial-time differentially private synthetic graph that approximates all cuts with reduced additive error.",
+      "idea_zh": "利用私有扩展图分解，在多项式时间内生成满足差分隐私的合成图，以更小的加性误差近似原图的全部割。",
+      "paper": "https://proceedings.mlr.press/v267/aamand25b.html",
+      "arxiv": "https://arxiv.org/abs/2507.01873",
+      "evidence": "https://proceedings.mlr.press/v267/aamand25b.html"
+    },
+    {
+      "title": "CEGA: A Cost-Effective Approach for Graph-Based Model Extraction and Acquisition",
+      "authors": [
+        "Zebin Wang",
+        "Menghan Lin",
+        "Bolin Shen",
+        "Ken Anderson",
+        "Molei Liu",
+        "Tianxi Cai",
+        "Yushun Dong"
+      ],
+      "tag": "CEGA",
+      "status": "official",
+      "track": "Research",
+      "topic": "model-stealing",
+      "idea_en": "CEGA adaptively selects informative nodes using feedback from earlier query-and-learning cycles to replicate a deployed GNN under strict query budgets.",
+      "idea_zh": "CEGA 利用先前查询与学习周期的反馈自适应选择信息量大的节点，在严格查询预算下复制已部署的 GNN。",
+      "paper": "https://proceedings.mlr.press/v267/wang25bn.html",
+      "arxiv": "https://arxiv.org/abs/2506.17709",
+      "code": "https://github.com/LabRAI/CEGA",
+      "evidence": "https://proceedings.mlr.press/v267/wang25bn.html"
+    },
+    {
+      "title": "EAGLES: Towards Effective, Efficient, and Economical Federated Graph Learning via Unified Sparsification",
+      "authors": [
+        "Zitong Shi",
+        "Guancheng Wan",
+        "Wenke Huang",
+        "Guibin Zhang",
+        "He Li",
+        "Carl Yang",
+        "Mang Ye"
+      ],
+      "tag": "EAGLES",
+      "status": "official",
+      "track": "Research",
+      "topic": "private-learning",
+      "idea_en": "EAGLES combines client-consensus parameter sparsification with graph-sparsification and graph-synergy experts, using contextual structural similarity to share knowledge efficiently in FGL.",
+      "idea_zh": "EAGLES 将客户端共识参数稀疏化与图稀疏化、图协同专家结合，利用上下文结构相似性高效共享联邦图知识。",
+      "paper": "https://proceedings.mlr.press/v267/shi25j.html",
+      "code": "https://github.com/ZitongShi/EAGLES",
+      "evidence": "https://proceedings.mlr.press/v267/shi25j.html"
+    },
+    {
+      "title": "Federated Node-Level Clustering Network with Cross-Subgraph Link Mending",
+      "authors": [
+        "Jingxin Liu",
+        "Renda Han",
+        "Wenxuan Tu",
+        "Haotian Wang",
+        "Junlong Wu",
+        "Jieren Cheng"
+      ],
+      "tag": "FedNCN",
+      "status": "official",
+      "track": "Research",
+      "topic": "private-learning",
+      "idea_en": "FedNCN exchanges clustering signals to restore cross-client subgraph links, then learns consensus prototypes with a GNN generator to improve private federated node clustering.",
+      "idea_zh": "FedNCN 交换聚类信号以修复跨客户端子图链接，再用 GNN 生成器学习共识原型，改善隐私联邦节点聚类。",
+      "paper": "https://proceedings.mlr.press/v267/liu25v.html",
+      "evidence": "https://proceedings.mlr.press/v267/liu25v.html"
+    },
+    {
+      "title": "FicGCN: Unveiling the Homomorphic Encryption Efficiency from Irregular Graph Convolutional Networks",
+      "authors": [
+        "Zhaoxuan Kan",
+        "Husheng Han",
+        "Shangyi Shi",
+        "Tenghui Hua",
+        "Hang Lu",
+        "Xiaowei Li",
+        "Jianan Mu",
+        "Xing Hu"
+      ],
+      "tag": "FicGCN",
+      "status": "official",
+      "track": "Research",
+      "topic": "private-learning",
+      "idea_en": "FicGCN accelerates homomorphically encrypted GCNs with latency-aware packing, sparse intra-ciphertext aggregation and adjacency-guided data reordering to reduce rotations.",
+      "idea_zh": "FicGCN 通过延迟感知打包、稀疏密文内聚合和邻接结构引导的数据重排，减少同态加密 GCN 的旋转开销。",
+      "paper": "https://proceedings.mlr.press/v267/kan25a.html",
+      "arxiv": "https://arxiv.org/abs/2506.10399",
+      "evidence": "https://proceedings.mlr.press/v267/kan25a.html"
+    },
+    {
+      "title": "GHOST: Generalizable One-Shot Federated Graph Learning with Proxy-Based Topology Knowledge Retention",
+      "authors": [
+        "Jiaru Qian",
+        "Guancheng Wan",
+        "Wenke Huang",
+        "Guibin Zhang",
+        "Yuxin Wu",
+        "Bo Du",
+        "Mang Ye"
+      ],
+      "tag": "GHOST",
+      "status": "official",
+      "track": "Research",
+      "topic": "private-learning",
+      "idea_en": "GHOST trains a global GNN from client proxy models in one communication round and consolidates topology-critical parameters to retain local structural knowledge.",
+      "idea_zh": "GHOST 在一轮通信中利用客户端代理模型训练全局 GNN，并巩固拓扑关键参数以保留本地结构知识。",
+      "paper": "https://proceedings.mlr.press/v267/qian25a.html",
+      "code": "https://github.com/JiaruQian/GHOST",
+      "evidence": "https://proceedings.mlr.press/v267/qian25a.html"
+    },
+    {
+      "title": "Going Deeper into Locally Differentially Private Graph Neural Networks",
+      "authors": [
+        "Longzhu He",
+        "Chaozhuo Li",
+        "Peng Tang",
+        "Sen Su"
+      ],
+      "tag": "UPGNET",
+      "status": "official",
+      "track": "Research",
+      "topic": "private-learning",
+      "idea_en": "UPGNET combines locally private node-feature perturbation with high-order aggregation and node-feature regularization to recover utility while protecting sensitive attributes.",
+      "idea_zh": "UPGNET 将节点特征的局部隐私扰动与高阶聚合、节点特征正则化结合，在保护敏感属性的同时恢复学习效用。",
+      "paper": "https://proceedings.mlr.press/v267/he25k.html",
+      "evidence": "https://proceedings.mlr.press/v267/he25k.html"
+    },
+    {
+      "title": "HyperNear: Unnoticeable Node Injection Attacks on Hypergraph Neural Networks",
+      "authors": [
+        "Tingyi Cai",
+        "Yunliang Jiang",
+        "Ming Li",
+        "Lu Bai",
+        "Changqin Huang",
+        "Yi Wang"
+      ],
+      "tag": "HyperNear",
+      "status": "official",
+      "track": "Research",
+      "topic": "adv-attack",
+      "idea_en": "HyperNear injects adversarial nodes into hypergraphs while preserving homophily, jointly optimizing attack effectiveness and the stealth of structural changes against HNNs.",
+      "idea_zh": "HyperNear 在保持同配性的同时向超图注入对抗节点，联合优化对 HNN 的攻击效果与结构修改的隐蔽性。",
+      "paper": "https://proceedings.mlr.press/v267/cai25b.html",
+      "code": "https://github.com/ca1man-2022/HyperNear",
+      "evidence": "https://proceedings.mlr.press/v267/cai25b.html"
+    },
+    {
+      "title": "KGMark: A Diffusion Watermark for Knowledge Graphs",
+      "authors": [
+        "Hongrui Peng",
+        "Haolang Lu",
+        "Yuanlong Yu",
+        "Weiye Fu",
+        "Kun Wang",
+        "Guoshun Nan"
+      ],
+      "tag": "KGMark",
+      "status": "official",
+      "track": "Research",
+      "topic": "ip-protection",
+      "idea_en": "KGMark embeds diffusion fingerprints into dynamic KGs using clustering-based alignment, redundant embedding and a learnable mask to resist structural changes while preserving transparency.",
+      "idea_zh": "KGMark 通过聚类对齐、冗余嵌入和可学习掩码向动态图谱嵌入扩散指纹，在保持透明性的同时抵抗结构变化。",
+      "paper": "https://proceedings.mlr.press/v267/peng25c.html",
+      "arxiv": "https://arxiv.org/abs/2505.23873",
+      "code": "https://github.com/phrara/kgmark",
+      "evidence": "https://proceedings.mlr.press/v267/peng25c.html"
+    },
+    {
+      "title": "Less is More: Federated Graph Learning with Alleviating Topology Heterogeneity from A Causal Perspective",
+      "authors": [
+        "Lele Fu",
+        "Bowen Deng",
+        "Sheng Huang",
+        "Tianchi Liao",
+        "Shirui Pan",
+        "Chuan Chen"
+      ],
+      "tag": "FedATH",
+      "status": "official",
+      "track": "Research",
+      "topic": "private-learning",
+      "idea_en": "FedATH splits local graphs into causal and biased subgraphs with an edge evaluator, then separates their dual-GNN representations to mitigate topology heterogeneity in FGL.",
+      "idea_zh": "FedATH 用边评估器将本地图划分为因果与偏置子图，再分离双 GNN 的表示以缓解联邦图学习中的拓扑异质性。",
+      "paper": "https://proceedings.mlr.press/v267/fu25a.html",
+      "evidence": "https://proceedings.mlr.press/v267/fu25a.html"
+    },
+    {
+      "title": "MemFreezing: A Novel Adversarial Attack on Temporal Graph Neural Networks under Limited Future Knowledge",
+      "authors": [
+        "Yue Dai",
+        "Liang Liu",
+        "Xulong Tang",
+        "Youtao Zhang",
+        "Jun Yang"
+      ],
+      "tag": "MemFreezing",
+      "status": "official",
+      "track": "Research",
+      "topic": "adv-attack",
+      "idea_en": "MemFreezing injects fake nodes or edges that freeze temporal GNN memories, reducing responsiveness to future events and spreading persistent disruption through neighbors.",
+      "idea_zh": "MemFreezing 注入伪造节点或边以冻结时序 GNN 的记忆，削弱其对后续事件的响应，并经邻居传播持久干扰。",
+      "paper": "https://proceedings.mlr.press/v267/dai25j.html",
+      "evidence": "https://proceedings.mlr.press/v267/dai25j.html"
+    },
+    {
+      "title": "Self-supervised Adversarial Purification for Graph Neural Networks",
+      "authors": [
+        "Woohyun Lee",
+        "Hogun Park"
+      ],
+      "tag": "GPR-GAE",
+      "status": "official",
+      "track": "Research",
+      "topic": "robustness",
+      "idea_en": "GPR-GAE learns a self-supervised graph purifier with multiple Generalized PageRank filters and iteratively reconstructs graph structure before GNN classification.",
+      "idea_zh": "GPR-GAE 用多个 Generalized PageRank 滤波器自监督训练图净化器，在 GNN 分类前迭代重建图结构。",
+      "paper": "https://proceedings.mlr.press/v267/lee25af.html",
+      "arxiv": "https://arxiv.org/abs/2605.23239",
+      "code": "https://github.com/woodavid31/GPR-GAE",
+      "evidence": "https://proceedings.mlr.press/v267/lee25af.html"
+    }
+  ]
+}
