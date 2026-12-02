@@ -1,0 +1,106 @@
+{
+  "venue": "USENIXSec",
+  "year": 2026,
+  "edition": "35th USENIX Security Symposium (USENIX Security 2026), Baltimore",
+  "checked_on": "2026-12-02",
+  "sources": [
+    "https://www.usenix.org/conference/usenixsecurity26/technical-sessions",
+    "https://www.usenix.org/sites/default/files/sec26_contents.pdf",
+    "https://www.usenix.org/conference/usenixsecurity26/cycle1-accepted-papers",
+    "https://www.usenix.org/conference/usenixsecurity26/presentation/yan-leiming",
+    "https://www.usenix.org/conference/usenixsecurity26/presentation/wei-jianxin",
+    "https://www.usenix.org/conference/usenixsecurity26/presentation/zhu-chengcheng",
+    "https://www.usenix.org/conference/usenixsecurity26/presentation/yao-zero",
+    "https://www.usenix.org/conference/usenixsecurity26/presentation/wang-xiuling",
+    "https://www.usenix.org/conference/usenixsecurity26/presentation/fan"
+  ],
+  "notes": "All 362 main-conference papers and their abstracts were enumerated from the official expanded schedule and matched one-to-one to all 362 proceedings ToC entries; 18 invited talks and the retrospective of a 2016 paper were excluded. Reviewed 87 title/abstract keyword candidates plus 25 title-led safety-net cases. CREAM is included because its official PDF explicitly attacks GNN recommenders MMGCN, GRCN, and MMGCL (Section 5.1). RAGCrawler uses an attacker-side KG rather than attacking KG/GraphRAG and is excluded; provenance-audit integrity (vCause), ASRank/BGP manipulation (ASRogue), and application-only graph security tools are documented exclusions. arXiv batch title API returned HTTP 429; stopped without retrying and independently opened two exact-title arXiv abstract pages via public search. No verified arXiv versions found for the other four papers. Six entries have official proceedings evidence, with no dagger or under-review cases. See work/logs/USENIXSec-2026.md for source limitations, provenance, decisions and checks. Reviewer decision: 'From Zero to Hero' (CREAM) excluded — it perturbs item image/text features of multimodal recommenders; GNN recommenders are among the victims but the graph is not the attack surface.",
+  "papers": [
+    {
+      "title": "BadGraph: Structural Knowledge Isolation Attacks against Graph Retrieval-Augmented Generation",
+      "authors": [
+        "Leiming Yan",
+        "Xinlong Xu",
+        "Ziqiang Li"
+      ],
+      "status": "official",
+      "tag": "BadGraph",
+      "topic": "kg-rag",
+      "idea_en": "BadGraph injects semantically neutral linker documents that create adversarial knowledge-graph substructures, hiding target evidence from GraphRAG retrieval.",
+      "idea_zh": "BadGraph 注入语义中立的连接文档，在知识图谱中构造对抗子结构，使目标证据难以进入 GraphRAG 的检索结果。",
+      "code": "https://github.com/st4ckoverf1ow/BadGraph",
+      "paper": "https://www.usenix.org/conference/usenixsecurity26/presentation/yan-leiming",
+      "evidence": "https://www.usenix.org/conference/usenixsecurity26/presentation/yan-leiming"
+    },
+    {
+      "title": "CTA: Clip-then-Aggregate, a Differentially Private Learning Algorithm for Graph Data",
+      "authors": [
+        "Jianxin Wei"
+      ],
+      "status": "official",
+      "tag": "CTA",
+      "topic": "private-learning",
+      "idea_en": "CTA clips node embeddings before forward aggregation and separately bounds backward gradient components, tightening sensitivity for differentially private end-to-end graph learning.",
+      "idea_zh": "CTA 在前向聚合前裁剪节点嵌入，在反向传播时分别限制梯度分量，以收紧敏感度界并实现端到端差分隐私图学习。",
+      "code": "https://doi.org/10.5281/zenodo.20416326",
+      "paper": "https://www.usenix.org/conference/usenixsecurity26/presentation/wei-jianxin",
+      "evidence": "https://www.usenix.org/conference/usenixsecurity26/presentation/wei-jianxin"
+    },
+    {
+      "title": "Fend for Yourself! Backdoor Purification in Federated Graph Learning with an Evolving Knowledge Anchor",
+      "authors": [
+        "Chengcheng Zhu",
+        "Yunlong Mao",
+        "Jiale Zhang",
+        "Bosen Rao",
+        "Sheng Zhong"
+      ],
+      "status": "official",
+      "tag": "GBHINDER",
+      "topic": "backdoor",
+      "idea_en": "GBHINDER uses trusted historical models to regularize global-model representations against backdoors, then adaptively updates each client's anchor with benign global knowledge.",
+      "idea_zh": "GBHINDER 利用可信历史模型约束全局模型的表示以净化后门，并自适应吸收良性全局知识来更新各客户端的可信锚点。",
+      "code": "https://github.com/CBond00/GraphFL-defense",
+      "paper": "https://www.usenix.org/conference/usenixsecurity26/presentation/zhu-chengcheng",
+      "evidence": "https://www.usenix.org/conference/usenixsecurity26/presentation/zhu-chengcheng"
+    },
+    {
+      "title": "Inference Attacks Against Graph Generative Diffusion Models",
+      "authors": [
+        "Xiuling Wang",
+        "Xin Huang",
+        "Guibo Luo",
+        "Jianliang Xu"
+      ],
+      "status": "official",
+      "topic": "privacy-attack",
+      "idea_en": "Black-box attacks use generated graphs to reconstruct training graphs, estimate training-set properties, and infer graph membership from structural similarity.",
+      "idea_zh": "黑盒攻击利用生成图重建训练图、估计训练集属性，并依据结构相似性推断图是否属于训练集。",
+      "arxiv": "https://arxiv.org/abs/2601.03701",
+      "code": "https://zenodo.org/records/17946102",
+      "paper": "https://www.usenix.org/conference/usenixsecurity26/presentation/wang-xiuling",
+      "evidence": "https://www.usenix.org/conference/usenixsecurity26/presentation/wang-xiuling"
+    },
+    {
+      "title": "TopFeaRe: Locating Critical State of Adversarial Resilience for Graphs Regarding Topology-Feature Entanglement",
+      "authors": [
+        "Xinxin Fan",
+        "Wenxiong Chen",
+        "Quanliang Jing",
+        "Chi Lin",
+        "Shaoye Luo",
+        "Wenbo Song",
+        "Yunfeng Lu"
+      ],
+      "status": "official",
+      "tag": "TopFeaRe",
+      "topic": "robustness",
+      "idea_en": "TopFeaRe models joint topology-feature perturbations as a dynamical system and uses equilibrium-point theory to locate an attack-resilient graph state.",
+      "idea_zh": "TopFeaRe 将拓扑与特征的联合扰动建模为动力系统，并利用平衡点理论定位具有对抗韧性的图状态。",
+      "arxiv": "https://arxiv.org/abs/2604.15370",
+      "code": "https://zenodo.org/records/17920431",
+      "paper": "https://www.usenix.org/conference/usenixsecurity26/presentation/fan",
+      "evidence": "https://www.usenix.org/conference/usenixsecurity26/presentation/fan"
+    }
+  ]
+}

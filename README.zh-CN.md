@@ -11,7 +11,7 @@
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/stargazers"><img src="https://img.shields.io/github/stars/farewellIamLoser/awesome-graph-security?style=flat&color=yellow" alt="Stars"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/commits/main"><img src="https://img.shields.io/github/last-commit/farewellIamLoser/awesome-graph-security?style=flat" alt="Last commit"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat" alt="PRs welcome"></a>
-    <img src="https://img.shields.io/badge/papers-49-blue?style=flat" alt="Papers">
+    <img src="https://img.shields.io/badge/papers-54-blue?style=flat" alt="Papers">
   </p>
 </div>
 
@@ -45,6 +45,7 @@
 <details open>
 <summary><h3 id="update-log">📢 更新日志（北京时间）</h3></summary>
 
+- 2026-12-03 04:33 · 新增 USENIX Sec 2026（5 篇）
 - 2026-12-03 04:33 · 新增 S&amp;P 2026（3 篇）
 - 2026-12-03 04:30 · 新增 ICLR 2025（13 篇）
 - 2026-12-03 04:26 · 新增 NDSS 2026（3 篇）
@@ -98,14 +99,14 @@
 | 自然语言处理 | ACL — <sub>Annual Meeting of the Association for Computational Linguistics</sub> | — | — | — |
 |  | EMNLP — <sub>Conference on Empirical Methods in Natural Language Processing</sub> | — | — | — |
 | 安全与隐私 | S&amp;P — <sub>IEEE Symposium on Security and Privacy</sub> | 1 | 3 | — |
-|  | USENIX Sec — <sub>USENIX Security Symposium</sub> | 3 | — | — |
+|  | USENIX Sec — <sub>USENIX Security Symposium</sub> | 3 | 5 | — |
 |  | CCS — <sub>ACM SIGSAC Conference on Computer and Communications Security</sub> | 6 | — | — |
 |  | NDSS — <sub>Network and Distributed System Security Symposium</sub> | 1 | 3 | — |
 |  | PoPETs — <sub>Proceedings on Privacy Enhancing Technologies</sub> | — | — | — |
 | 数据库 | SIGMOD — <sub>ACM SIGMOD International Conference on Management of Data</sub> | — | — | — |
 |  | VLDB — <sub>Proceedings of the VLDB Endowment (PVLDB)</sub> | — | — | — |
 |  | ICDE — <sub>IEEE International Conference on Data Engineering</sub> | — | — | — |
-| **合计** | **49** | 43 | 6 | 0 |
+| **合计** | **54** | 43 | 11 | 0 |
 
 `—` = 尚未收录或尚未公布；`0` = 已核查，无相关论文。
 
@@ -131,11 +132,12 @@
 
 
 <details open>
-<summary><h2 id="robustness">🛡️ 对抗鲁棒性与防御 (7)</h2></summary>
+<summary><h2 id="robustness">🛡️ 对抗鲁棒性与防御 (8)</h2></summary>
 
 | **发表** | **标题** | **核心思路** | **链接** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
 | S&amp;P<br><sup>2026</sup> | Are LLM-Enhanced Graph Neural Networks Robust Against Poisoning Attacks? <br> <sup><sub>*Yuhang Ma, Jie Wang, Zheng Yan*</sub></sup> | 该框架组合不同语言模型特征增强器与 GNN 骨干，在结构及字符、词、句子级投毒下评估鲁棒性并分析其成因。 | [论文](https://doi.org/10.1109/sp63933.2026.00212)\|[arXiv](https://arxiv.org/abs/2603.26105)\|[代码](https://github.com/CyberAlSec/LLMEGNNRP) |
+| USENIX Sec<br><sup>2026</sup> | TopFeaRe: Locating Critical State of Adversarial Resilience for Graphs Regarding Topology-Feature Entanglement `TopFeaRe` <br> <sup><sub>*Xinxin Fan, Wenxiong Chen, Quanliang Jing, Chi Lin, Shaoye Luo, Wenbo Song, et al.*</sub></sup> | TopFeaRe 将拓扑与特征的联合扰动建模为动力系统，并利用平衡点理论定位具有对抗韧性的图状态。 | [论文](https://www.usenix.org/conference/usenixsecurity26/presentation/fan)\|[arXiv](https://arxiv.org/abs/2604.15370)\|[代码](https://zenodo.org/records/17920431) |
 | ICLR<br><sup>2025</sup> | GPromptShield: Elevating Resilience in Graph Prompt Tuning Against Adversarial Attacks `GPromptShield` <br> <sup><sub>*Shuhan Song, Ping Li, Ming Dun, Maolei Huang, Huawei Cao, Xiaochun Ye*</sub></sup> | GPromptShield 结合特征空间中的混合防御提示与鲁棒调优，抑制下游图中的不可靠信息并增强有效信号。 | [论文](https://openreview.net/forum?id=yCN4yI6zhH)\|[arXiv](https://arxiv.org/abs/2611.20621)\|[代码](https://github.com/GTLSysGraph/GPromptShield) |
 | ICLR<br><sup>2025</sup> | Towards Generalization Bounds of GCNs for Adversarially Robust Node Classification <br> <sup><sub>*Wen Wen, Han Li, Tieliang Gong, Hong Chen*</sub></sup> | 对抗传导 Rademacher 界将 GCN 在范数有界特征扰动下的泛化误差与特征维度、图归一化及权重正则化联系起来。 | [论文](https://openreview.net/forum?id=cp3aW7C5tD) |
 | KDD<br><sup>2025</sup> | Can Large Language Models Improve the Adversarial Robustness of Graph Neural Networks? `LLM4RGNN` <br> <sup><sub>*Zhongjian Zhang, Xiao Wang, Huichi Zhou, Yue Yu, Mengmei Zhang, Cheng Yang, et al.*</sub></sup> | LLM4RGNN 将 GPT-4 推理能力蒸馏到本地大模型以识别恶意边，并用语言模型边预测器补回重要缺失边来修复图结构。 | [论文](https://doi.org/10.1145/3690624.3709256)\|[arXiv](https://arxiv.org/abs/2408.08685)\|[代码](https://github.com/zhongjian-zhang/LLM4RGNN) |
@@ -165,10 +167,11 @@
 
 
 <details open>
-<summary><h2 id="backdoor">🚪 后门攻击与防御 (4)</h2></summary>
+<summary><h2 id="backdoor">🚪 后门攻击与防御 (5)</h2></summary>
 
 | **发表** | **标题** | **核心思路** | **链接** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
+| USENIX Sec<br><sup>2026</sup> | Fend for Yourself! Backdoor Purification in Federated Graph Learning with an Evolving Knowledge Anchor `GBHINDER` <br> <sup><sub>*Chengcheng Zhu, Yunlong Mao, Jiale Zhang, Bosen Rao, Sheng Zhong*</sub></sup> | GBHINDER 利用可信历史模型约束全局模型的表示以净化后门，并自适应吸收良性全局知识来更新各客户端的可信锚点。 | [论文](https://www.usenix.org/conference/usenixsecurity26/presentation/zhu-chengcheng)\|[代码](https://github.com/CBond00/GraphFL-defense) |
 | ICLR<br><sup>2025</sup> | Energy-based Backdoor Defense Against Federated Graph Learning `FedTGE` <br> <sup><sub>*Guancheng Wan, Zitong Shi, Wenke Huang, Guibin Zhang, Dacheng Tao, Mang Ye*</sub></sup> | FedTGE 通过本地能量建模区分良性与恶意客户端，再在服务器端图上传播能量以调整联邦聚合权重。 | [论文](https://openreview.net/forum?id=5Jc7r5aqHJ)\|[代码](https://github.com/ZitongShi/fedTGE) |
 | ICLR<br><sup>2025</sup> | Robustness Inspired Graph Backdoor Defense `RIGBD` <br> <sup><sub>*Zhiwei Zhang, Minhua Lin, Junjie Xu, Zongyu Wu, Enyan Dai, Suhang Wang*</sub></sup> | RIGBD 根据随机删边时的预测方差识别中毒节点，再通过鲁棒训练抑制残余图后门触发器。 | [论文](https://openreview.net/forum?id=trKNi4IUiP)\|[arXiv](https://arxiv.org/abs/2406.09836)\|[代码](https://github.com/zzwjames/RIGBD) |
 | KDD<br><sup>2025</sup> | Are You Using Reliable Graph Prompts? Trojan Prompt Attacks on Graph Neural Networks `TGPA` <br> <sup><sub>*Minhua Lin, Zhiwei Zhang, Enyan Dai, Zongyu Wu, Yilong Wang, Xiang Zhang, et al.*</sub></sup> | TGPA 在冻结预训练 GNN 编码器时向图提示植入触发器，并通过抗微调投毒使后门在下游适配后仍然生效。 | [论文](https://doi.org/10.1145/3711896.3736845)\|[arXiv](https://arxiv.org/abs/2410.13974)\|[代码](https://github.com/ventr1c/TPGA) |
@@ -181,10 +184,11 @@
 
 
 <details open>
-<summary><h2 id="privacy-attack">🔍 隐私攻击：成员、属性与链接推断及重构 (3)</h2></summary>
+<summary><h2 id="privacy-attack">🔍 隐私攻击：成员、属性与链接推断及重构 (4)</h2></summary>
 
 | **发表** | **标题** | **核心思路** | **链接** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
+| USENIX Sec<br><sup>2026</sup> | Inference Attacks Against Graph Generative Diffusion Models <br> <sup><sub>*Xiuling Wang, Xin Huang, Guibo Luo, Jianliang Xu*</sub></sup> | 黑盒攻击利用生成图重建训练图、估计训练集属性，并依据结构相似性推断图是否属于训练集。 | [论文](https://www.usenix.org/conference/usenixsecurity26/presentation/wang-xiuling)\|[arXiv](https://arxiv.org/abs/2601.03701)\|[代码](https://zenodo.org/records/17946102) |
 | ICLR<br><sup>2025</sup> | GRAIN: Exact Graph Reconstruction from Gradients `GRAIN` <br> <sup><sub>*Maria Drencheva, Ivo Petrov, Maximilian Baader, Dimitar I. Dimitrov, Martin Vechev*</sub></sup> | GRAIN 利用 GNN 梯度的低秩结构重建并筛选客户端子图，再拼接子图以恢复图结构与节点特征。 | [论文](https://openreview.net/forum?id=7bAjVh3CG3)\|[arXiv](https://arxiv.org/abs/2503.01838)\|[代码](https://github.com/insait-institute/GRAIN) |
 | KDD<br><sup>2025</sup> | GRAND : Graph Reconstruction from Potential Partial Adjacency and Neighborhood Data `GRAND` <br> <sup><sub>*Sofiane Azogagh, Zelma Aubin Birba, Josée Desharnais, Sébastien Gambs, Marc-Olivier Killijian, Nadia Tawbi*</sub></sup> | GRAND 利用公开的共同邻居矩阵重建邻接关系，并可结合部分已知边，揭示安全图计算输出中的结构泄露。 | [论文](https://doi.org/10.1145/3711896.3736988)\|[arXiv](https://arxiv.org/abs/2412.02329) |
 | KDD<br><sup>2025</sup> | Stealing Training Graphs from Graph Neural Networks `GraphSteal` <br> <sup><sub>*Minhua Lin, Enyan Dai, Junjie Xu, Jinyuan Jia, Xiang Zhang, Suhang Wang*</sub></sup> | GraphSteal 优化扩散噪声生成候选图，再利用已训练 GNN 的参数筛选接近其私有训练集的图。 | [论文](https://doi.org/10.1145/3690624.3709289)\|[arXiv](https://arxiv.org/abs/2411.11197)\|[代码](https://github.com/ventr1c/GraphSteal) |
@@ -209,10 +213,11 @@
 
 
 <details open>
-<summary><h2 id="private-learning">🔐 差分隐私、联邦图学习与隐私图分析 (22)</h2></summary>
+<summary><h2 id="private-learning">🔐 差分隐私、联邦图学习与隐私图分析 (23)</h2></summary>
 
 | **发表** | **标题** | **核心思路** | **链接** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
+| USENIX Sec<br><sup>2026</sup> | CTA: Clip-then-Aggregate, a Differentially Private Learning Algorithm for Graph Data `CTA` <br> <sup><sub>*Jianxin Wei*</sub></sup> | CTA 在前向聚合前裁剪节点嵌入，在反向传播时分别限制梯度分量，以收紧敏感度界并实现端到端差分隐私图学习。 | [论文](https://www.usenix.org/conference/usenixsecurity26/presentation/wei-jianxin)\|[代码](https://doi.org/10.5281/zenodo.20416326) |
 | NDSS<br><sup>2026</sup> | Convergent Privacy Framework for Multi-layer GNNs through Contractive Message Passing `CARIBOU` <br> <sup><sub>*Yu Zheng, Chenang Li, Zhou Li, Qingsong Wang*</sub></sup> | CARIBOU 在加噪消息传递中结合收缩图层与隐私放大，使多层 GNN 的隐私开销随深度收敛，而非线性增长。 | [论文](https://www.ndss-symposium.org/ndss-paper/convergent-privacy-framework-for-multi-layer-gnns-through-contractive-message-passing/)\|[arXiv](https://arxiv.org/abs/2506.22727)\|[代码](https://github.com/yuzhengcuhk/caribou-public) |
 | NDSS<br><sup>2026</sup> | Entente: Cross-silo Intrusion Detection on Network Log Graphs with Federated Learning `ENTENTE` <br> <sup><sub>*Jiacen Xu, Chenang Li, Yu Zheng, Zhou Li*</sub></sup> | ENTENTE 结合参考图合成、图草图与自适应贡献缩放，在不集中日志的情况下训练跨机构 GNN，并限制投毒影响。 | [论文](https://www.ndss-symposium.org/ndss-paper/entente-cross-silo-intrusion-detection-on-network-log-graphs-with-federated-learning/)\|[arXiv](https://arxiv.org/abs/2503.14284)\|[代码](https://github.com/uci-dsp-lab/ENTENTE) |
 | NDSS<br><sup>2026</sup> | PACS: Privacy-Preserving Attribute-Driven Community Search over Attributed Graphs `PACS` <br> <sup><sub>*Fangyuan Sun, Yaxi Yang, Jia Yu, Jianying Zhou*</sub></sup> | PACS 以内积加密的社区索引评估加密属性分数，并用 BGN 加密边表检索社区，避免暴露图结构和搜索结果。 | [论文](https://www.ndss-symposium.org/ndss-paper/pacs-privacy-preserving-attribute-driven-community-search-over-attributed-graphs/)\|[代码](https://github.com/sakurasfy/PACS) |
@@ -270,11 +275,12 @@
 
 
 <details open>
-<summary><h2 id="kg-rag">🕸️ 知识图谱与 Graph RAG 安全 (1)</h2></summary>
+<summary><h2 id="kg-rag">🕸️ 知识图谱与 Graph RAG 安全 (2)</h2></summary>
 
 | **发表** | **标题** | **核心思路** | **链接** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
 | S&amp;P<br><sup>2026</sup> | GraphRAG Under Fire `GRAGPoison` <br> <sup><sub>*Jiacheng Liang, Yuhui Wang, Changjiang Li, Tanqiu Jiang, Rongyi Zhu, Neil Gong, et al.*</sub></sup> | GRAGPoison 针对多个查询共享的关系，通过连贯的投毒叙事注入并强化虚假知识图谱关系，同时误导多个 GraphRAG 回答。 | [论文](https://doi.org/10.1109/sp63933.2026.00070)\|[arXiv](https://arxiv.org/abs/2501.14050)\|[代码](https://github.com/JACKPURCELL/GraphRAG_Under_Fire) |
+| USENIX Sec<br><sup>2026</sup> | BadGraph: Structural Knowledge Isolation Attacks against Graph Retrieval-Augmented Generation `BadGraph` <br> <sup><sub>*Leiming Yan, Xinlong Xu, Ziqiang Li*</sub></sup> | BadGraph 注入语义中立的连接文档，在知识图谱中构造对抗子结构，使目标证据难以进入 GraphRAG 的检索结果。 | [论文](https://www.usenix.org/conference/usenixsecurity26/presentation/yan-leiming)\|[代码](https://github.com/st4ckoverf1ow/BadGraph) |
 
 </details>
 
