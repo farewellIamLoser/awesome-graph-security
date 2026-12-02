@@ -1,0 +1,338 @@
+{
+  "venue": "ICML",
+  "year": 2026,
+  "edition": "ICML 2026, Seoul",
+  "checked_on": "2026-12-02",
+  "sources": [
+    "https://icml.cc/static/virtual/data/icml-2026-orals-posters.json",
+    "https://icml.cc/static/virtual/data/icml-2026-abstracts.json",
+    "https://icml.cc/virtual/2026/papers.html",
+    "https://proceedings.mlr.press/",
+    "https://proceedings.mlr.press/v306/",
+    "https://proceedings.mlr.press/v306/assets/bib/bibliography.bib",
+    "https://proceedings.mlr.press/v306/arafat26a.html",
+    "https://proceedings.mlr.press/v306/mukherjee26a.html",
+    "https://proceedings.mlr.press/v306/gosch26a.html",
+    "https://proceedings.mlr.press/v306/chen26cr.html",
+    "https://proceedings.mlr.press/v306/chen26b.html",
+    "https://proceedings.mlr.press/v306/mo26a.html",
+    "https://proceedings.mlr.press/v306/tang26b.html",
+    "https://proceedings.mlr.press/v306/li26fv.html",
+    "https://proceedings.mlr.press/v306/liu26b.html",
+    "https://proceedings.mlr.press/v306/chen26gu.html",
+    "https://proceedings.mlr.press/v306/yu26ax.html",
+    "https://proceedings.mlr.press/v306/huang26k.html",
+    "https://proceedings.mlr.press/v306/yan26i.html",
+    "https://proceedings.mlr.press/v306/agbaje26a.html",
+    "https://proceedings.mlr.press/v306/zhang26ch.html",
+    "https://proceedings.mlr.press/v306/downer26a.html"
+  ],
+  "notes": "Enumerated 6,554 unique official accepted papers (6,341 Main; 213 Position): all 6,552 PMLR Volume 306 papers plus two virtual-list-only out-of-scope entries. Removed 168 duplicate oral display rows and excluded 75 journal-to-conference/other display rows. Screened every title and abstract using both the virtual cache (6,554 abstracts) and publisher bibliography (6,552 abstracts), retaining 992 candidates including safety nets. All 16 inclusions have individually opened PMLR pages; full authors and mechanisms use publisher metadata. FlatLand has an erroneous virtual abstract, corrected from PMLR. Eight FGL papers are included under the explicit all-FGL exception, without claiming DP guarantees for ordinary FGL. The arXiv exact-title export query returned six title-matched records; unconfirmed optional links are omitted. Seven official code links returned HTTP 200; an embedded space in the DPRSC Software URL was normalized. No encountered CAPTCHA, 429, or challenge was bypassed; OpenReview and other known protected sources were not requested. See work/logs/ICML-2026.md for reproducible screening, borderline decisions, metadata differences, and validation.",
+  "papers": [
+    {
+      "title": "Adversarial Attacks and Robust Training for Hypergraph Neural Networks",
+      "authors": [
+        "Naheed Anjum Arafat",
+        "Debabrota Basu",
+        "Yulia Gel",
+        "Danda B. Rawat"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "adv-attack",
+      "idea_en": "MeLA uses hypergraph-Laplacian meta-objectives to optimize budgeted gray-box structure and feature attacks, then trains HGNNs adversarially against them.",
+      "idea_zh": "MeLA 利用超图拉普拉斯元目标优化有预算的灰盒结构与特征攻击，再以对抗训练增强 HGNN 的防御。",
+      "paper": "https://proceedings.mlr.press/v306/arafat26a.html",
+      "evidence": "https://proceedings.mlr.press/v306/arafat26a.html",
+      "tag": "MeLA",
+      "code": "https://github.com/toggled/mela"
+    },
+    {
+      "title": "BOCLOAK: Optimal Transport-Guided Adversarial Attacks on Graph Neural Network-Based Bot Detection",
+      "authors": [
+        "Kunal Mukherjee",
+        "Zulfikar Alom",
+        "Tran Gia Bao Ngo",
+        "Cuneyt Gurcan Akcora",
+        "Murat Kantarcioglu"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "adv-attack",
+      "idea_en": "BOCLOAK learns optimal transport over spatio-temporal neighbor features and decodes its plans into sparse, plausible edge edits that evade GNN bot detectors under real-world constraints.",
+      "idea_zh": "BOCLOAK 在时空邻居特征上学习最优传输，并将方案解码为稀疏、合理的边修改，在现实约束下规避 GNN 机器人检测器。",
+      "paper": "https://proceedings.mlr.press/v306/mukherjee26a.html",
+      "evidence": "https://proceedings.mlr.press/v306/mukherjee26a.html",
+      "tag": "BOCLOAK",
+      "code": "https://github.com/kunmukh/bocloak"
+    },
+    {
+      "title": "Certifying Graph Neural Networks Against Label and Structure Poisoning",
+      "authors": [
+        "Lukas Gosch",
+        "Xichuan Chen",
+        "Yan Scholten",
+        "Stephan Günnemann"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "certified",
+      "idea_en": "ST-GPA enriches sparse graph partitions with self-trained pseudo-labels and synthetic edges, then aggregates partition predictions to certify label and structure poisoning robustness.",
+      "idea_zh": "ST-GPA 以自训练伪标签和合成边充实稀疏图分区，再聚合各分区预测，认证对标签与结构投毒的鲁棒性。",
+      "paper": "https://proceedings.mlr.press/v306/gosch26a.html",
+      "evidence": "https://proceedings.mlr.press/v306/gosch26a.html",
+      "tag": "ST-GPA",
+      "arxiv": "https://arxiv.org/abs/2611.03350",
+      "code": "https://github.com/p-CXTN/ST-GPA"
+    },
+    {
+      "title": "DANCE: Dynamic, Available, Neighbor-gated Condensation for Federated Text-Attributed Graphs",
+      "authors": [
+        "Zekai Chen",
+        "Haodong Lu",
+        "Xunkai Li",
+        "Henan Sun",
+        "Jia Li",
+        "Hongchao Qin",
+        "Rong-Hua Li",
+        "Guoren Wang"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "private-learning",
+      "idea_en": "DANCE refreshes condensed text-attributed client graphs each federated round using the current global model and retains evidence packs linking predictions to neighbors and text spans.",
+      "idea_zh": "DANCE 在每轮联邦训练中用当前全局模型更新压缩后的文本属性客户端图，并保留将预测追溯至邻居和文本片段的证据包。",
+      "paper": "https://proceedings.mlr.press/v306/chen26cr.html",
+      "evidence": "https://proceedings.mlr.press/v306/chen26cr.html",
+      "tag": "DANCE",
+      "arxiv": "https://arxiv.org/abs/2601.16519"
+    },
+    {
+      "title": "Differentially Private Range Subgraph Counting",
+      "authors": [
+        "Xian Chen",
+        "Ruobing Bai",
+        "Pan Peng"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "private-learning",
+      "idea_en": "DPRSC projects range-induced subgraph counts into weighted orthogonal range queries, using range trees and local sensitivity estimates for differentially private answers.",
+      "idea_zh": "DPRSC 将范围诱导子图计数投影为加权正交范围查询，利用范围树与局部敏感度估计提供差分隐私答案。",
+      "paper": "https://proceedings.mlr.press/v306/chen26b.html",
+      "evidence": "https://proceedings.mlr.press/v306/chen26b.html",
+      "tag": "DPRSC",
+      "arxiv": "https://arxiv.org/abs/2606.08179",
+      "code": "https://github.com/Airleave/DPRSC"
+    },
+    {
+      "title": "Entangled No More: Multi-Domain Decoupling for Robust Dynamic Graph Neural Networks",
+      "authors": [
+        "Youda Mo",
+        "Chaobo He",
+        "Junwei Cheng",
+        "Peng Mei",
+        "Quanlong Guan"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "robustness",
+      "idea_en": "DeR-Mamba combines kernel Kalman structural estimation, adversarial-aware cross-frequency purification, and selective temporal state-space scanning to defend dynamic GNNs.",
+      "idea_zh": "DeR-Mamba 结合核 Kalman 结构估计、对抗感知的跨频净化与选择性时序状态空间扫描，增强动态图神经网络的防御。",
+      "paper": "https://proceedings.mlr.press/v306/mo26a.html",
+      "evidence": "https://proceedings.mlr.press/v306/mo26a.html",
+      "tag": "DeR-Mamba"
+    },
+    {
+      "title": "Federated Graph Learning via Structure-Aware Fusion Using a Kalman Framework with Learnable Dynamics",
+      "authors": [
+        "Bisheng Tang",
+        "Xiaojun Chen"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "private-learning",
+      "idea_en": "Fed-Kalter filters feature-induced structural noise with learnable Kalman-style graph convolutions and federates only structural parameters while keeping personalization local.",
+      "idea_zh": "Fed-Kalter 通过可学习的 Kalman 式图卷积滤除特征引入的结构噪声，仅聚合结构参数，将个性化知识保留在本地。",
+      "paper": "https://proceedings.mlr.press/v306/tang26b.html",
+      "evidence": "https://proceedings.mlr.press/v306/tang26b.html",
+      "tag": "Fed-Kalter"
+    },
+    {
+      "title": "FedRGL: Robust Federated Graph Learning under Label Noise",
+      "authors": [
+        "De Li",
+        "Zhou Tan",
+        "Qiyu Li",
+        "Zeming Gan",
+        "Tiange Xia",
+        "Chunpei Li",
+        "Xianxian Li"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "private-learning",
+      "idea_en": "FedRGL filters noisy nodes using global/local consistency and class-aware thresholds, pseudo-labels them through graph augmentation, and aggregates clients by predictive entropy.",
+      "idea_zh": "FedRGL 结合全局与局部一致性及类别感知阈值筛选噪声节点，以图增强赋予伪标签，并按预测熵聚合客户端。",
+      "paper": "https://proceedings.mlr.press/v306/li26fv.html",
+      "evidence": "https://proceedings.mlr.press/v306/li26fv.html",
+      "tag": "FedRGL",
+      "code": "https://github.com/LDer66/FEDRGL-ICML26"
+    },
+    {
+      "title": "FlatLand: Personalized Graph Federated Learning via Tailored Lorentz Space",
+      "authors": [
+        "Jiahong Liu",
+        "Ram Samarth B B",
+        "Xinyu Fu",
+        "Menglin Yang",
+        "Weixi Zhang",
+        "Zhitao Ying",
+        "Irwin King"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "private-learning",
+      "idea_en": "FlatLand embeds each client graph in a tailored Lorentz space, keeping time-like parameters personalized while aggregating shared space-like parameters across clients.",
+      "idea_zh": "FlatLand 将各客户端图嵌入定制的 Lorentz 空间，保留时间样参数以实现个性化，并跨客户端聚合共享的空间样参数。",
+      "paper": "https://proceedings.mlr.press/v306/liu26b.html",
+      "evidence": "https://proceedings.mlr.press/v306/liu26b.html",
+      "tag": "FlatLand",
+      "arxiv": "https://arxiv.org/abs/2608.21096"
+    },
+    {
+      "title": "GraphP-FL: Personalized Federated Graph Learning via Dynamic Structure Awareness and Fisher Information Elastic Alignment",
+      "authors": [
+        "Haoyu Chen",
+        "Zening Zhao",
+        "Jinsong Wang",
+        "Kai Shi",
+        "Zongpu Wei",
+        "Jianhao Li"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "private-learning",
+      "idea_en": "GraphP-FL reconstructs local graph topology through self-supervision and uses Fisher-weighted elastic parameter alignment to preserve local knowledge during federated adaptation.",
+      "idea_zh": "GraphP-FL 通过自监督重建本地图拓扑，并以 Fisher 加权弹性参数对齐，在联邦适配中保留本地知识。",
+      "paper": "https://proceedings.mlr.press/v306/chen26gu.html",
+      "evidence": "https://proceedings.mlr.press/v306/chen26gu.html",
+      "tag": "GraphP-FL"
+    },
+    {
+      "title": "Heterogeneity-Aware Knowledge Sharing for Graph Federated Learning",
+      "authors": [
+        "Wentao Yu",
+        "Sheng Wan",
+        "Shuo Chen",
+        "Bo Han",
+        "Chen Gong"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "private-learning",
+      "idea_en": "FedSSA clusters clients by variational class-wise node distributions and spectral energy, then aligns local semantic distributions and spectral GNNs with cluster representatives.",
+      "idea_zh": "FedSSA 根据变分建模的类别节点分布与谱能量对客户端分组，再将本地语义分布及谱 GNN 与组级代表对齐。",
+      "paper": "https://proceedings.mlr.press/v306/yu26ax.html",
+      "evidence": "https://proceedings.mlr.press/v306/yu26ax.html",
+      "tag": "FedSSA",
+      "arxiv": "https://arxiv.org/abs/2601.21589",
+      "code": "https://github.com/blgpb/FedSSA"
+    },
+    {
+      "title": "Homophily-Heterogeneity Gradient Surgery for Federated Graph Learning",
+      "authors": [
+        "Sujia Huang",
+        "Lele Fu",
+        "Shunxin Xiao",
+        "Xiaoya Zhang",
+        "Chunyan Xu",
+        "Tong Zhang",
+        "Bo Huang",
+        "Zhen Cui"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "private-learning",
+      "idea_en": "FedGCM groups clients by graph homophily and applies residual-projection gradient surgery to remove inter-group conflicts before sending group-wise federated updates.",
+      "idea_zh": "FedGCM 按图同配性对客户端分组，通过残差投影梯度手术消除组间冲突，再传递组级联邦更新。",
+      "paper": "https://proceedings.mlr.press/v306/huang26k.html",
+      "evidence": "https://proceedings.mlr.press/v306/huang26k.html",
+      "tag": "FedGCM"
+    },
+    {
+      "title": "MV-FGAD: Towards Efficient and Effective Federated Graph Anomaly Detection via Multi-view Learning",
+      "authors": [
+        "Junyi Yan",
+        "Ke Liang",
+        "Hao Yu",
+        "Meng Liu",
+        "Hao Tan",
+        "Tianrui Liu",
+        "Jun-Jie Huang",
+        "Xinwang Liu"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "private-learning",
+      "idea_en": "MV-FGAD federates shared knowledge to refine local graph topology, learns multiple anomaly views, and scores nodes with Mahalanobis distances to detect weak anomalies.",
+      "idea_zh": "MV-FGAD 通过联邦共享知识优化本地图拓扑，学习多种异常视图，并以 Mahalanobis 距离为节点评分以检测弱异常。",
+      "paper": "https://proceedings.mlr.press/v306/yan26i.html",
+      "evidence": "https://proceedings.mlr.press/v306/yan26i.html",
+      "tag": "MV-FGAD",
+      "code": "https://github.com/Junyi-Yan/MV-FGAD"
+    },
+    {
+      "title": "Revisiting Asymmetries in Black-box Link Stealing against Graph Neural Networks",
+      "authors": [
+        "Paul Agbaje",
+        "Habeeb Olufowobi"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "privacy-attack",
+      "idea_en": "Reconditions posterior-space geometry to separate same-class node pairs, exposing private training edges through black-box GNN link inference at very low false-positive rates.",
+      "idea_zh": "通过重整后验空间几何结构分离同类节点对，在极低误报率下利用黑盒 GNN 链接推断揭露私有训练边。",
+      "paper": "https://proceedings.mlr.press/v306/agbaje26a.html",
+      "evidence": "https://proceedings.mlr.press/v306/agbaje26a.html"
+    },
+    {
+      "title": "Uncertainty-Constrained Trustworthiness for Graph Learning",
+      "authors": [
+        "Chunhui Zhang",
+        "Pengqi Li",
+        "Lizhong Ding",
+        "Ye Yuan",
+        "Peng Yang",
+        "Changsheng Li",
+        "Guoren Wang"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "robustness",
+      "idea_en": "DICT minimizes worst-case risk over graph topology, feature, and label uncertainty, using strong duality and local Lipschitz bounds to obtain a tractable finite-dimensional min-max objective.",
+      "idea_zh": "DICT 在图拓扑、特征与标签的不确定集合上最小化最坏风险，借助强对偶与局部 Lipschitz 界得到可解的有限维极小极大目标。",
+      "paper": "https://proceedings.mlr.press/v306/zhang26ch.html",
+      "evidence": "https://proceedings.mlr.press/v306/zhang26ch.html",
+      "tag": "DICT"
+    },
+    {
+      "title": "Watermarking Graph Neural Networks via Explanations for Ownership Protection",
+      "authors": [
+        "Jane Downer",
+        "Yingdan Shi",
+        "Ziyan Liu",
+        "Ren Wang",
+        "Binghui Wang"
+      ],
+      "status": "official",
+      "track": "Main",
+      "topic": "ip-protection",
+      "idea_en": "Embeds statistically distinctive watermarks in GNN explanations without altering training data, verifying ownership through significance tests rather than intentional misclassification.",
+      "idea_zh": "在不修改训练数据的情况下向 GNN 解释嵌入具有统计区分性的水印，通过显著性检验而非故意误分类验证所有权。",
+      "paper": "https://proceedings.mlr.press/v306/downer26a.html",
+      "evidence": "https://proceedings.mlr.press/v306/downer26a.html",
+      "arxiv": "https://arxiv.org/abs/2501.05614"
+    }
+  ]
+}

@@ -10,7 +10,7 @@
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/stargazers"><img src="https://img.shields.io/github/stars/farewellIamLoser/awesome-graph-security?style=flat&color=yellow" alt="Stars"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/commits/main"><img src="https://img.shields.io/github/last-commit/farewellIamLoser/awesome-graph-security?style=flat" alt="Last commit"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat" alt="PRs welcome"></a>
-    <img src="https://img.shields.io/badge/papers-101-blue?style=flat" alt="Papers">
+    <img src="https://img.shields.io/badge/papers-117-blue?style=flat" alt="Papers">
   </p>
 </div>
 
@@ -44,6 +44,7 @@
 <details open>
 <summary><h3 id="update-log">📢 Update Log (Beijing Time, UTC+8)</h3></summary>
 
+- 2026-12-03 04:51 · Added ICML 2026 (16 papers)
 - 2026-12-03 04:51 · Added ICML 2025 (15 papers)
 - 2026-12-03 04:41 · Added NeurIPS 2025 (23 papers)
 - 2026-12-03 04:36 · Added ICLR 2026 (9 papers)
@@ -88,7 +89,7 @@
 | Area | Venue | 2025 | 2026 | 2027 |
 | :--- | :--- | :---: | :---: | :---: |
 | Machine Learning | ICLR — <sub>International Conference on Learning Representations</sub> | 13 | 9 | — |
-|  | ICML — <sub>International Conference on Machine Learning</sub> | 15 | — | — |
+|  | ICML — <sub>International Conference on Machine Learning</sub> | 15 | 16 | — |
 |  | NeurIPS — <sub>Conference on Neural Information Processing Systems</sub> | 23 | — | — |
 |  | LoG — <sub>Learning on Graphs Conference</sub> | — | — | — |
 | Data Mining &amp; Web | KDD — <sub>ACM SIGKDD Conference on Knowledge Discovery and Data Mining</sub> | 19 | — | — |
@@ -108,7 +109,7 @@
 | Databases | SIGMOD — <sub>ACM SIGMOD International Conference on Management of Data</sub> | — | — | — |
 |  | VLDB — <sub>Proceedings of the VLDB Endowment (PVLDB)</sub> | — | — | — |
 |  | ICDE — <sub>IEEE International Conference on Data Engineering</sub> | — | — | — |
-| **Total** | **101** | 81 | 20 | 0 |
+| **Total** | **117** | 81 | 36 | 0 |
 
 `—` = not yet included or not yet announced; `0` = checked, no matching papers.
 
@@ -117,12 +118,14 @@
 
 
 <details open>
-<summary><h2 id="adv-attack">⚔️ Adversarial Attacks (Evasion &amp; Poisoning) (9)</h2></summary>
+<summary><h2 id="adv-attack">⚔️ Adversarial Attacks (Evasion &amp; Poisoning) (11)</h2></summary>
 
 | **Pub.** | **Title** | **Key Idea** | **Links** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
 | ICLR<br><sup>2026</sup> | EvA: Evolutionary Attacks on Graphs `EvA` <br> <sup><sub>*Mohammad Sadegh Akhondzadeh, Soroush H. Zargarbashi, Jimin Cao, Aleksandar Bojchevski*</sub></sup> | EvA directly searches discrete graph edge perturbations with a sparse evolutionary algorithm and divide-and-conquer strategy, attacking black-box GNN accuracy, robustness certificates and conformal sets. | [Paper](https://openreview.net/forum?id=EzXzGRngYb)\|[arXiv](https://arxiv.org/abs/2507.08212)\|[Code](https://github.com/UoC-tail/EvA) |
 | ICLR<br><sup>2026</sup> | GNN Explanations that do not Explain and How to find Them <br> <sup><sub>*Steve Azzolin, Stefano Teso, Bruno Lepri, Andrea Passerini, Sagar Malhotra*</sub></sup> | Shows how maliciously planted SE-GNN explanations hide sensitive-attribute use despite accurate predictions, and audits these degenerate explanations with a faithfulness metric. | [Paper](https://openreview.net/forum?id=HBcgLe6NZD)\|[arXiv](https://arxiv.org/abs/2601.20815)\|[Code](https://github.com/steveazzolin/gnn_deg_expl) |
+| ICML<br><sup>2026</sup> | Adversarial Attacks and Robust Training for Hypergraph Neural Networks `MeLA` <br> <sup><sub>*Naheed Anjum Arafat, Debabrota Basu, Yulia Gel, Danda B. Rawat*</sub></sup> | MeLA uses hypergraph-Laplacian meta-objectives to optimize budgeted gray-box structure and feature attacks, then trains HGNNs adversarially against them. | [Paper](https://proceedings.mlr.press/v306/arafat26a.html)\|[Code](https://github.com/toggled/mela) |
+| ICML<br><sup>2026</sup> | BOCLOAK: Optimal Transport-Guided Adversarial Attacks on Graph Neural Network-Based Bot Detection `BOCLOAK` <br> <sup><sub>*Kunal Mukherjee, Zulfikar Alom, Tran Gia Bao Ngo, Cuneyt Gurcan Akcora, Murat Kantarcioglu*</sub></sup> | BOCLOAK learns optimal transport over spatio-temporal neighbor features and decodes its plans into sparse, plausible edge edits that evade GNN bot detectors under real-world constraints. | [Paper](https://proceedings.mlr.press/v306/mukherjee26a.html)\|[Code](https://github.com/kunmukh/bocloak) |
 | S&amp;P<br><sup>2026</sup> | A Context Is Worth a Thousand Lies: Evading Intrusion Detectors via Intelligent Context Distortion `Contorter` <br> <sup><sub>*Magdy Nasr, Vansh Rastogi, Azadeh Tabiban*</sub></sup> | Contorter selects benign same-type nodes with similar learned contexts and replicates their edges around malicious nodes to shift embeddings and evade provenance-graph detectors. | [Paper](https://doi.org/10.1109/sp63933.2026.00202)\|[Code](https://github.com/focusResearchLab/Contorter) |
 | ICLR<br><sup>2025</sup> | GOttack: Universal Adversarial Attacks on Graph Neural Networks via Graph Orbits Learning `GOttack` <br> <sup><sub>*Zulfikar Alom, Tran Gia Bao Ngo, Murat Kantarcioglu, Cuneyt Akcora*</sub></sup> | GOttack exploits graph-orbit topology to select subtle structural modifications that cause GNNs to misclassify target nodes. | [Paper](https://openreview.net/forum?id=YbURbViE7l)\|[Code](https://github.com/cakcora/GOttack) |
 | ICML<br><sup>2025</sup> | HyperNear: Unnoticeable Node Injection Attacks on Hypergraph Neural Networks `HyperNear` <br> <sup><sub>*Tingyi Cai, Yunliang Jiang, Ming Li, Lu Bai, Changqin Huang, Yi Wang*</sub></sup> | HyperNear injects adversarial nodes into hypergraphs while preserving homophily, jointly optimizing attack effectiveness and the stealth of structural changes against HNNs. | [Paper](https://proceedings.mlr.press/v267/cai25b.html)\|[Code](https://github.com/ca1man-2022/HyperNear) |
@@ -138,12 +141,14 @@
 
 
 <details open>
-<summary><h2 id="robustness">🛡️ Adversarial Robustness &amp; Defenses (15)</h2></summary>
+<summary><h2 id="robustness">🛡️ Adversarial Robustness &amp; Defenses (17)</h2></summary>
 
 | **Pub.** | **Title** | **Key Idea** | **Links** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
 | ICLR<br><sup>2026</sup> | Fair Graph Machine Learning under Adversarial Missingness Processes `BFtS` <br> <sup><sub>*Debolina Halder Lina, Arlei Silva*</sub></sup> | BFtS pits a GNN classifier against collaborating sensitive-attribute and imputation adversaries to minimize worst-case bias when sensitive attributes are adversarially missing. | [Paper](https://openreview.net/forum?id=WgZJCnb8lJ)\|[arXiv](https://arxiv.org/abs/2311.01591) |
 | ICLR<br><sup>2026</sup> | Robustness in Text-Attributed Graph Learning: Insights, Trade-offs, and New Defenses `SFT-auto` <br> <sup><sub>*Runlin Lei, Lu Yi, Mingguo He, Pengyu Qiu, Zhewei Wei, Yongchao Liu, et al.*</sub></sup> | Benchmarks GNNs and GraphLLMs under textual, structural and hybrid poisoning/evasion attacks, and uses SFT-auto to balance resistance to text and structural corruption. | [Paper](https://openreview.net/forum?id=CEJl0gN2gj)\|[arXiv](https://arxiv.org/abs/2510.17185)\|[Code](https://github.com/Leirunlin/TGRB) |
+| ICML<br><sup>2026</sup> | Entangled No More: Multi-Domain Decoupling for Robust Dynamic Graph Neural Networks `DeR-Mamba` <br> <sup><sub>*Youda Mo, Chaobo He, Junwei Cheng, Peng Mei, Quanlong Guan*</sub></sup> | DeR-Mamba combines kernel Kalman structural estimation, adversarial-aware cross-frequency purification, and selective temporal state-space scanning to defend dynamic GNNs. | [Paper](https://proceedings.mlr.press/v306/mo26a.html) |
+| ICML<br><sup>2026</sup> | Uncertainty-Constrained Trustworthiness for Graph Learning `DICT` <br> <sup><sub>*Chunhui Zhang, Pengqi Li, Lizhong Ding, Ye Yuan, Peng Yang, Changsheng Li, et al.*</sub></sup> | DICT minimizes worst-case risk over graph topology, feature, and label uncertainty, using strong duality and local Lipschitz bounds to obtain a tractable finite-dimensional min-max objective. | [Paper](https://proceedings.mlr.press/v306/zhang26ch.html) |
 | S&amp;P<br><sup>2026</sup> | Are LLM-Enhanced Graph Neural Networks Robust Against Poisoning Attacks? <br> <sup><sub>*Yuhang Ma, Jie Wang, Zheng Yan*</sub></sup> | The framework varies language-model feature enhancers and GNN backbones under structural and character-, word-, and sentence-level poisoning to measure robustness and its causes. | [Paper](https://doi.org/10.1109/sp63933.2026.00212)\|[arXiv](https://arxiv.org/abs/2603.26105)\|[Code](https://github.com/CyberAlSec/LLMEGNNRP) |
 | USENIX Sec<br><sup>2026</sup> | TopFeaRe: Locating Critical State of Adversarial Resilience for Graphs Regarding Topology-Feature Entanglement `TopFeaRe` <br> <sup><sub>*Xinxin Fan, Wenxiong Chen, Quanliang Jing, Chi Lin, Shaoye Luo, Wenbo Song, et al.*</sub></sup> | TopFeaRe models joint topology-feature perturbations as a dynamical system and uses equilibrium-point theory to locate an attack-resilient graph state. | [Paper](https://www.usenix.org/conference/usenixsecurity26/presentation/fan)\|[arXiv](https://arxiv.org/abs/2604.15370)\|[Code](https://zenodo.org/records/17920431) |
 | ICLR<br><sup>2025</sup> | GPromptShield: Elevating Resilience in Graph Prompt Tuning Against Adversarial Attacks `GPromptShield` <br> <sup><sub>*Shuhan Song, Ping Li, Ming Dun, Maolei Huang, Huawei Cao, Xiaochun Ye*</sub></sup> | GPromptShield combines hybrid feature-space defense prompts with robust tuning that suppresses unreliable downstream graph information and amplifies valid signals. | [Paper](https://openreview.net/forum?id=yCN4yI6zhH)\|[arXiv](https://arxiv.org/abs/2611.20621)\|[Code](https://github.com/GTLSysGraph/GPromptShield) |
@@ -165,10 +170,11 @@
 
 
 <details open>
-<summary><h2 id="certified">📐 Certified Robustness (4)</h2></summary>
+<summary><h2 id="certified">📐 Certified Robustness (5)</h2></summary>
 
 | **Pub.** | **Title** | **Key Idea** | **Links** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
+| ICML<br><sup>2026</sup> | Certifying Graph Neural Networks Against Label and Structure Poisoning `ST-GPA` <br> <sup><sub>*Lukas Gosch, Xichuan Chen, Yan Scholten, Stephan Günnemann*</sub></sup> | ST-GPA enriches sparse graph partitions with self-trained pseudo-labels and synthetic edges, then aggregates partition predictions to certify label and structure poisoning robustness. | [Paper](https://proceedings.mlr.press/v306/gosch26a.html)\|[arXiv](https://arxiv.org/abs/2611.03350)\|[Code](https://github.com/p-CXTN/ST-GPA) |
 | ICLR<br><sup>2025</sup> | Exact Certification of (Graph) Neural Networks Against Label Poisoning <br> <sup><sub>*Mahalakshmi Sabanayagam, Lukas Gosch, Stephan Günnemann, Debarghya Ghoshdastidar*</sub></sup> | An NTK model of wide-network training converts label-flipping bilevel optimization into a MILP, yielding exact individual and collective GNN robustness certificates. | [Paper](https://openreview.net/forum?id=d9aWa875kj)\|[arXiv](https://arxiv.org/abs/2412.00537)\|[Code](https://github.com/saper0/qpcert) |
 | ICLR<br><sup>2025</sup> | Provably Robust Explainable Graph Neural Networks against Graph Perturbation Attacks `XGNNCert` <br> <sup><sub>*Jiate Li, Meng Pang, Yun Dong, Jinyuan Jia, Binghui Wang*</sub></sup> | XGNNCert hashes edges into hybrid subgraphs and aggregates GNN predictions and explanations by voting, bounding how many edge changes can alter the output. | [Paper](https://openreview.net/forum?id=iFK0xoceR0)\|[arXiv](https://arxiv.org/abs/2502.04224)\|[Code](https://github.com/JetRichardLee/XGNNCert) |
 | NeurIPS<br><sup>2025</sup> | Improved Robust Estimation for Erdős-Rényi Graphs: The Sparse Regime and Optimal Breakdown Point <br> <sup><sub>*Hongjie Chen, Jingqiu Ding, Yiding Hua, Stefan Tiegel*</sub></sup> | Sum-of-squares certificates enable near-optimal edge-density estimation in sparse Erdős–Rényi graphs despite adversarial edge changes incident to a fraction of nodes. | [Paper](https://proceedings.neurips.cc/paper_files/paper/2025/hash/b9f14874e61ff77e7bd71f6877c9be89-Abstract-Conference.html)\|[arXiv](https://arxiv.org/abs/2503.03923) |
@@ -201,10 +207,11 @@
 
 
 <details open>
-<summary><h2 id="privacy-attack">🔍 Privacy Attacks: Membership, Attribute &amp; Link Inference, Reconstruction (5)</h2></summary>
+<summary><h2 id="privacy-attack">🔍 Privacy Attacks: Membership, Attribute &amp; Link Inference, Reconstruction (6)</h2></summary>
 
 | **Pub.** | **Title** | **Key Idea** | **Links** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
+| ICML<br><sup>2026</sup> | Revisiting Asymmetries in Black-box Link Stealing against Graph Neural Networks <br> <sup><sub>*Paul Agbaje, Habeeb Olufowobi*</sub></sup> | Reconditions posterior-space geometry to separate same-class node pairs, exposing private training edges through black-box GNN link inference at very low false-positive rates. | [Paper](https://proceedings.mlr.press/v306/agbaje26a.html) |
 | USENIX Sec<br><sup>2026</sup> | Inference Attacks Against Graph Generative Diffusion Models <br> <sup><sub>*Xiuling Wang, Xin Huang, Guibo Luo, Jianliang Xu*</sub></sup> | Black-box attacks use generated graphs to reconstruct training graphs, estimate training-set properties, and infer graph membership from structural similarity. | [Paper](https://www.usenix.org/conference/usenixsecurity26/presentation/wang-xiuling)\|[arXiv](https://arxiv.org/abs/2601.03701)\|[Code](https://zenodo.org/records/17946102) |
 | ICLR<br><sup>2025</sup> | GRAIN: Exact Graph Reconstruction from Gradients `GRAIN` <br> <sup><sub>*Maria Drencheva, Ivo Petrov, Maximilian Baader, Dimitar I. Dimitrov, Martin Vechev*</sub></sup> | GRAIN exploits low-rank GNN gradients to reconstruct and filter client subgraphs, then joins them to recover graph structure and node features. | [Paper](https://openreview.net/forum?id=7bAjVh3CG3)\|[arXiv](https://arxiv.org/abs/2503.01838)\|[Code](https://github.com/insait-institute/GRAIN) |
 | NeurIPS<br><sup>2025</sup> | Practical Bayes-Optimal Membership Inference Attacks `G-BASE` <br> <sup><sub>*Marcus Lassila, Johan Oestman, Khac-Hoang Ngo, Alexandre Graell i Amat*</sub></sup> | G-BASE approximates the Bayes-optimal node-membership decision rule for GNNs to infer which nodes were used in training with lower computational cost. | [Paper](https://proceedings.neurips.cc/paper_files/paper/2025/hash/3109f2993e7cf550d1d5eac76b4185b6-Abstract-Conference.html)\|[arXiv](https://arxiv.org/abs/2505.24089) |
@@ -233,13 +240,22 @@
 
 
 <details open>
-<summary><h2 id="private-learning">🔐 Differential Privacy, Federated &amp; Private Graph Analytics (47)</h2></summary>
+<summary><h2 id="private-learning">🔐 Differential Privacy, Federated &amp; Private Graph Analytics (56)</h2></summary>
 
 | **Pub.** | **Title** | **Key Idea** | **Links** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
 | ICLR<br><sup>2026</sup> | Federated Graph-Level Clustering Network with Dual Knowledge Separation `FGCN-DKS` <br> <sup><sub>*Xiaobao Wang, Renda Han, Ronghao Fu, Di Jin*</sub></sup> | FGCN-DKS keeps personalized subgraphs local and shares cluster-oriented pattern digests, enabling the server to personalize prototype and parameter aggregation across heterogeneous graph clients. | [Paper](https://openreview.net/forum?id=FwKFjBX0PK) |
 | ICLR<br><sup>2026</sup> | Low-pass Personalized Subgraph Federated Recommendation `LPSFed` <br> <sup><sub>*Wooseok Sim, Hogun Park*</sub></sup> | LPSFed low-pass filters client user-item subgraphs in the graph Fourier domain and anchors personalized updates to stable structural signals while correcting local item-popularity bias. | [Paper](https://openreview.net/forum?id=SSd3GENRAU)\|[arXiv](https://arxiv.org/abs/2603.20338)\|[Code](https://github.com/dntjr41/LPSFed) |
 | ICLR<br><sup>2026</sup> | On the trade-off between expressivity and privacy in graph representation learning <br> <sup><sub>*Patrick Indri, Tamara Drucks, Thomas Gärtner*</sub></sup> | Adds sensitivity-calibrated noise to graph homomorphism-density vectors, producing differentially private embeddings whose expected values preserve expressive graph distinctions. | [Paper](https://openreview.net/forum?id=XXLDvwMwbe)\|[Code](https://github.com/tamaramagdr/private-homcounts) |
+| ICML<br><sup>2026</sup> | DANCE: Dynamic, Available, Neighbor-gated Condensation for Federated Text-Attributed Graphs `DANCE` <br> <sup><sub>*Zekai Chen, Haodong Lu, Xunkai Li, Henan Sun, Jia Li, Hongchao Qin, et al.*</sub></sup> | DANCE refreshes condensed text-attributed client graphs each federated round using the current global model and retains evidence packs linking predictions to neighbors and text spans. | [Paper](https://proceedings.mlr.press/v306/chen26cr.html)\|[arXiv](https://arxiv.org/abs/2601.16519) |
+| ICML<br><sup>2026</sup> | Differentially Private Range Subgraph Counting `DPRSC` <br> <sup><sub>*Xian Chen, Ruobing Bai, Pan Peng*</sub></sup> | DPRSC projects range-induced subgraph counts into weighted orthogonal range queries, using range trees and local sensitivity estimates for differentially private answers. | [Paper](https://proceedings.mlr.press/v306/chen26b.html)\|[arXiv](https://arxiv.org/abs/2606.08179)\|[Code](https://github.com/Airleave/DPRSC) |
+| ICML<br><sup>2026</sup> | Federated Graph Learning via Structure-Aware Fusion Using a Kalman Framework with Learnable Dynamics `Fed-Kalter` <br> <sup><sub>*Bisheng Tang, Xiaojun Chen*</sub></sup> | Fed-Kalter filters feature-induced structural noise with learnable Kalman-style graph convolutions and federates only structural parameters while keeping personalization local. | [Paper](https://proceedings.mlr.press/v306/tang26b.html) |
+| ICML<br><sup>2026</sup> | FedRGL: Robust Federated Graph Learning under Label Noise `FedRGL` <br> <sup><sub>*De Li, Zhou Tan, Qiyu Li, Zeming Gan, Tiange Xia, Chunpei Li, et al.*</sub></sup> | FedRGL filters noisy nodes using global/local consistency and class-aware thresholds, pseudo-labels them through graph augmentation, and aggregates clients by predictive entropy. | [Paper](https://proceedings.mlr.press/v306/li26fv.html)\|[Code](https://github.com/LDer66/FEDRGL-ICML26) |
+| ICML<br><sup>2026</sup> | FlatLand: Personalized Graph Federated Learning via Tailored Lorentz Space `FlatLand` <br> <sup><sub>*Jiahong Liu, Ram Samarth B B, Xinyu Fu, Menglin Yang, Weixi Zhang, Zhitao Ying, et al.*</sub></sup> | FlatLand embeds each client graph in a tailored Lorentz space, keeping time-like parameters personalized while aggregating shared space-like parameters across clients. | [Paper](https://proceedings.mlr.press/v306/liu26b.html)\|[arXiv](https://arxiv.org/abs/2608.21096) |
+| ICML<br><sup>2026</sup> | GraphP-FL: Personalized Federated Graph Learning via Dynamic Structure Awareness and Fisher Information Elastic Alignment `GraphP-FL` <br> <sup><sub>*Haoyu Chen, Zening Zhao, Jinsong Wang, Kai Shi, Zongpu Wei, Jianhao Li*</sub></sup> | GraphP-FL reconstructs local graph topology through self-supervision and uses Fisher-weighted elastic parameter alignment to preserve local knowledge during federated adaptation. | [Paper](https://proceedings.mlr.press/v306/chen26gu.html) |
+| ICML<br><sup>2026</sup> | Heterogeneity-Aware Knowledge Sharing for Graph Federated Learning `FedSSA` <br> <sup><sub>*Wentao Yu, Sheng Wan, Shuo Chen, Bo Han, Chen Gong*</sub></sup> | FedSSA clusters clients by variational class-wise node distributions and spectral energy, then aligns local semantic distributions and spectral GNNs with cluster representatives. | [Paper](https://proceedings.mlr.press/v306/yu26ax.html)\|[arXiv](https://arxiv.org/abs/2601.21589)\|[Code](https://github.com/blgpb/FedSSA) |
+| ICML<br><sup>2026</sup> | Homophily-Heterogeneity Gradient Surgery for Federated Graph Learning `FedGCM` <br> <sup><sub>*Sujia Huang, Lele Fu, Shunxin Xiao, Xiaoya Zhang, Chunyan Xu, Tong Zhang, et al.*</sub></sup> | FedGCM groups clients by graph homophily and applies residual-projection gradient surgery to remove inter-group conflicts before sending group-wise federated updates. | [Paper](https://proceedings.mlr.press/v306/huang26k.html) |
+| ICML<br><sup>2026</sup> | MV-FGAD: Towards Efficient and Effective Federated Graph Anomaly Detection via Multi-view Learning `MV-FGAD` <br> <sup><sub>*Junyi Yan, Ke Liang, Hao Yu, Meng Liu, Hao Tan, Tianrui Liu, et al.*</sub></sup> | MV-FGAD federates shared knowledge to refine local graph topology, learns multiple anomaly views, and scores nodes with Mahalanobis distances to detect weak anomalies. | [Paper](https://proceedings.mlr.press/v306/yan26i.html)\|[Code](https://github.com/Junyi-Yan/MV-FGAD) |
 | USENIX Sec<br><sup>2026</sup> | CTA: Clip-then-Aggregate, a Differentially Private Learning Algorithm for Graph Data `CTA` <br> <sup><sub>*Jianxin Wei*</sub></sup> | CTA clips node embeddings before forward aggregation and separately bounds backward gradient components, tightening sensitivity for differentially private end-to-end graph learning. | [Paper](https://www.usenix.org/conference/usenixsecurity26/presentation/wei-jianxin)\|[Code](https://doi.org/10.5281/zenodo.20416326) |
 | NDSS<br><sup>2026</sup> | Convergent Privacy Framework for Multi-layer GNNs through Contractive Message Passing `CARIBOU` <br> <sup><sub>*Yu Zheng, Chenang Li, Zhou Li, Qingsong Wang*</sub></sup> | CARIBOU uses contractive graph layers and privacy amplification during noisy message passing so multi-layer GNN privacy costs converge rather than grow linearly with depth. | [Paper](https://www.ndss-symposium.org/ndss-paper/convergent-privacy-framework-for-multi-layer-gnns-through-contractive-message-passing/)\|[arXiv](https://arxiv.org/abs/2506.22727)\|[Code](https://github.com/yuzhengcuhk/caribou-public) |
 | NDSS<br><sup>2026</sup> | Entente: Cross-silo Intrusion Detection on Network Log Graphs with Federated Learning `ENTENTE` <br> <sup><sub>*Jiacen Xu, Chenang Li, Yu Zheng, Zhou Li*</sub></sup> | ENTENTE combines reference-graph synthesis, graph sketching and adaptive contribution scaling to train cross-silo GNNs without centralizing logs while limiting poisoning. | [Paper](https://www.ndss-symposium.org/ndss-paper/entente-cross-silo-intrusion-detection-on-network-log-graphs-with-federated-learning/)\|[arXiv](https://arxiv.org/abs/2503.14284)\|[Code](https://github.com/uci-dsp-lab/ENTENTE) |
@@ -309,11 +325,12 @@
 
 
 <details open>
-<summary><h2 id="ip-protection">💧 Watermarking, Fingerprinting &amp; IP Protection (3)</h2></summary>
+<summary><h2 id="ip-protection">💧 Watermarking, Fingerprinting &amp; IP Protection (4)</h2></summary>
 
 | **Pub.** | **Title** | **Key Idea** | **Links** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
 | ICLR<br><sup>2026</sup> | CheckMate! Watermarking Graph Diffusion Models in Polynomial Time `CheckWate` <br> <sup><sub>*Roberto Gheda, Abele Mălan, Robert Birke, Maksim Kitsak, Lydia Chen*</sub></sup> | CheckWate embeds isomorphism-invariant eigenvalue watermarks in graph-diffusion latents and detects them through eigenvector-based dequantization, with latent sparsification resisting graph edits. | [Paper](https://openreview.net/forum?id=92fliNrbxY)\|[Code](https://github.com/r-gheda/checkwate) |
+| ICML<br><sup>2026</sup> | Watermarking Graph Neural Networks via Explanations for Ownership Protection <br> <sup><sub>*Jane Downer, Yingdan Shi, Ziyan Liu, Ren Wang, Binghui Wang*</sub></sup> | Embeds statistically distinctive watermarks in GNN explanations without altering training data, verifying ownership through significance tests rather than intentional misclassification. | [Paper](https://proceedings.mlr.press/v306/downer26a.html)\|[arXiv](https://arxiv.org/abs/2501.05614) |
 | ICML<br><sup>2025</sup> | KGMark: A Diffusion Watermark for Knowledge Graphs `KGMark` <br> <sup><sub>*Hongrui Peng, Haolang Lu, Yuanlong Yu, Weiye Fu, Kun Wang, Guoshun Nan*</sub></sup> | KGMark embeds diffusion fingerprints into dynamic KGs using clustering-based alignment, redundant embedding and a learnable mask to resist structural changes while preserving transparency. | [Paper](https://proceedings.mlr.press/v267/peng25c.html)\|[arXiv](https://arxiv.org/abs/2505.23873)\|[Code](https://github.com/phrara/kgmark) |
 | KDD<br><sup>2025</sup> | PreGIP: Watermarking the Pretraining of Graph Neural Networks for Deep IP Protection `PreGIP` <br> <sup><sub>*Enyan Dai, Minhua Lin, Suhang Wang*</sub></sup> | Embeds a task-free watermarking loss into GNN pretraining and uses finetuning-resistant injection so ownership marks survive downstream adaptation. | [Paper](https://doi.org/10.1145/3711896.3737089)\|[arXiv](https://arxiv.org/abs/2402.04435)\|[Code](https://github.com/ventr1c/PreGIP) |
 
