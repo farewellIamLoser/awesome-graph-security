@@ -44,7 +44,7 @@
 <details open>
 <summary><h3 id="update-log">📢 Update Log (Beijing Time, UTC+8)</h3></summary>
 
-- 2026-12-03 04:06 · Added NDSS 2025 (1 papers)
+- 2026-12-03 04:06 · Added NDSS 2025 (1 paper)
 - 2026-12-03 04:05 · Initial release: data schema, generator scripts, bilingual README, CONTRIBUTING and CC0 license
 
 </details>

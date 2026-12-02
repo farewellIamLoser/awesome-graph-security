@@ -419,7 +419,7 @@ def add_log(args, venues, conferences, changelog, parser):
             parser.error("conference file does not exist: {}-{}.json".format(args.venue, args.year))
         chip, n = venue_map[args.venue]["chip"], len(record["papers"])
         if n:
-            en = "Added {} {} ({} papers)".format(chip, args.year, n)
+            en = "Added {} {} ({} {})".format(chip, args.year, n, "paper" if n == 1 else "papers")
             zh = "新增 {} {}（{} 篇）".format(chip, args.year, n)
         else:
             en = "Checked {} {}: no matching papers".format(chip, args.year)
