@@ -11,7 +11,7 @@
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/stargazers"><img src="https://img.shields.io/github/stars/farewellIamLoser/awesome-graph-security?style=flat&color=yellow" alt="Stars"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/commits/main"><img src="https://img.shields.io/github/last-commit/farewellIamLoser/awesome-graph-security?style=flat" alt="Last commit"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat" alt="PRs welcome"></a>
-    <img src="https://img.shields.io/badge/papers-1-blue?style=flat" alt="Papers">
+    <img src="https://img.shields.io/badge/papers-2-blue?style=flat" alt="Papers">
   </p>
 </div>
 
@@ -45,6 +45,7 @@
 <details open>
 <summary><h3 id="update-log">📢 更新日志（北京时间）</h3></summary>
 
+- 2026-12-03 04:13 · 新增 S&amp;P 2025（1 篇）
 - 2026-12-03 04:06 · 新增 NDSS 2025（1 篇）
 - 2026-12-03 04:05 · 初始化仓库：数据格式、生成脚本、中英文 README、CONTRIBUTING 与 CC0 许可
 
@@ -90,7 +91,7 @@
 |  | IJCAI — <sub>International Joint Conference on Artificial Intelligence</sub> | — | — | — |
 | 自然语言处理 | ACL — <sub>Annual Meeting of the Association for Computational Linguistics</sub> | — | — | — |
 |  | EMNLP — <sub>Conference on Empirical Methods in Natural Language Processing</sub> | — | — | — |
-| 安全与隐私 | S&amp;P — <sub>IEEE Symposium on Security and Privacy</sub> | — | — | — |
+| 安全与隐私 | S&amp;P — <sub>IEEE Symposium on Security and Privacy</sub> | 1 | — | — |
 |  | USENIX Sec — <sub>USENIX Security Symposium</sub> | — | — | — |
 |  | CCS — <sub>ACM SIGSAC Conference on Computer and Communications Security</sub> | — | — | — |
 |  | NDSS — <sub>Network and Distributed System Security Symposium</sub> | 1 | — | — |
@@ -98,7 +99,7 @@
 | 数据库 | SIGMOD — <sub>ACM SIGMOD International Conference on Management of Data</sub> | — | — | — |
 |  | VLDB — <sub>Proceedings of the VLDB Endowment (PVLDB)</sub> | — | — | — |
 |  | ICDE — <sub>IEEE International Conference on Data Engineering</sub> | — | — | — |
-| **合计** | **1** | 1 | 0 | 0 |
+| **合计** | **2** | 2 | 0 | 0 |
 
 `—` = 尚未收录或尚未公布；`0` = 已核查，无相关论文。
 
@@ -175,9 +176,11 @@ _暂无论文。_
 
 
 <details open>
-<summary><h2 id="private-learning">🔐 差分隐私、联邦图学习与隐私图分析 (0)</h2></summary>
+<summary><h2 id="private-learning">🔐 差分隐私、联邦图学习与隐私图分析 (1)</h2></summary>
 
-_暂无论文。_
+| **发表** | **标题** | **核心思路** | **链接** |
+| :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
+| S&amp;P<br><sup>2025</sup> | GRID: Protecting Training Graph from Link Stealing Attacks on GNN Models `GRID` <br> <sup><sub>*Jiadong Lou, Xu Yuan, Rui Zhang, Xingliang Yuan, Neil Zhenqiang Gong, Nian-Feng Tzeng*</sub></sup> | GRID 为覆盖所有边的核心节点预测向量添加定制噪声，使相邻节点看似间接邻居，在保持预测标签不变的同时隐藏 GNN 训练图中的链接。 | [论文](https://doi.org/10.1109/SP61157.2025.00059)\|[arXiv](https://arxiv.org/abs/2501.10985) |
 
 </details>
 

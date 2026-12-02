@@ -10,7 +10,7 @@
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/stargazers"><img src="https://img.shields.io/github/stars/farewellIamLoser/awesome-graph-security?style=flat&color=yellow" alt="Stars"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/commits/main"><img src="https://img.shields.io/github/last-commit/farewellIamLoser/awesome-graph-security?style=flat" alt="Last commit"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat" alt="PRs welcome"></a>
-    <img src="https://img.shields.io/badge/papers-1-blue?style=flat" alt="Papers">
+    <img src="https://img.shields.io/badge/papers-2-blue?style=flat" alt="Papers">
   </p>
 </div>
 
@@ -44,6 +44,7 @@
 <details open>
 <summary><h3 id="update-log">📢 Update Log (Beijing Time, UTC+8)</h3></summary>
 
+- 2026-12-03 04:13 · Added S&amp;P 2025 (1 paper)
 - 2026-12-03 04:06 · Added NDSS 2025 (1 paper)
 - 2026-12-03 04:05 · Initial release: data schema, generator scripts, bilingual README, CONTRIBUTING and CC0 license
 
@@ -89,7 +90,7 @@
 |  | IJCAI — <sub>International Joint Conference on Artificial Intelligence</sub> | — | — | — |
 | NLP | ACL — <sub>Annual Meeting of the Association for Computational Linguistics</sub> | — | — | — |
 |  | EMNLP — <sub>Conference on Empirical Methods in Natural Language Processing</sub> | — | — | — |
-| Security &amp; Privacy | S&amp;P — <sub>IEEE Symposium on Security and Privacy</sub> | — | — | — |
+| Security &amp; Privacy | S&amp;P — <sub>IEEE Symposium on Security and Privacy</sub> | 1 | — | — |
 |  | USENIX Sec — <sub>USENIX Security Symposium</sub> | — | — | — |
 |  | CCS — <sub>ACM SIGSAC Conference on Computer and Communications Security</sub> | — | — | — |
 |  | NDSS — <sub>Network and Distributed System Security Symposium</sub> | 1 | — | — |
@@ -97,7 +98,7 @@
 | Databases | SIGMOD — <sub>ACM SIGMOD International Conference on Management of Data</sub> | — | — | — |
 |  | VLDB — <sub>Proceedings of the VLDB Endowment (PVLDB)</sub> | — | — | — |
 |  | ICDE — <sub>IEEE International Conference on Data Engineering</sub> | — | — | — |
-| **Total** | **1** | 1 | 0 | 0 |
+| **Total** | **2** | 2 | 0 | 0 |
 
 `—` = not yet included or not yet announced; `0` = checked, no matching papers.
 
@@ -174,9 +175,11 @@ _No papers yet._
 
 
 <details open>
-<summary><h2 id="private-learning">🔐 Differential Privacy, Federated &amp; Private Graph Analytics (0)</h2></summary>
+<summary><h2 id="private-learning">🔐 Differential Privacy, Federated &amp; Private Graph Analytics (1)</h2></summary>
 
-_No papers yet._
+| **Pub.** | **Title** | **Key Idea** | **Links** |
+| :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
+| S&amp;P<br><sup>2025</sup> | GRID: Protecting Training Graph from Link Stealing Attacks on GNN Models `GRID` <br> <sup><sub>*Jiadong Lou, Xu Yuan, Rui Zhang, Xingliang Yuan, Neil Zhenqiang Gong, Nian-Feng Tzeng*</sub></sup> | GRID perturbs prediction vectors of core nodes covering all links so adjacent nodes resemble indirect neighbors, hiding GNN training-graph links while preserving predicted labels. | [Paper](https://doi.org/10.1109/SP61157.2025.00059)\|[arXiv](https://arxiv.org/abs/2501.10985) |
 
 </details>
 

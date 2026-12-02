@@ -1,0 +1,33 @@
+{
+  "venue": "SP",
+  "year": 2025,
+  "edition": "46th IEEE Symposium on Security and Privacy (S&P 2025), San Francisco",
+  "checked_on": "2026-12-02",
+  "sources": [
+    "https://sp2025.ieee-security.org/accepted-papers.html",
+    "https://api.crossref.org/works?filter=prefix%3A10.1109%2Cfrom-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2025-12-31&query.container-title=2025+IEEE+Symposium+on+Security+and+Privacy+%28SP%29&rows=1000",
+    "https://api.crossref.org/works/10.1109/SP61157.2025.00059"
+  ],
+  "notes": "Enumerated all 255 unique main-conference papers in both official acceptance cycles (104 + 151), including SoK papers, and reconciled with 266 exact-container Crossref records (10 front-matter records and one duplicate CMASan record excluded). Screened all titles, 254 OpenAlex abstracts and the remaining author-PDF abstract; reviewed 79 keyword hits plus 40 manual checks. GRID is a non-DP prediction-output privacy defense, assigned to private-learning, not certified robustness. arXiv export API title search returned HTTP 429; stopped without bypassing and verified the exact title/authors at the public arXiv abstract page instead. No author-official code repository found; code omitted. See work/logs/SP-2025.md for source limitations and decisions.",
+  "papers": [
+    {
+      "title": "GRID: Protecting Training Graph from Link Stealing Attacks on GNN Models",
+      "authors": [
+        "Jiadong Lou",
+        "Xu Yuan",
+        "Rui Zhang",
+        "Xingliang Yuan",
+        "Neil Zhenqiang Gong",
+        "Nian-Feng Tzeng"
+      ],
+      "tag": "GRID",
+      "status": "official",
+      "topic": "private-learning",
+      "idea_en": "GRID perturbs prediction vectors of core nodes covering all links so adjacent nodes resemble indirect neighbors, hiding GNN training-graph links while preserving predicted labels.",
+      "idea_zh": "GRID 为覆盖所有边的核心节点预测向量添加定制噪声，使相邻节点看似间接邻居，在保持预测标签不变的同时隐藏 GNN 训练图中的链接。",
+      "paper": "https://doi.org/10.1109/SP61157.2025.00059",
+      "arxiv": "https://arxiv.org/abs/2501.10985",
+      "evidence": "https://sp2025.ieee-security.org/accepted-papers.html"
+    }
+  ]
+}
