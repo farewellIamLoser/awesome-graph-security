@@ -10,7 +10,7 @@
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/stargazers"><img src="https://img.shields.io/github/stars/farewellIamLoser/awesome-graph-security?style=flat&color=yellow" alt="Stars"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/commits/main"><img src="https://img.shields.io/github/last-commit/farewellIamLoser/awesome-graph-security?style=flat" alt="Last commit"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat" alt="PRs welcome"></a>
-    <img src="https://img.shields.io/badge/papers-24-blue?style=flat" alt="Papers">
+    <img src="https://img.shields.io/badge/papers-30-blue?style=flat" alt="Papers">
   </p>
 </div>
 
@@ -44,6 +44,7 @@
 <details open>
 <summary><h3 id="update-log">📢 Update Log (Beijing Time, UTC+8)</h3></summary>
 
+- 2026-12-03 04:21 · Added CCS 2025 (6 papers)
 - 2026-12-03 04:16 · Added USENIX Sec 2025 (3 papers)
 - 2026-12-03 04:14 · Added KDD 2025 (19 papers)
 - 2026-12-03 04:13 · Added S&amp;P 2025 (1 paper)
@@ -94,13 +95,13 @@
 |  | EMNLP — <sub>Conference on Empirical Methods in Natural Language Processing</sub> | — | — | — |
 | Security &amp; Privacy | S&amp;P — <sub>IEEE Symposium on Security and Privacy</sub> | 1 | — | — |
 |  | USENIX Sec — <sub>USENIX Security Symposium</sub> | 3 | — | — |
-|  | CCS — <sub>ACM SIGSAC Conference on Computer and Communications Security</sub> | — | — | — |
+|  | CCS — <sub>ACM SIGSAC Conference on Computer and Communications Security</sub> | 6 | — | — |
 |  | NDSS — <sub>Network and Distributed System Security Symposium</sub> | 1 | — | — |
 |  | PoPETs — <sub>Proceedings on Privacy Enhancing Technologies</sub> | — | — | — |
 | Databases | SIGMOD — <sub>ACM SIGMOD International Conference on Management of Data</sub> | — | — | — |
 |  | VLDB — <sub>Proceedings of the VLDB Endowment (PVLDB)</sub> | — | — | — |
 |  | ICDE — <sub>IEEE International Conference on Data Engineering</sub> | — | — | — |
-| **Total** | **24** | 24 | 0 | 0 |
+| **Total** | **30** | 30 | 0 | 0 |
 
 `—` = not yet included or not yet announced; `0` = checked, no matching papers.
 
@@ -124,13 +125,14 @@
 
 
 <details open>
-<summary><h2 id="robustness">🛡️ Adversarial Robustness &amp; Defenses (3)</h2></summary>
+<summary><h2 id="robustness">🛡️ Adversarial Robustness &amp; Defenses (4)</h2></summary>
 
 | **Pub.** | **Title** | **Key Idea** | **Links** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
 | KDD<br><sup>2025</sup> | Can Large Language Models Improve the Adversarial Robustness of Graph Neural Networks? `LLM4RGNN` <br> <sup><sub>*Zhongjian Zhang, Xiao Wang, Huichi Zhou, Yue Yu, Mengmei Zhang, Cheng Yang, et al.*</sub></sup> | Distills GPT-4 reasoning into a local LLM to detect malicious edges and uses a language-model edge predictor to restore missing edges before GNN inference. | [Paper](https://doi.org/10.1145/3690624.3709256)\|[arXiv](https://arxiv.org/abs/2408.08685)\|[Code](https://github.com/zhongjian-zhang/LLM4RGNN) |
 | KDD<br><sup>2025</sup> | On Measuring Unnoticeability of Graph Adversarial Attacks: Observations, New Measure, and Applications `HideNSeek` <br> <sup><sub>*Hyeonsoo Jo, Hyunjin Hwang, Fanchen Bu, Soo Yong Lee, Chanyoung Park, Kijung Shin*</sub></sup> | Learns an edge scorer to distinguish original from adversarial edges and aggregates its scores with imbalance awareness to measure attack noticeability and purify graphs. | [Paper](https://doi.org/10.1145/3690624.3709163)\|[arXiv](https://arxiv.org/abs/2501.05015)\|[Code](https://github.com/HyeonsooJo/Resources-for-HideNSeek) |
 | KDD<br><sup>2025</sup> | TrustGLM: Evaluating the Robustness of GraphLLMs Against Prompt, Text, and Structure Attacks `TrustGLM` <br> <sup><sub>*Qihai Zhang, Xinyue Sheng, Yuanfu Sun, Qiaoyu Tan*</sub></sup> | Benchmarks GraphLLMs under node-text, graph-structure, and prompt attacks, then tests data augmentation and adversarial training defenses for each attack surface. | [Paper](https://doi.org/10.1145/3711896.3737429)\|[arXiv](https://arxiv.org/abs/2506.11844)\|[Code](https://github.com/Palasonic5/TrustGLM.git) |
+| CCS<br><sup>2025</sup> | Analyzing PDFs like Binaries: Adversarially Robust PDF Malware Analysis via Intermediate Representation and Language Model `PDFObj2Vec` <br> <sup><sub>*Side Liu, Jiang Ming, Guodong Zhou, Xinyi Liu, Jianming Fu, Guojun Peng*</sub></sup> | PDFObj2Vec embeds PDF object IR semantics in reference graphs for GIN classification, making malware predictions resilient to adversarial PDF manipulation. | [Paper](https://doi.org/10.1145/3719027.3744829)\|[arXiv](https://arxiv.org/abs/2506.17162) |
 
 </details>
 
@@ -193,7 +195,7 @@
 
 
 <details open>
-<summary><h2 id="private-learning">🔐 Differential Privacy, Federated &amp; Private Graph Analytics (10)</h2></summary>
+<summary><h2 id="private-learning">🔐 Differential Privacy, Federated &amp; Private Graph Analytics (15)</h2></summary>
 
 | **Pub.** | **Title** | **Key Idea** | **Links** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
@@ -207,6 +209,11 @@
 | S&amp;P<br><sup>2025</sup> | GRID: Protecting Training Graph from Link Stealing Attacks on GNN Models `GRID` <br> <sup><sub>*Jiadong Lou, Xu Yuan, Rui Zhang, Xingliang Yuan, Neil Zhenqiang Gong, Nian-Feng Tzeng*</sub></sup> | GRID perturbs prediction vectors of core nodes covering all links so adjacent nodes resemble indirect neighbors, hiding GNN training-graph links while preserving predicted labels. | [Paper](https://doi.org/10.1109/SP61157.2025.00059)\|[arXiv](https://arxiv.org/abs/2501.10985) |
 | USENIX Sec<br><sup>2025</sup> | Distributed Private Aggregation in Graph Neural Networks `DPA-GNN` <br> <sup><sub>*Huanhuan Jia, Yuanbo Zhao, Kai Dong, Zhen Ling, Ming Yang, Junzhou Luo, et al.*</sub></sup> | DPA-GNN uses secure multiparty computation for distributed neighborhood aggregation to provide node-level differential privacy without exposing private graph information. | [Paper](https://www.usenix.org/conference/usenixsecurity25/presentation/jia-huanhuan)\|[Code](https://zenodo.org/records/14710401) |
 | USENIX Sec<br><sup>2025</sup> | GraphAce: Secure Two-Party Graph Analysis Achieving Communication Efficiency `GraphAce` <br> <sup><sub>*Jiping Yu, Kun Chen, Yunyi Chen, Xiaoyu Fan, Xiaowei Zhu, Cheng Hong, et al.*</sub></sup> | GraphAce combines homomorphic encryption, secret sharing, and ChaosTable to compute jointly on private graphs while eliminating edge-related communication. | [Paper](https://www.usenix.org/conference/usenixsecurity25/presentation/yu-jiping)\|[Code](https://zenodo.org/records/14720419) |
+| CCS<br><sup>2025</sup> | Correlation-Aware Secure Sorting and Permutation for Iterative Two-Party Graph Analysis `PETAL` <br> <sup><sub>*Yunyi Chen, Jiping Yu, Kun Chen, Xiaoyu Fan, Xiaowei Zhu, Wenguang Chen*</sub></sup> | PETAL uses garbled circuits and reuses correlated secret permutations across graph-analysis iterations to replace repeated secure sorting while hiding joint graph data. | [Paper](https://doi.org/10.1145/3719027.3765050) |
+| CCS<br><sup>2025</sup> | Counting Subgraphs under Shuffle Differential Privacy <br> <sup><sub>*Juanru FANG, Ke YI*</sub></sup> | A trusted shuffler anonymizes locally randomized node reports before an untrusted analyst estimates triangle, 4-cycle and 3-hop-path counts with lower error. | [Paper](https://doi.org/10.1145/3719027.3765047) |
+| CCS<br><sup>2025</sup> | CryptGNN: Enabling Secure Inference for Graph Neural Networks `CryptGNN` <br> <sup><sub>*Pritam Sen, Yao Ma, Cristian Borcea*</sub></sup> | CryptGNN secures GNN message passing and feature transformations with distributed MPC, hiding graph structure, node features and model weights even if all but one cloud party collude. | [Paper](https://doi.org/10.1145/3719027.3765232)\|[arXiv](https://arxiv.org/abs/2509.09107)\|[Code](https://zenodo.org/records/17169228) |
+| CCS<br><sup>2025</sup> | RingSG: Optimal Secure Vertex-Centric Computation for Collaborative Graph Processing `RingSG` <br> <sup><sub>*Zhenhua Zou, Zhuotao Liu, Jinyong Shan, Qi Li, Ke Xu, Mingwei Xu*</sub></sup> | RingSG partitions private vertex-centric graph computation into rings of parallel, non-overlapping MPC tasks, using share conversion and oblivious group aggregation to reduce cost. | [Paper](https://doi.org/10.1145/3719027.3744824)\|[Code](https://github.com/CBackyx/RingSG) |
+| CCS<br><sup>2025</sup> | Safeguarding Graph Neural Networks against Topology Inference Attacks `PGR` <br> <sup><sub>*Jie Fu, Yuan Hong, Zhili Chen, Wendy Hui Wang*</sub></sup> | PGR jointly updates a GNN and a synthetic training graph through bi-level meta-gradient optimization to reduce topology reconstruction from black-box model access. | [Paper](https://doi.org/10.1145/3719027.3765173)\|[arXiv](https://arxiv.org/abs/2509.05429)\|[Code](https://github.com/JeffffffFu/PGR) |
 
 </details>
 

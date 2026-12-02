@@ -11,7 +11,7 @@
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/stargazers"><img src="https://img.shields.io/github/stars/farewellIamLoser/awesome-graph-security?style=flat&color=yellow" alt="Stars"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/commits/main"><img src="https://img.shields.io/github/last-commit/farewellIamLoser/awesome-graph-security?style=flat" alt="Last commit"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat" alt="PRs welcome"></a>
-    <img src="https://img.shields.io/badge/papers-24-blue?style=flat" alt="Papers">
+    <img src="https://img.shields.io/badge/papers-30-blue?style=flat" alt="Papers">
   </p>
 </div>
 
@@ -45,6 +45,7 @@
 <details open>
 <summary><h3 id="update-log">📢 更新日志（北京时间）</h3></summary>
 
+- 2026-12-03 04:21 · 新增 CCS 2025（6 篇）
 - 2026-12-03 04:16 · 新增 USENIX Sec 2025（3 篇）
 - 2026-12-03 04:14 · 新增 KDD 2025（19 篇）
 - 2026-12-03 04:13 · 新增 S&amp;P 2025（1 篇）
@@ -95,13 +96,13 @@
 |  | EMNLP — <sub>Conference on Empirical Methods in Natural Language Processing</sub> | — | — | — |
 | 安全与隐私 | S&amp;P — <sub>IEEE Symposium on Security and Privacy</sub> | 1 | — | — |
 |  | USENIX Sec — <sub>USENIX Security Symposium</sub> | 3 | — | — |
-|  | CCS — <sub>ACM SIGSAC Conference on Computer and Communications Security</sub> | — | — | — |
+|  | CCS — <sub>ACM SIGSAC Conference on Computer and Communications Security</sub> | 6 | — | — |
 |  | NDSS — <sub>Network and Distributed System Security Symposium</sub> | 1 | — | — |
 |  | PoPETs — <sub>Proceedings on Privacy Enhancing Technologies</sub> | — | — | — |
 | 数据库 | SIGMOD — <sub>ACM SIGMOD International Conference on Management of Data</sub> | — | — | — |
 |  | VLDB — <sub>Proceedings of the VLDB Endowment (PVLDB)</sub> | — | — | — |
 |  | ICDE — <sub>IEEE International Conference on Data Engineering</sub> | — | — | — |
-| **合计** | **24** | 24 | 0 | 0 |
+| **合计** | **30** | 30 | 0 | 0 |
 
 `—` = 尚未收录或尚未公布；`0` = 已核查，无相关论文。
 
@@ -125,13 +126,14 @@
 
 
 <details open>
-<summary><h2 id="robustness">🛡️ 对抗鲁棒性与防御 (3)</h2></summary>
+<summary><h2 id="robustness">🛡️ 对抗鲁棒性与防御 (4)</h2></summary>
 
 | **发表** | **标题** | **核心思路** | **链接** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
 | KDD<br><sup>2025</sup> | Can Large Language Models Improve the Adversarial Robustness of Graph Neural Networks? `LLM4RGNN` <br> <sup><sub>*Zhongjian Zhang, Xiao Wang, Huichi Zhou, Yue Yu, Mengmei Zhang, Cheng Yang, et al.*</sub></sup> | LLM4RGNN 将 GPT-4 推理能力蒸馏到本地大模型以识别恶意边，并用语言模型边预测器补回重要缺失边来修复图结构。 | [论文](https://doi.org/10.1145/3690624.3709256)\|[arXiv](https://arxiv.org/abs/2408.08685)\|[代码](https://github.com/zhongjian-zhang/LLM4RGNN) |
 | KDD<br><sup>2025</sup> | On Measuring Unnoticeability of Graph Adversarial Attacks: Observations, New Measure, and Applications `HideNSeek` <br> <sup><sub>*Hyeonsoo Jo, Hyunjin Hwang, Fanchen Bu, Soo Yong Lee, Chanyoung Park, Kijung Shin*</sub></sup> | HideNSeek 学习区分原始边与攻击边的评分器，通过不平衡感知聚合衡量攻击可察觉性，并移除可疑边来净化图。 | [论文](https://doi.org/10.1145/3690624.3709163)\|[arXiv](https://arxiv.org/abs/2501.05015)\|[代码](https://github.com/HyeonsooJo/Resources-for-HideNSeek) |
 | KDD<br><sup>2025</sup> | TrustGLM: Evaluating the Robustness of GraphLLMs Against Prompt, Text, and Structure Attacks `TrustGLM` <br> <sup><sub>*Qihai Zhang, Xinyue Sheng, Yuanfu Sun, Qiaoyu Tan*</sub></sup> | TrustGLM 从节点文本、图结构和提示三个攻击面评测 GraphLLM，并测试针对各攻击面的数据增强与对抗训练防御。 | [论文](https://doi.org/10.1145/3711896.3737429)\|[arXiv](https://arxiv.org/abs/2506.11844)\|[代码](https://github.com/Palasonic5/TrustGLM.git) |
+| CCS<br><sup>2025</sup> | Analyzing PDFs like Binaries: Adversarially Robust PDF Malware Analysis via Intermediate Representation and Language Model `PDFObj2Vec` <br> <sup><sub>*Side Liu, Jiang Ming, Guodong Zhou, Xinyi Liu, Jianming Fu, Guojun Peng*</sub></sup> | PDFObj2Vec 将 PDF 对象中间表示的语义嵌入引用图，以 GIN 分类，增强恶意软件预测对 PDF 对抗操纵的抵抗力。 | [论文](https://doi.org/10.1145/3719027.3744829)\|[arXiv](https://arxiv.org/abs/2506.17162) |
 
 </details>
 
@@ -194,7 +196,7 @@
 
 
 <details open>
-<summary><h2 id="private-learning">🔐 差分隐私、联邦图学习与隐私图分析 (10)</h2></summary>
+<summary><h2 id="private-learning">🔐 差分隐私、联邦图学习与隐私图分析 (15)</h2></summary>
 
 | **发表** | **标题** | **核心思路** | **链接** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
@@ -208,6 +210,11 @@
 | S&amp;P<br><sup>2025</sup> | GRID: Protecting Training Graph from Link Stealing Attacks on GNN Models `GRID` <br> <sup><sub>*Jiadong Lou, Xu Yuan, Rui Zhang, Xingliang Yuan, Neil Zhenqiang Gong, Nian-Feng Tzeng*</sub></sup> | GRID 为覆盖所有边的核心节点预测向量添加定制噪声，使相邻节点看似间接邻居，在保持预测标签不变的同时隐藏 GNN 训练图中的链接。 | [论文](https://doi.org/10.1109/SP61157.2025.00059)\|[arXiv](https://arxiv.org/abs/2501.10985) |
 | USENIX Sec<br><sup>2025</sup> | Distributed Private Aggregation in Graph Neural Networks `DPA-GNN` <br> <sup><sub>*Huanhuan Jia, Yuanbo Zhao, Kai Dong, Zhen Ling, Ming Yang, Junzhou Luo, et al.*</sub></sup> | DPA-GNN 利用安全多方计算完成分布式邻域聚合，在不暴露私有图信息的同时提供节点级差分隐私。 | [论文](https://www.usenix.org/conference/usenixsecurity25/presentation/jia-huanhuan)\|[代码](https://zenodo.org/records/14710401) |
 | USENIX Sec<br><sup>2025</sup> | GraphAce: Secure Two-Party Graph Analysis Achieving Communication Efficiency `GraphAce` <br> <sup><sub>*Jiping Yu, Kun Chen, Yunyi Chen, Xiaoyu Fan, Xiaowei Zhu, Cheng Hong, et al.*</sub></sup> | GraphAce 结合同态加密、秘密共享与 ChaosTable，在消除边相关通信的同时保护双方图数据并完成联合分析。 | [论文](https://www.usenix.org/conference/usenixsecurity25/presentation/yu-jiping)\|[代码](https://zenodo.org/records/14720419) |
+| CCS<br><sup>2025</sup> | Correlation-Aware Secure Sorting and Permutation for Iterative Two-Party Graph Analysis `PETAL` <br> <sup><sub>*Yunyi Chen, Jiping Yu, Kun Chen, Xiaoyu Fan, Xiaowei Zhu, Wenguang Chen*</sub></sup> | PETAL 利用混淆电路，在图分析迭代间复用相关的秘密置换，替代重复安全排序，同时隐藏联合图数据。 | [论文](https://doi.org/10.1145/3719027.3765050) |
+| CCS<br><sup>2025</sup> | Counting Subgraphs under Shuffle Differential Privacy <br> <sup><sub>*Juanru FANG, Ke YI*</sub></sup> | 节点在本地随机化报告并经洗牌后交给分析者，在隐藏邻居信息的同时，更准确地估计三角形、四环和三跳路径数量。 | [论文](https://doi.org/10.1145/3719027.3765047) |
+| CCS<br><sup>2025</sup> | CryptGNN: Enabling Secure Inference for Graph Neural Networks `CryptGNN` <br> <sup><sub>*Pritam Sen, Yao Ma, Cristian Borcea*</sub></sup> | CryptGNN 以分布式多方安全计算保护 GNN 消息传递和特征变换，即使除一方外的云参与方均串谋，也能隐藏图结构、节点特征及模型权重。 | [论文](https://doi.org/10.1145/3719027.3765232)\|[arXiv](https://arxiv.org/abs/2509.09107)\|[代码](https://zenodo.org/records/17169228) |
+| CCS<br><sup>2025</sup> | RingSG: Optimal Secure Vertex-Centric Computation for Collaborative Graph Processing `RingSG` <br> <sup><sub>*Zhenhua Zou, Zhuotao Liu, Jinyong Shan, Qi Li, Ke Xu, Mingwei Xu*</sub></sup> | RingSG 将私有顶点中心图计算分为环状并行且互不重叠的多方安全计算任务，并以份额转换和不经意分组聚合降低开销。 | [论文](https://doi.org/10.1145/3719027.3744824)\|[代码](https://github.com/CBackyx/RingSG) |
+| CCS<br><sup>2025</sup> | Safeguarding Graph Neural Networks against Topology Inference Attacks `PGR` <br> <sup><sub>*Jie Fu, Yuan Hong, Zhili Chen, Wendy Hui Wang*</sub></sup> | PGR 通过双层元梯度优化联合更新 GNN 与合成训练图，降低黑盒模型访问导致的图拓扑重构泄露。 | [论文](https://doi.org/10.1145/3719027.3765173)\|[arXiv](https://arxiv.org/abs/2509.05429)\|[代码](https://github.com/JeffffffFu/PGR) |
 
 </details>
 

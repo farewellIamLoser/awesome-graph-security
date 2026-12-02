@@ -1,0 +1,119 @@
+{
+  "venue": "CCS",
+  "year": 2025,
+  "edition": "ACM CCS 2025, Taipei",
+  "checked_on": "2026-12-02",
+  "sources": [
+    "https://www.sigsac.org/ccs/CCS2025/",
+    "https://www.sigsac.org/ccs/CCS2025/accepted-papers/",
+    "https://www.sigsac.org/ccs/CCS2025/assets/accepted-papers.json",
+    "https://api.crossref.org/works/10.1145/3719027"
+  ],
+  "notes": "Enumerated all 316 papers (102 first-cycle + 214 second-cycle) from the official accepted-paper page's linked JSON, covering all main-conference tracks and excluding separate posters/workshops. Cached all 316 OpenAlex abstracts; reviewed 86 permissive keyword candidates plus 42 supplemental title-review cases. Includes two application-boundary defenses (PDFObj2Vec and Slot) because they explicitly defend and adversarially evaluate their graph classifier/embeddings; GenCast is confirmed to use GNNs and a graph transformer. PGR is a non-DP topology-privacy defense assigned to private-learning. Crossref and arXiv export API returned HTTP 429; stopped without bypassing. The official conference list supplies acceptance and complete author order; public arXiv pages verify fallback preprints. No verified arXiv version found for PETAL, Counting Subgraphs or RingSG. CryptGNN code is the authors' named Zenodo software repository; the anonymous PDFObj2Vec artifact was not used as a code link. See work/logs/CCS-2025.md for scope decisions and validation/link checks. Reviewer decision: 'Adversarial Observations in Weather Forecasting' (graph structure is incidental to the attacked forecasting system) and 'Slot' (APT detection is the main contribution; robustness is one section) were excluded. PDFObj2Vec is kept because adversarial robustness of its GNN-based detector against graph perturbations is the paper's main contribution.",
+  "papers": [
+    {
+      "title": "Analyzing PDFs like Binaries: Adversarially Robust PDF Malware Analysis via Intermediate Representation and Language Model",
+      "authors": [
+        "Side Liu",
+        "Jiang Ming",
+        "Guodong Zhou",
+        "Xinyi Liu",
+        "Jianming Fu",
+        "Guojun Peng"
+      ],
+      "tag": "PDFObj2Vec",
+      "status": "official",
+      "topic": "robustness",
+      "idea_en": "PDFObj2Vec embeds PDF object IR semantics in reference graphs for GIN classification, making malware predictions resilient to adversarial PDF manipulation.",
+      "idea_zh": "PDFObj2Vec 将 PDF 对象中间表示的语义嵌入引用图，以 GIN 分类，增强恶意软件预测对 PDF 对抗操纵的抵抗力。",
+      "paper": "https://doi.org/10.1145/3719027.3744829",
+      "arxiv": "https://arxiv.org/abs/2506.17162",
+      "evidence": "https://www.sigsac.org/ccs/CCS2025/accepted-papers/"
+    },
+    {
+      "title": "Correlation-Aware Secure Sorting and Permutation for Iterative Two-Party Graph Analysis",
+      "authors": [
+        "Yunyi Chen",
+        "Jiping Yu",
+        "Kun Chen",
+        "Xiaoyu Fan",
+        "Xiaowei Zhu",
+        "Wenguang Chen"
+      ],
+      "tag": "PETAL",
+      "status": "official",
+      "topic": "private-learning",
+      "idea_en": "PETAL uses garbled circuits and reuses correlated secret permutations across graph-analysis iterations to replace repeated secure sorting while hiding joint graph data.",
+      "idea_zh": "PETAL 利用混淆电路，在图分析迭代间复用相关的秘密置换，替代重复安全排序，同时隐藏联合图数据。",
+      "paper": "https://doi.org/10.1145/3719027.3765050",
+      "evidence": "https://www.sigsac.org/ccs/CCS2025/accepted-papers/"
+    },
+    {
+      "title": "Counting Subgraphs under Shuffle Differential Privacy",
+      "authors": [
+        "Juanru FANG",
+        "Ke YI"
+      ],
+      "status": "official",
+      "topic": "private-learning",
+      "idea_en": "A trusted shuffler anonymizes locally randomized node reports before an untrusted analyst estimates triangle, 4-cycle and 3-hop-path counts with lower error.",
+      "idea_zh": "节点在本地随机化报告并经洗牌后交给分析者，在隐藏邻居信息的同时，更准确地估计三角形、四环和三跳路径数量。",
+      "paper": "https://doi.org/10.1145/3719027.3765047",
+      "evidence": "https://www.sigsac.org/ccs/CCS2025/accepted-papers/"
+    },
+    {
+      "title": "CryptGNN: Enabling Secure Inference for Graph Neural Networks",
+      "authors": [
+        "Pritam Sen",
+        "Yao Ma",
+        "Cristian Borcea"
+      ],
+      "tag": "CryptGNN",
+      "status": "official",
+      "topic": "private-learning",
+      "idea_en": "CryptGNN secures GNN message passing and feature transformations with distributed MPC, hiding graph structure, node features and model weights even if all but one cloud party collude.",
+      "idea_zh": "CryptGNN 以分布式多方安全计算保护 GNN 消息传递和特征变换，即使除一方外的云参与方均串谋，也能隐藏图结构、节点特征及模型权重。",
+      "paper": "https://doi.org/10.1145/3719027.3765232",
+      "arxiv": "https://arxiv.org/abs/2509.09107",
+      "code": "https://zenodo.org/records/17169228",
+      "evidence": "https://www.sigsac.org/ccs/CCS2025/accepted-papers/"
+    },
+    {
+      "title": "RingSG: Optimal Secure Vertex-Centric Computation for Collaborative Graph Processing",
+      "authors": [
+        "Zhenhua Zou",
+        "Zhuotao Liu",
+        "Jinyong Shan",
+        "Qi Li",
+        "Ke Xu",
+        "Mingwei Xu"
+      ],
+      "tag": "RingSG",
+      "status": "official",
+      "topic": "private-learning",
+      "idea_en": "RingSG partitions private vertex-centric graph computation into rings of parallel, non-overlapping MPC tasks, using share conversion and oblivious group aggregation to reduce cost.",
+      "idea_zh": "RingSG 将私有顶点中心图计算分为环状并行且互不重叠的多方安全计算任务，并以份额转换和不经意分组聚合降低开销。",
+      "paper": "https://doi.org/10.1145/3719027.3744824",
+      "code": "https://github.com/CBackyx/RingSG",
+      "evidence": "https://www.sigsac.org/ccs/CCS2025/accepted-papers/"
+    },
+    {
+      "title": "Safeguarding Graph Neural Networks against Topology Inference Attacks",
+      "authors": [
+        "Jie Fu",
+        "Yuan Hong",
+        "Zhili Chen",
+        "Wendy Hui Wang"
+      ],
+      "tag": "PGR",
+      "status": "official",
+      "topic": "private-learning",
+      "idea_en": "PGR jointly updates a GNN and a synthetic training graph through bi-level meta-gradient optimization to reduce topology reconstruction from black-box model access.",
+      "idea_zh": "PGR 通过双层元梯度优化联合更新 GNN 与合成训练图，降低黑盒模型访问导致的图拓扑重构泄露。",
+      "paper": "https://doi.org/10.1145/3719027.3765173",
+      "arxiv": "https://arxiv.org/abs/2509.05429",
+      "code": "https://github.com/JeffffffFu/PGR",
+      "evidence": "https://www.sigsac.org/ccs/CCS2025/accepted-papers/"
+    }
+  ]
+}
