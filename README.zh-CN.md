@@ -11,7 +11,7 @@
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/stargazers"><img src="https://img.shields.io/github/stars/farewellIamLoser/awesome-graph-security?style=flat&color=yellow" alt="Stars"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/commits/main"><img src="https://img.shields.io/github/last-commit/farewellIamLoser/awesome-graph-security?style=flat" alt="Last commit"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat" alt="PRs welcome"></a>
-    <img src="https://img.shields.io/badge/papers-54-blue?style=flat" alt="Papers">
+    <img src="https://img.shields.io/badge/papers-63-blue?style=flat" alt="Papers">
   </p>
 </div>
 
@@ -45,6 +45,7 @@
 <details open>
 <summary><h3 id="update-log">📢 更新日志（北京时间）</h3></summary>
 
+- 2026-12-03 04:36 · 新增 ICLR 2026（9 篇）
 - 2026-12-03 04:33 · 新增 USENIX Sec 2026（5 篇）
 - 2026-12-03 04:33 · 新增 S&amp;P 2026（3 篇）
 - 2026-12-03 04:30 · 新增 ICLR 2025（13 篇）
@@ -85,7 +86,7 @@
 
 | 领域 | 会议 | 2025 | 2026 | 2027 |
 | :--- | :--- | :---: | :---: | :---: |
-| 机器学习 | ICLR — <sub>International Conference on Learning Representations</sub> | 13 | — | — |
+| 机器学习 | ICLR — <sub>International Conference on Learning Representations</sub> | 13 | 9 | — |
 |  | ICML — <sub>International Conference on Machine Learning</sub> | — | — | — |
 |  | NeurIPS — <sub>Conference on Neural Information Processing Systems</sub> | — | — | — |
 |  | LoG — <sub>Learning on Graphs Conference</sub> | — | — | — |
@@ -106,7 +107,7 @@
 | 数据库 | SIGMOD — <sub>ACM SIGMOD International Conference on Management of Data</sub> | — | — | — |
 |  | VLDB — <sub>Proceedings of the VLDB Endowment (PVLDB)</sub> | — | — | — |
 |  | ICDE — <sub>IEEE International Conference on Data Engineering</sub> | — | — | — |
-| **合计** | **54** | 43 | 11 | 0 |
+| **合计** | **63** | 43 | 20 | 0 |
 
 `—` = 尚未收录或尚未公布；`0` = 已核查，无相关论文。
 
@@ -115,10 +116,12 @@
 
 
 <details open>
-<summary><h2 id="adv-attack">⚔️ 对抗攻击（逃逸与投毒） (5)</h2></summary>
+<summary><h2 id="adv-attack">⚔️ 对抗攻击（逃逸与投毒） (7)</h2></summary>
 
 | **发表** | **标题** | **核心思路** | **链接** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
+| ICLR<br><sup>2026</sup> | EvA: Evolutionary Attacks on Graphs `EvA` <br> <sup><sub>*Mohammad Sadegh Akhondzadeh, Soroush H. Zargarbashi, Jimin Cao, Aleksandar Bojchevski*</sub></sup> | EvA 通过稀疏进化算法和分治策略直接搜索离散图边扰动，攻击黑盒 GNN 的预测、鲁棒性证书及保形预测集合。 | [论文](https://openreview.net/forum?id=EzXzGRngYb)\|[arXiv](https://arxiv.org/abs/2507.08212)\|[代码](https://github.com/UoC-tail/EvA) |
+| ICLR<br><sup>2026</sup> | GNN Explanations that do not Explain and How to find Them <br> <sup><sub>*Steve Azzolin, Stefano Teso, Bruno Lepri, Andrea Passerini, Sagar Malhotra*</sub></sup> | 揭示恶意植入的 SE-GNN 解释如何在保持预测准确时隐藏敏感属性的使用，并用忠实度指标识别这类退化解释。 | [论文](https://openreview.net/forum?id=HBcgLe6NZD)\|[arXiv](https://arxiv.org/abs/2601.20815)\|[代码](https://github.com/steveazzolin/gnn_deg_expl) |
 | S&amp;P<br><sup>2026</sup> | A Context Is Worth a Thousand Lies: Evading Intrusion Detectors via Intelligent Context Distortion `Contorter` <br> <sup><sub>*Magdy Nasr, Vansh Rastogi, Azadeh Tabiban*</sub></sup> | Contorter 选择同类型且学习上下文相似的良性节点，将其边复制到恶意节点周围以改变嵌入，从而逃避溯源图检测器。 | [论文](https://doi.org/10.1109/sp63933.2026.00202)\|[代码](https://github.com/focusResearchLab/Contorter) |
 | ICLR<br><sup>2025</sup> | GOttack: Universal Adversarial Attacks on Graph Neural Networks via Graph Orbits Learning `GOttack` <br> <sup><sub>*Zulfikar Alom, Tran Gia Bao Ngo, Murat Kantarcioglu, Cuneyt Akcora*</sub></sup> | GOttack 利用图轨道拓扑选择隐蔽的结构修改，使 GNN 错分目标节点。 | [论文](https://openreview.net/forum?id=YbURbViE7l)\|[代码](https://github.com/cakcora/GOttack) |
 | KDD<br><sup>2025</sup> | Prompt as a Double-Edged Sword: A Dynamic Equilibrium Gradient-Assigned Attack against Graph Prompt Learning `MetaGpro` <br> <sup><sub>*Ju Jia, Jingxuan Yu, Di Wu, Cong Wu, Hengjie Zhu, Lina Wang*</sub></sup> | MetaGpro 对代理图提示模型采用过鲁棒对比训练，并动态调整拓扑扰动梯度权重，重点攻击接近误分类区域的节点。 | [论文](https://doi.org/10.1145/3711896.3737091) |
@@ -132,10 +135,12 @@
 
 
 <details open>
-<summary><h2 id="robustness">🛡️ 对抗鲁棒性与防御 (8)</h2></summary>
+<summary><h2 id="robustness">🛡️ 对抗鲁棒性与防御 (10)</h2></summary>
 
 | **发表** | **标题** | **核心思路** | **链接** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
+| ICLR<br><sup>2026</sup> | Fair Graph Machine Learning under Adversarial Missingness Processes `BFtS` <br> <sup><sub>*Debolina Halder Lina, Arlei Silva*</sub></sup> | BFtS 让 GNN 分类器对抗协作的敏感属性预测器和缺失值填补器，在敏感属性被对抗性隐藏时最小化最坏情况下的偏差。 | [论文](https://openreview.net/forum?id=WgZJCnb8lJ)\|[arXiv](https://arxiv.org/abs/2311.01591) |
+| ICLR<br><sup>2026</sup> | Robustness in Text-Attributed Graph Learning: Insights, Trade-offs, and New Defenses `SFT-auto` <br> <sup><sub>*Runlin Lei, Lu Yi, Mingguo He, Pengyu Qiu, Zhewei Wei, Yongchao Liu, et al.*</sub></sup> | 在文本、结构及混合投毒与规避攻击下评测 GNN 和 GraphLLM，并用 SFT-auto 平衡模型对文本与结构破坏的抵抗能力。 | [论文](https://openreview.net/forum?id=CEJl0gN2gj)\|[arXiv](https://arxiv.org/abs/2510.17185)\|[代码](https://github.com/Leirunlin/TGRB) |
 | S&amp;P<br><sup>2026</sup> | Are LLM-Enhanced Graph Neural Networks Robust Against Poisoning Attacks? <br> <sup><sub>*Yuhang Ma, Jie Wang, Zheng Yan*</sub></sup> | 该框架组合不同语言模型特征增强器与 GNN 骨干，在结构及字符、词、句子级投毒下评估鲁棒性并分析其成因。 | [论文](https://doi.org/10.1109/sp63933.2026.00212)\|[arXiv](https://arxiv.org/abs/2603.26105)\|[代码](https://github.com/CyberAlSec/LLMEGNNRP) |
 | USENIX Sec<br><sup>2026</sup> | TopFeaRe: Locating Critical State of Adversarial Resilience for Graphs Regarding Topology-Feature Entanglement `TopFeaRe` <br> <sup><sub>*Xinxin Fan, Wenxiong Chen, Quanliang Jing, Chi Lin, Shaoye Luo, Wenbo Song, et al.*</sub></sup> | TopFeaRe 将拓扑与特征的联合扰动建模为动力系统，并利用平衡点理论定位具有对抗韧性的图状态。 | [论文](https://www.usenix.org/conference/usenixsecurity26/presentation/fan)\|[arXiv](https://arxiv.org/abs/2604.15370)\|[代码](https://zenodo.org/records/17920431) |
 | ICLR<br><sup>2025</sup> | GPromptShield: Elevating Resilience in Graph Prompt Tuning Against Adversarial Attacks `GPromptShield` <br> <sup><sub>*Shuhan Song, Ping Li, Ming Dun, Maolei Huang, Huawei Cao, Xiaochun Ye*</sub></sup> | GPromptShield 结合特征空间中的混合防御提示与鲁棒调优，抑制下游图中的不可靠信息并增强有效信号。 | [论文](https://openreview.net/forum?id=yCN4yI6zhH)\|[arXiv](https://arxiv.org/abs/2611.20621)\|[代码](https://github.com/GTLSysGraph/GPromptShield) |
@@ -213,10 +218,13 @@
 
 
 <details open>
-<summary><h2 id="private-learning">🔐 差分隐私、联邦图学习与隐私图分析 (23)</h2></summary>
+<summary><h2 id="private-learning">🔐 差分隐私、联邦图学习与隐私图分析 (26)</h2></summary>
 
 | **发表** | **标题** | **核心思路** | **链接** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
+| ICLR<br><sup>2026</sup> | Federated Graph-Level Clustering Network with Dual Knowledge Separation `FGCN-DKS` <br> <sup><sub>*Xiaobao Wang, Renda Han, Ronghao Fu, Di Jin*</sub></sup> | FGCN-DKS 在本地保留个性化子图，仅共享面向簇的模式摘要，使服务器能在异质图客户端间个性化聚合原型与参数。 | [论文](https://openreview.net/forum?id=FwKFjBX0PK) |
+| ICLR<br><sup>2026</sup> | Low-pass Personalized Subgraph Federated Recommendation `LPSFed` <br> <sup><sub>*Wooseok Sim, Hogun Park*</sub></sup> | LPSFed 在图傅里叶域低通滤波客户端的用户物品子图，以稳定的结构信号引导个性化更新，并修正本地物品流行度偏差。 | [论文](https://openreview.net/forum?id=SSd3GENRAU)\|[arXiv](https://arxiv.org/abs/2603.20338)\|[代码](https://github.com/dntjr41/LPSFed) |
+| ICLR<br><sup>2026</sup> | On the trade-off between expressivity and privacy in graph representation learning <br> <sup><sub>*Patrick Indri, Tamara Drucks, Thomas Gärtner*</sub></sup> | 向图同态密度向量加入按敏感度校准的噪声，得到满足差分隐私的图嵌入，并在期望上保留其区分图结构的表达能力。 | [论文](https://openreview.net/forum?id=XXLDvwMwbe)\|[代码](https://github.com/tamaramagdr/private-homcounts) |
 | USENIX Sec<br><sup>2026</sup> | CTA: Clip-then-Aggregate, a Differentially Private Learning Algorithm for Graph Data `CTA` <br> <sup><sub>*Jianxin Wei*</sub></sup> | CTA 在前向聚合前裁剪节点嵌入，在反向传播时分别限制梯度分量，以收紧敏感度界并实现端到端差分隐私图学习。 | [论文](https://www.usenix.org/conference/usenixsecurity26/presentation/wei-jianxin)\|[代码](https://doi.org/10.5281/zenodo.20416326) |
 | NDSS<br><sup>2026</sup> | Convergent Privacy Framework for Multi-layer GNNs through Contractive Message Passing `CARIBOU` <br> <sup><sub>*Yu Zheng, Chenang Li, Zhou Li, Qingsong Wang*</sub></sup> | CARIBOU 在加噪消息传递中结合收缩图层与隐私放大，使多层 GNN 的隐私开销随深度收敛，而非线性增长。 | [论文](https://www.ndss-symposium.org/ndss-paper/convergent-privacy-framework-for-multi-layer-gnns-through-contractive-message-passing/)\|[arXiv](https://arxiv.org/abs/2506.22727)\|[代码](https://github.com/yuzhengcuhk/caribou-public) |
 | NDSS<br><sup>2026</sup> | Entente: Cross-silo Intrusion Detection on Network Log Graphs with Federated Learning `ENTENTE` <br> <sup><sub>*Jiacen Xu, Chenang Li, Yu Zheng, Zhou Li*</sub></sup> | ENTENTE 结合参考图合成、图草图与自适应贡献缩放，在不集中日志的情况下训练跨机构 GNN，并限制投毒影响。 | [论文](https://www.ndss-symposium.org/ndss-paper/entente-cross-silo-intrusion-detection-on-network-log-graphs-with-federated-learning/)\|[arXiv](https://arxiv.org/abs/2503.14284)\|[代码](https://github.com/uci-dsp-lab/ENTENTE) |
@@ -248,10 +256,11 @@
 
 
 <details open>
-<summary><h2 id="unlearning">🧹 图遗忘 (2)</h2></summary>
+<summary><h2 id="unlearning">🧹 图遗忘 (3)</h2></summary>
 
 | **发表** | **标题** | **核心思路** | **链接** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
+| ICLR<br><sup>2026</sup> | Is Graph Unlearning Ready for Practice? A Benchmark on Efficiency, Utility, and Forgetting <br> <sup><sub>*Samyak Jain, Ronak Kalvani, sainyam galhotra, Sayan Ranu*</sub></sup> | 在不同删除工作负载下，将图遗忘与重新训练对照，衡量运行开销、预测一致性及残留影响，揭示效率、效用与遗忘效果的权衡。 | [论文](https://openreview.net/forum?id=gSPkuTTWgU)\|[代码](https://github.com/idea-iitd/Unlearning_Benchmark) |
 | ICLR<br><sup>2025</sup> | Scalable and Certifiable Graph Unlearning: Overcoming the Approximation Error Barrier `ScaleGUN` <br> <sup><sub>*Lu Yi, Zhewei Wei*</sub></sup> | ScaleGUN 将近似图传播纳入认证遗忘并约束近似误差，高效实现节点、边和特征删除。 | [论文](https://openreview.net/forum?id=pPyJyeLriR)\|[arXiv](https://arxiv.org/abs/2408.09212)\|[代码](https://github.com/luyi256/ScaleGUN) |
 | KDD<br><sup>2025</sup> | Verification of Incomplete Graph Unlearning through Adversarial Perturbations `PANDA` <br> <sup><sub>*Kun Wu, Wendy Hui Wang*</sub></sup> | PANDA 注入共同改变标记节点预测的挑战边，再请求删除这些边并检查预测变化，以验证是否发生不完整的边遗忘。 | [论文](https://doi.org/10.1145/3711896.3737179)\|[代码](https://github.com/kunwu522/unlearning-verification-gnn) |
 
@@ -262,10 +271,11 @@
 
 
 <details open>
-<summary><h2 id="ip-protection">💧 水印、指纹与知识产权保护 (1)</h2></summary>
+<summary><h2 id="ip-protection">💧 水印、指纹与知识产权保护 (2)</h2></summary>
 
 | **发表** | **标题** | **核心思路** | **链接** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
+| ICLR<br><sup>2026</sup> | CheckMate! Watermarking Graph Diffusion Models in Polynomial Time `CheckWate` <br> <sup><sub>*Roberto Gheda, Abele Mălan, Robert Birke, Maksim Kitsak, Lydia Chen*</sub></sup> | CheckWate 在图扩散潜变量中嵌入同构不变的特征值水印，通过基于特征向量的反量化检测水印，并用潜变量稀疏化抵抗图修改。 | [论文](https://openreview.net/forum?id=92fliNrbxY)\|[代码](https://github.com/r-gheda/checkwate) |
 | KDD<br><sup>2025</sup> | PreGIP: Watermarking the Pretraining of Graph Neural Networks for Deep IP Protection `PreGIP` <br> <sup><sub>*Enyan Dai, Minhua Lin, Suhang Wang*</sub></sup> | PreGIP 在 GNN 预训练中加入任务无关水印损失，并采用抗微调注入，使所有权标记在下游适配后仍可保留。 | [论文](https://doi.org/10.1145/3711896.3737089)\|[arXiv](https://arxiv.org/abs/2402.04435)\|[代码](https://github.com/ventr1c/PreGIP) |
 
 </details>

@@ -1,0 +1,186 @@
+{
+  "venue": "ICLR",
+  "year": 2026,
+  "edition": "ICLR 2026, Rio de Janeiro",
+  "checked_on": "2026-12-02",
+  "sources": [
+    "https://iclr.cc/static/virtual/data/iclr-2026-orals-posters.json",
+    "https://iclr.cc/static/virtual/data/iclr-2026-abstracts.json",
+    "https://iclr.cc/virtual/2026/papers.html",
+    "https://proceedings.iclr.cc/paper_files/paper/2026",
+    "https://iclr.cc/virtual/2026/poster/10011153",
+    "https://iclr.cc/virtual/2026/poster/10010630",
+    "https://iclr.cc/virtual/2026/poster/10009032",
+    "https://iclr.cc/virtual/2026/poster/10010548",
+    "https://iclr.cc/virtual/2026/poster/10010418",
+    "https://iclr.cc/virtual/2026/poster/10008147",
+    "https://iclr.cc/virtual/2026/poster/10009407",
+    "https://iclr.cc/virtual/2026/poster/10008964",
+    "https://iclr.cc/virtual/2026/poster/10010877"
+  ],
+  "notes": "Enumerated 5,353 unique main-conference accepted papers, all with official abstracts; removed 223 duplicate oral display rows and excluded 58 blog and 57 journal-to-conference displays. Independently parsed all 5,351 final Conference proceedings records; all match the accepted list and all nine inclusions occur in both sources. Two virtual-only out-of-scope titles are documented in the log. Broad title/abstract screening yielded 588 candidates (394 primary, 96 expanded-vocabulary, 98 graph-title safety-net), with every decision logged. Includes all identified FGL methods, without implying DP guarantees. Includes adversarial sensitive-attribute missingness and maliciously planted GNN explanations as explicit adversarial cases; excludes purely non-adversarial fairness/noise/certification. Three in-flight batched arXiv export title queries returned HTTP 429; no retries or bypass, and five preprints were instead title/author-verified on opened arxiv.org abstract pages. Unverified optional links were omitted. OpenReview forums were not fetched. See work/logs/ICLR-2026.md for coverage, borderline scope decisions and guarded link-check limitations.",
+  "papers": [
+    {
+      "title": "CheckMate! Watermarking Graph Diffusion Models in Polynomial Time",
+      "authors": [
+        "Roberto Gheda",
+        "Abele Mălan",
+        "Robert Birke",
+        "Maksim Kitsak",
+        "Lydia Chen"
+      ],
+      "tag": "CheckWate",
+      "status": "official",
+      "track": "Conference",
+      "topic": "ip-protection",
+      "idea_en": "CheckWate embeds isomorphism-invariant eigenvalue watermarks in graph-diffusion latents and detects them through eigenvector-based dequantization, with latent sparsification resisting graph edits.",
+      "idea_zh": "CheckWate 在图扩散潜变量中嵌入同构不变的特征值水印，通过基于特征向量的反量化检测水印，并用潜变量稀疏化抵抗图修改。",
+      "paper": "https://openreview.net/forum?id=92fliNrbxY",
+      "code": "https://github.com/r-gheda/checkwate",
+      "evidence": "https://iclr.cc/virtual/2026/poster/10011153"
+    },
+    {
+      "title": "EvA: Evolutionary Attacks on Graphs",
+      "authors": [
+        "Mohammad Sadegh Akhondzadeh",
+        "Soroush H. Zargarbashi",
+        "Jimin Cao",
+        "Aleksandar Bojchevski"
+      ],
+      "tag": "EvA",
+      "status": "official",
+      "track": "Conference",
+      "topic": "adv-attack",
+      "idea_en": "EvA directly searches discrete graph edge perturbations with a sparse evolutionary algorithm and divide-and-conquer strategy, attacking black-box GNN accuracy, robustness certificates and conformal sets.",
+      "idea_zh": "EvA 通过稀疏进化算法和分治策略直接搜索离散图边扰动，攻击黑盒 GNN 的预测、鲁棒性证书及保形预测集合。",
+      "paper": "https://openreview.net/forum?id=EzXzGRngYb",
+      "arxiv": "https://arxiv.org/abs/2507.08212",
+      "code": "https://github.com/UoC-tail/EvA",
+      "evidence": "https://iclr.cc/virtual/2026/poster/10010630"
+    },
+    {
+      "title": "Fair Graph Machine Learning under Adversarial Missingness Processes",
+      "authors": [
+        "Debolina Halder Lina",
+        "Arlei Silva"
+      ],
+      "tag": "BFtS",
+      "status": "official",
+      "track": "Conference",
+      "topic": "robustness",
+      "idea_en": "BFtS pits a GNN classifier against collaborating sensitive-attribute and imputation adversaries to minimize worst-case bias when sensitive attributes are adversarially missing.",
+      "idea_zh": "BFtS 让 GNN 分类器对抗协作的敏感属性预测器和缺失值填补器，在敏感属性被对抗性隐藏时最小化最坏情况下的偏差。",
+      "paper": "https://openreview.net/forum?id=WgZJCnb8lJ",
+      "arxiv": "https://arxiv.org/abs/2311.01591",
+      "evidence": "https://iclr.cc/virtual/2026/poster/10009032"
+    },
+    {
+      "title": "Federated Graph-Level Clustering Network with Dual Knowledge Separation",
+      "authors": [
+        "Xiaobao Wang",
+        "Renda Han",
+        "Ronghao Fu",
+        "Di Jin"
+      ],
+      "tag": "FGCN-DKS",
+      "status": "official",
+      "track": "Conference",
+      "topic": "private-learning",
+      "idea_en": "FGCN-DKS keeps personalized subgraphs local and shares cluster-oriented pattern digests, enabling the server to personalize prototype and parameter aggregation across heterogeneous graph clients.",
+      "idea_zh": "FGCN-DKS 在本地保留个性化子图，仅共享面向簇的模式摘要，使服务器能在异质图客户端间个性化聚合原型与参数。",
+      "paper": "https://openreview.net/forum?id=FwKFjBX0PK",
+      "evidence": "https://iclr.cc/virtual/2026/poster/10010548"
+    },
+    {
+      "title": "GNN Explanations that do not Explain and How to find Them",
+      "authors": [
+        "Steve Azzolin",
+        "Stefano Teso",
+        "Bruno Lepri",
+        "Andrea Passerini",
+        "Sagar Malhotra"
+      ],
+      "status": "official",
+      "track": "Conference",
+      "topic": "adv-attack",
+      "idea_en": "Shows how maliciously planted SE-GNN explanations hide sensitive-attribute use despite accurate predictions, and audits these degenerate explanations with a faithfulness metric.",
+      "idea_zh": "揭示恶意植入的 SE-GNN 解释如何在保持预测准确时隐藏敏感属性的使用，并用忠实度指标识别这类退化解释。",
+      "paper": "https://openreview.net/forum?id=HBcgLe6NZD",
+      "arxiv": "https://arxiv.org/abs/2601.20815",
+      "code": "https://github.com/steveazzolin/gnn_deg_expl",
+      "evidence": "https://iclr.cc/virtual/2026/poster/10010418"
+    },
+    {
+      "title": "Is Graph Unlearning Ready for Practice? A Benchmark on Efficiency, Utility, and Forgetting",
+      "authors": [
+        "Samyak Jain",
+        "Ronak Kalvani",
+        "sainyam galhotra",
+        "Sayan Ranu"
+      ],
+      "status": "official",
+      "track": "Conference",
+      "topic": "unlearning",
+      "idea_en": "Benchmarks graph unlearning against retraining across deletion workloads by measuring runtime, predictive agreement and residual influence, exposing efficiency–utility–forgetting trade-offs.",
+      "idea_zh": "在不同删除工作负载下，将图遗忘与重新训练对照，衡量运行开销、预测一致性及残留影响，揭示效率、效用与遗忘效果的权衡。",
+      "paper": "https://openreview.net/forum?id=gSPkuTTWgU",
+      "code": "https://github.com/idea-iitd/Unlearning_Benchmark",
+      "evidence": "https://iclr.cc/virtual/2026/poster/10008147"
+    },
+    {
+      "title": "Low-pass Personalized Subgraph Federated Recommendation",
+      "authors": [
+        "Wooseok Sim",
+        "Hogun Park"
+      ],
+      "tag": "LPSFed",
+      "status": "official",
+      "track": "Conference",
+      "topic": "private-learning",
+      "idea_en": "LPSFed low-pass filters client user-item subgraphs in the graph Fourier domain and anchors personalized updates to stable structural signals while correcting local item-popularity bias.",
+      "idea_zh": "LPSFed 在图傅里叶域低通滤波客户端的用户物品子图，以稳定的结构信号引导个性化更新，并修正本地物品流行度偏差。",
+      "paper": "https://openreview.net/forum?id=SSd3GENRAU",
+      "arxiv": "https://arxiv.org/abs/2603.20338",
+      "code": "https://github.com/dntjr41/LPSFed",
+      "evidence": "https://iclr.cc/virtual/2026/poster/10009407"
+    },
+    {
+      "title": "On the trade-off between expressivity and privacy in graph representation learning",
+      "authors": [
+        "Patrick Indri",
+        "Tamara Drucks",
+        "Thomas Gärtner"
+      ],
+      "status": "official",
+      "track": "Conference",
+      "topic": "private-learning",
+      "idea_en": "Adds sensitivity-calibrated noise to graph homomorphism-density vectors, producing differentially private embeddings whose expected values preserve expressive graph distinctions.",
+      "idea_zh": "向图同态密度向量加入按敏感度校准的噪声，得到满足差分隐私的图嵌入，并在期望上保留其区分图结构的表达能力。",
+      "paper": "https://openreview.net/forum?id=XXLDvwMwbe",
+      "code": "https://github.com/tamaramagdr/private-homcounts",
+      "evidence": "https://iclr.cc/virtual/2026/poster/10008964"
+    },
+    {
+      "title": "Robustness in Text-Attributed Graph Learning: Insights, Trade-offs, and New Defenses",
+      "authors": [
+        "Runlin Lei",
+        "Lu Yi",
+        "Mingguo He",
+        "Pengyu Qiu",
+        "Zhewei Wei",
+        "Yongchao Liu",
+        "Chuntao Hong"
+      ],
+      "tag": "SFT-auto",
+      "status": "official",
+      "track": "Conference",
+      "topic": "robustness",
+      "idea_en": "Benchmarks GNNs and GraphLLMs under textual, structural and hybrid poisoning/evasion attacks, and uses SFT-auto to balance resistance to text and structural corruption.",
+      "idea_zh": "在文本、结构及混合投毒与规避攻击下评测 GNN 和 GraphLLM，并用 SFT-auto 平衡模型对文本与结构破坏的抵抗能力。",
+      "paper": "https://openreview.net/forum?id=CEJl0gN2gj",
+      "arxiv": "https://arxiv.org/abs/2510.17185",
+      "code": "https://github.com/Leirunlin/TGRB",
+      "evidence": "https://iclr.cc/virtual/2026/poster/10010877"
+    }
+  ]
+}
