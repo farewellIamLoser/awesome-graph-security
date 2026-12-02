@@ -10,7 +10,7 @@
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/stargazers"><img src="https://img.shields.io/github/stars/farewellIamLoser/awesome-graph-security?style=flat&color=yellow" alt="Stars"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/commits/main"><img src="https://img.shields.io/github/last-commit/farewellIamLoser/awesome-graph-security?style=flat" alt="Last commit"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat" alt="PRs welcome"></a>
-    <img src="https://img.shields.io/badge/papers-0-blue?style=flat" alt="Papers">
+    <img src="https://img.shields.io/badge/papers-1-blue?style=flat" alt="Papers">
   </p>
 </div>
 
@@ -44,6 +44,7 @@
 <details open>
 <summary><h3 id="update-log">📢 Update Log (Beijing Time, UTC+8)</h3></summary>
 
+- 2026-12-03 04:06 · Added NDSS 2025 (1 papers)
 - 2026-12-03 04:05 · Initial release: data schema, generator scripts, bilingual README, CONTRIBUTING and CC0 license
 
 </details>
@@ -91,12 +92,12 @@
 | Security &amp; Privacy | S&amp;P — <sub>IEEE Symposium on Security and Privacy</sub> | — | — | — |
 |  | USENIX Sec — <sub>USENIX Security Symposium</sub> | — | — | — |
 |  | CCS — <sub>ACM SIGSAC Conference on Computer and Communications Security</sub> | — | — | — |
-|  | NDSS — <sub>Network and Distributed System Security Symposium</sub> | — | — | — |
+|  | NDSS — <sub>Network and Distributed System Security Symposium</sub> | 1 | — | — |
 |  | PoPETs — <sub>Proceedings on Privacy Enhancing Technologies</sub> | — | — | — |
 | Databases | SIGMOD — <sub>ACM SIGMOD International Conference on Management of Data</sub> | — | — | — |
 |  | VLDB — <sub>Proceedings of the VLDB Endowment (PVLDB)</sub> | — | — | — |
 |  | ICDE — <sub>IEEE International Conference on Data Engineering</sub> | — | — | — |
-| **Total** | **0** | 0 | 0 | 0 |
+| **Total** | **1** | 1 | 0 | 0 |
 
 `—` = not yet included or not yet announced; `0` = checked, no matching papers.
 
@@ -138,9 +139,11 @@ _No papers yet._
 
 
 <details open>
-<summary><h2 id="backdoor">🚪 Backdoor Attacks &amp; Defenses (0)</h2></summary>
+<summary><h2 id="backdoor">🚪 Backdoor Attacks &amp; Defenses (1)</h2></summary>
 
-_No papers yet._
+| **Pub.** | **Title** | **Key Idea** | **Links** |
+| :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
+| NDSS<br><sup>2025</sup> | DShield: Defending against Backdoor Attacks on Graph Neural Networks via Discrepancy Learning `DShield` <br> <sup><sub>*Hao Yu, Chuan Ma, Xinhang Wan, Jun Wang, Tao Xiang, Meng Shen, et al.*</sub></sup> | DShield compares self-supervised and backdoored GNNs to detect semantic and attribute-importance discrepancies, filters poisoned nodes, and trains clean models on the retained nodes. | [Paper](https://www.ndss-symposium.org/ndss-paper/dshield-defending-against-backdoor-attacks-on-graph-neural-networks-via-discrepancy-learning/)\|[Code](https://github.com/csyuhao/DShield-Official) |
 
 </details>
 

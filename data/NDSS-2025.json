@@ -1,0 +1,34 @@
+{
+  "venue": "NDSS",
+  "year": 2025,
+  "edition": "NDSS Symposium 2025, San Diego",
+  "checked_on": "2026-12-02",
+  "sources": [
+    "https://www.ndss-symposium.org/ndss2025/accepted-papers/",
+    "https://api.crossref.org/works?query.container-title=Proceedings+2025+Network+and+Distributed+System+Security+Symposium&filter=prefix%3A10.14722%2Cfrom-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2025-12-31&rows=1000",
+    "https://www.ndss-symposium.org/ndss-paper/dshield-defending-against-backdoor-attacks-on-graph-neural-networks-via-discrepancy-learning/"
+  ],
+  "notes": "Enumerated all 211 official main-conference titles and reconciled them one-to-one with 211 Crossref proceedings records (excluding 70 workshop/SOUPS records). Screened all titles and 211 abstracts: 206 from OpenAlex plus five official-page fallbacks. The permissive title/abstract keyword pass yielded 53 candidates; 25 supplemental title-review cases brought the reviewed total to 78. One paper is included (backdoor). RAIFLE explicitly omits graph recommenders in PDF Section V-A4. Automated Mass Malware Factory is a borderline exclusion: graph-derived detector features are attacked, but the main contribution is general APK piggybacking/evasion rather than graph learning/data security. The NDSS accepted list returned HTTP 403 to stdlib urllib but was readable via the web tool; no protection was bypassed. The arXiv exact-title API query returned HTTP 503 and the exact-title arXiv-domain web search had no results, so no unverified arXiv link is supplied. Official code was linked by NDSS and redirected to the author repository DShield-Official (HTTP 200). See work/logs/NDSS-2025.md for scope decisions and validation/link-check results.",
+  "papers": [
+    {
+      "title": "DShield: Defending against Backdoor Attacks on Graph Neural Networks via Discrepancy Learning",
+      "authors": [
+        "Hao Yu",
+        "Chuan Ma",
+        "Xinhang Wan",
+        "Jun Wang",
+        "Tao Xiang",
+        "Meng Shen",
+        "Xinwang Liu"
+      ],
+      "tag": "DShield",
+      "status": "official",
+      "topic": "backdoor",
+      "idea_en": "DShield compares self-supervised and backdoored GNNs to detect semantic and attribute-importance discrepancies, filters poisoned nodes, and trains clean models on the retained nodes.",
+      "idea_zh": "DShield 比较自监督模型与含后门 GNN 的语义及属性重要性差异，筛除投毒节点后，利用保留节点训练干净模型。",
+      "paper": "https://www.ndss-symposium.org/ndss-paper/dshield-defending-against-backdoor-attacks-on-graph-neural-networks-via-discrepancy-learning/",
+      "code": "https://github.com/csyuhao/DShield-Official",
+      "evidence": "https://www.ndss-symposium.org/ndss2025/accepted-papers/"
+    }
+  ]
+}

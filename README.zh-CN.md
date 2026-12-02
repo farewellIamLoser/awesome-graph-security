@@ -11,7 +11,7 @@
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/stargazers"><img src="https://img.shields.io/github/stars/farewellIamLoser/awesome-graph-security?style=flat&color=yellow" alt="Stars"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/commits/main"><img src="https://img.shields.io/github/last-commit/farewellIamLoser/awesome-graph-security?style=flat" alt="Last commit"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat" alt="PRs welcome"></a>
-    <img src="https://img.shields.io/badge/papers-0-blue?style=flat" alt="Papers">
+    <img src="https://img.shields.io/badge/papers-1-blue?style=flat" alt="Papers">
   </p>
 </div>
 
@@ -45,6 +45,7 @@
 <details open>
 <summary><h3 id="update-log">📢 更新日志（北京时间）</h3></summary>
 
+- 2026-12-03 04:06 · 新增 NDSS 2025（1 篇）
 - 2026-12-03 04:05 · 初始化仓库：数据格式、生成脚本、中英文 README、CONTRIBUTING 与 CC0 许可
 
 </details>
@@ -92,12 +93,12 @@
 | 安全与隐私 | S&amp;P — <sub>IEEE Symposium on Security and Privacy</sub> | — | — | — |
 |  | USENIX Sec — <sub>USENIX Security Symposium</sub> | — | — | — |
 |  | CCS — <sub>ACM SIGSAC Conference on Computer and Communications Security</sub> | — | — | — |
-|  | NDSS — <sub>Network and Distributed System Security Symposium</sub> | — | — | — |
+|  | NDSS — <sub>Network and Distributed System Security Symposium</sub> | 1 | — | — |
 |  | PoPETs — <sub>Proceedings on Privacy Enhancing Technologies</sub> | — | — | — |
 | 数据库 | SIGMOD — <sub>ACM SIGMOD International Conference on Management of Data</sub> | — | — | — |
 |  | VLDB — <sub>Proceedings of the VLDB Endowment (PVLDB)</sub> | — | — | — |
 |  | ICDE — <sub>IEEE International Conference on Data Engineering</sub> | — | — | — |
-| **合计** | **0** | 0 | 0 | 0 |
+| **合计** | **1** | 1 | 0 | 0 |
 
 `—` = 尚未收录或尚未公布；`0` = 已核查，无相关论文。
 
@@ -139,9 +140,11 @@ _暂无论文。_
 
 
 <details open>
-<summary><h2 id="backdoor">🚪 后门攻击与防御 (0)</h2></summary>
+<summary><h2 id="backdoor">🚪 后门攻击与防御 (1)</h2></summary>
 
-_暂无论文。_
+| **发表** | **标题** | **核心思路** | **链接** |
+| :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
+| NDSS<br><sup>2025</sup> | DShield: Defending against Backdoor Attacks on Graph Neural Networks via Discrepancy Learning `DShield` <br> <sup><sub>*Hao Yu, Chuan Ma, Xinhang Wan, Jun Wang, Tao Xiang, Meng Shen, et al.*</sub></sup> | DShield 比较自监督模型与含后门 GNN 的语义及属性重要性差异，筛除投毒节点后，利用保留节点训练干净模型。 | [论文](https://www.ndss-symposium.org/ndss-paper/dshield-defending-against-backdoor-attacks-on-graph-neural-networks-via-discrepancy-learning/)\|[代码](https://github.com/csyuhao/DShield-Official) |
 
 </details>
 
