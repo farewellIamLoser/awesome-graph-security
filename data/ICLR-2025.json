@@ -1,0 +1,279 @@
+{
+  "venue": "ICLR",
+  "year": 2025,
+  "edition": "ICLR 2025, Singapore",
+  "checked_on": "2026-12-02",
+  "sources": [
+    "https://iclr.cc/static/virtual/data/iclr-2025-orals-posters.json",
+    "https://iclr.cc/virtual/2025/papers.html",
+    "https://proceedings.iclr.cc/paper_files/paper/2025",
+    "https://iclr.cc/virtual/2025/poster/27937",
+    "https://iclr.cc/virtual/2025/poster/30953",
+    "https://iclr.cc/virtual/2025/poster/29003",
+    "https://iclr.cc/virtual/2025/poster/29256",
+    "https://iclr.cc/virtual/2025/poster/27744",
+    "https://iclr.cc/virtual/2025/poster/30812",
+    "https://iclr.cc/virtual/2025/poster/27734",
+    "https://iclr.cc/virtual/2025/poster/28705",
+    "https://iclr.cc/virtual/2025/poster/28032",
+    "https://iclr.cc/virtual/2025/poster/28019",
+    "https://iclr.cc/virtual/2025/poster/28301",
+    "https://iclr.cc/virtual/2025/poster/28030",
+    "https://iclr.cc/virtual/2025/poster/29027",
+    "https://iclr.cc/virtual/2025/poster/29061",
+    "https://proceedings.iclr.cc/paper_files/paper/2025/hash/83b17fb3369b1effa97ca5409526b02e-Abstract-Conference.html"
+  ],
+  "notes": "Enumerated all 3,705 unique main-conference accepted papers in the official virtual JSON (3,918 Conference display rows minus 213 duplicate orals; excluded 73 journal-to-conference and 49 blog display rows). Independently matched all 3,703 final proceedings papers; two virtual-only titles are documented in the search log and are out of scope. Reviewer fixes: all federated graph learning is in scope, even without an explicit privacy mechanism; added FedLoG as private-learning and removed Learning Randomized Algorithms with Transformers and TASAR per reviewer scope decisions. Rechecked all 3,705 titles/abstracts: 49 federat* records plus 13 graph/collaborative/decentralized synonym matches; no other newly qualifying FGL paper was found. The candidates TSV now has 402 decisions (14 include, 388 exclude), including 35 previously unscreened exclusions. Existing FGL backdoor-defense and gradient-inversion papers retain their more specific topics. Every inclusion appears in both official sources and its poster page was opened. FedLoG has nine official-list authors, a verified arXiv page and official code repository (GET 200). arXiv export API was previously rate-limited and was not retried; OpenReview forums were not fetched. Optional links not verified were omitted; the author-linked DyAug repository returned 404 and remains omitted. See work/logs/ICLR-2025.md, Reviewer fixes, for the current counts, audit and validation. Reviewer decision: DyAug ('Rationalizing and Augmenting Dynamic Graph Neural Networks') excluded — its main contribution is data augmentation; adversarial robustness is one of three reported outcomes.",
+  "papers": [
+    {
+      "title": "Decoupled Subgraph Federated Learning",
+      "authors": [
+        "Javad Aliakbari",
+        "Johan Östman",
+        "Alexandre Graell i Amat"
+      ],
+      "tag": "FedStruct",
+      "status": "official",
+      "track": "Conference",
+      "topic": "private-learning",
+      "idea_en": "FedStruct separates structural dependencies from local feature learning, using global graph structure without sharing sensitive node features or embeddings.",
+      "idea_zh": "FedStruct 将结构依赖与本地特征学习解耦，利用全局图结构而不共享敏感节点特征或嵌入。",
+      "paper": "https://openreview.net/forum?id=v1rFkElnIn",
+      "arxiv": "https://arxiv.org/abs/2402.19163",
+      "code": "https://github.com/JavadAliakbari/FedStruct",
+      "evidence": "https://iclr.cc/virtual/2025/poster/27937"
+    },
+    {
+      "title": "Energy-based Backdoor Defense Against Federated Graph Learning",
+      "authors": [
+        "Guancheng Wan",
+        "Zitong Shi",
+        "Wenke Huang",
+        "Guibin Zhang",
+        "Dacheng Tao",
+        "Mang Ye"
+      ],
+      "tag": "FedTGE",
+      "status": "official",
+      "track": "Conference",
+      "topic": "backdoor",
+      "idea_en": "FedTGE separates benign and malicious clients with local energy modeling, then propagates energies over a server-side graph to reweight federated aggregation.",
+      "idea_zh": "FedTGE 通过本地能量建模区分良性与恶意客户端，再在服务器端图上传播能量以调整联邦聚合权重。",
+      "paper": "https://openreview.net/forum?id=5Jc7r5aqHJ",
+      "code": "https://github.com/ZitongShi/fedTGE",
+      "evidence": "https://iclr.cc/virtual/2025/poster/30953"
+    },
+    {
+      "title": "Exact Certification of (Graph) Neural Networks Against Label Poisoning",
+      "authors": [
+        "Mahalakshmi Sabanayagam",
+        "Lukas Gosch",
+        "Stephan Günnemann",
+        "Debarghya Ghoshdastidar"
+      ],
+      "status": "official",
+      "track": "Conference",
+      "topic": "certified",
+      "idea_en": "An NTK model of wide-network training converts label-flipping bilevel optimization into a MILP, yielding exact individual and collective GNN robustness certificates.",
+      "idea_zh": "利用 NTK 刻画宽网络训练，将标签翻转的双层优化化为 MILP，得到 GNN 的精确单样本与集体鲁棒性证书。",
+      "paper": "https://openreview.net/forum?id=d9aWa875kj",
+      "arxiv": "https://arxiv.org/abs/2412.00537",
+      "code": "https://github.com/saper0/qpcert",
+      "evidence": "https://iclr.cc/virtual/2025/poster/29003"
+    },
+    {
+      "title": "GOttack: Universal Adversarial Attacks on Graph Neural Networks via Graph Orbits Learning",
+      "authors": [
+        "Zulfikar Alom",
+        "Tran Gia Bao Ngo",
+        "Murat Kantarcioglu",
+        "Cuneyt Akcora"
+      ],
+      "tag": "GOttack",
+      "status": "official",
+      "track": "Conference",
+      "topic": "adv-attack",
+      "idea_en": "GOttack exploits graph-orbit topology to select subtle structural modifications that cause GNNs to misclassify target nodes.",
+      "idea_zh": "GOttack 利用图轨道拓扑选择隐蔽的结构修改，使 GNN 错分目标节点。",
+      "paper": "https://openreview.net/forum?id=YbURbViE7l",
+      "code": "https://github.com/cakcora/GOttack",
+      "evidence": "https://iclr.cc/virtual/2025/poster/29256"
+    },
+    {
+      "title": "GPromptShield: Elevating Resilience in Graph Prompt Tuning Against Adversarial Attacks",
+      "authors": [
+        "Shuhan Song",
+        "Ping Li",
+        "Ming Dun",
+        "Maolei Huang",
+        "Huawei Cao",
+        "Xiaochun Ye"
+      ],
+      "tag": "GPromptShield",
+      "status": "official",
+      "track": "Conference",
+      "topic": "robustness",
+      "idea_en": "GPromptShield combines hybrid feature-space defense prompts with robust tuning that suppresses unreliable downstream graph information and amplifies valid signals.",
+      "idea_zh": "GPromptShield 结合特征空间中的混合防御提示与鲁棒调优，抑制下游图中的不可靠信息并增强有效信号。",
+      "paper": "https://openreview.net/forum?id=yCN4yI6zhH",
+      "arxiv": "https://arxiv.org/abs/2611.20621",
+      "code": "https://github.com/GTLSysGraph/GPromptShield",
+      "evidence": "https://iclr.cc/virtual/2025/poster/27744"
+    },
+    {
+      "title": "GRAIN: Exact Graph Reconstruction from Gradients",
+      "authors": [
+        "Maria Drencheva",
+        "Ivo Petrov",
+        "Maximilian Baader",
+        "Dimitar I. Dimitrov",
+        "Martin Vechev"
+      ],
+      "tag": "GRAIN",
+      "status": "official",
+      "track": "Conference",
+      "topic": "privacy-attack",
+      "idea_en": "GRAIN exploits low-rank GNN gradients to reconstruct and filter client subgraphs, then joins them to recover graph structure and node features.",
+      "idea_zh": "GRAIN 利用 GNN 梯度的低秩结构重建并筛选客户端子图，再拼接子图以恢复图结构与节点特征。",
+      "paper": "https://openreview.net/forum?id=7bAjVh3CG3",
+      "arxiv": "https://arxiv.org/abs/2503.01838",
+      "code": "https://github.com/insait-institute/GRAIN",
+      "evidence": "https://iclr.cc/virtual/2025/poster/30812"
+    },
+    {
+      "title": "On the Price of Differential Privacy for Hierarchical Clustering",
+      "authors": [
+        "Chengyuan Deng",
+        "Jie Gao",
+        "Jalaj Upadhyay",
+        "Chen Wang",
+        "Samson Zhou"
+      ],
+      "status": "official",
+      "track": "Conference",
+      "topic": "private-learning",
+      "idea_en": "Weight-private hierarchical clustering exploits a unit lower bound on graph edge weights to achieve differential privacy with polylogarithmic multiplicative error.",
+      "idea_zh": "在图边权至少为一的条件下，边权隐私层次聚类以多对数级乘性误差实现差分隐私。",
+      "paper": "https://openreview.net/forum?id=yLhJYvkKA0",
+      "arxiv": "https://arxiv.org/abs/2504.15580",
+      "evidence": "https://iclr.cc/virtual/2025/poster/27734"
+    },
+    {
+      "title": "Provably Robust Explainable Graph Neural Networks against Graph Perturbation Attacks",
+      "authors": [
+        "Jiate Li",
+        "Meng Pang",
+        "Yun Dong",
+        "Jinyuan Jia",
+        "Binghui Wang"
+      ],
+      "tag": "XGNNCert",
+      "status": "official",
+      "track": "Conference",
+      "topic": "certified",
+      "idea_en": "XGNNCert hashes edges into hybrid subgraphs and aggregates GNN predictions and explanations by voting, bounding how many edge changes can alter the output.",
+      "idea_zh": "XGNNCert 将边哈希映射到混合子图，再投票聚合 GNN 预测与解释，约束边修改对输出的影响。",
+      "paper": "https://openreview.net/forum?id=iFK0xoceR0",
+      "arxiv": "https://arxiv.org/abs/2502.04224",
+      "code": "https://github.com/JetRichardLee/XGNNCert",
+      "evidence": "https://iclr.cc/virtual/2025/poster/28705"
+    },
+    {
+      "title": "Robustness Inspired Graph Backdoor Defense",
+      "authors": [
+        "Zhiwei Zhang",
+        "Minhua Lin",
+        "Junjie Xu",
+        "Zongyu Wu",
+        "Enyan Dai",
+        "Suhang Wang"
+      ],
+      "tag": "RIGBD",
+      "status": "official",
+      "track": "Conference",
+      "topic": "backdoor",
+      "idea_en": "RIGBD detects poisoned nodes from prediction variance under random edge dropping, then uses robust training to suppress remaining graph backdoor triggers.",
+      "idea_zh": "RIGBD 根据随机删边时的预测方差识别中毒节点，再通过鲁棒训练抑制残余图后门触发器。",
+      "paper": "https://openreview.net/forum?id=trKNi4IUiP",
+      "arxiv": "https://arxiv.org/abs/2406.09836",
+      "code": "https://github.com/zzwjames/RIGBD",
+      "evidence": "https://iclr.cc/virtual/2025/poster/28019"
+    },
+    {
+      "title": "Scalable and Certifiable Graph Unlearning: Overcoming the Approximation Error Barrier",
+      "authors": [
+        "Lu Yi",
+        "Zhewei Wei"
+      ],
+      "tag": "ScaleGUN",
+      "status": "official",
+      "track": "Conference",
+      "topic": "unlearning",
+      "idea_en": "ScaleGUN integrates approximate graph propagation into certified unlearning while bounding approximation error for efficient node, edge and feature removal.",
+      "idea_zh": "ScaleGUN 将近似图传播纳入认证遗忘并约束近似误差，高效实现节点、边和特征删除。",
+      "paper": "https://openreview.net/forum?id=pPyJyeLriR",
+      "arxiv": "https://arxiv.org/abs/2408.09212",
+      "code": "https://github.com/luyi256/ScaleGUN",
+      "evidence": "https://iclr.cc/virtual/2025/poster/28301"
+    },
+    {
+      "title": "Subgraph Federated Learning for Local Generalization",
+      "authors": [
+        "Sungwon Kim",
+        "Yoonho Lee",
+        "Yunhak Oh",
+        "Namkyeong Lee",
+        "Sukwon Yun",
+        "Junseok Lee",
+        "Sein Kim",
+        "Carl Yang",
+        "Chanyoung Park"
+      ],
+      "tag": "FedLoG",
+      "status": "official",
+      "track": "Conference",
+      "topic": "private-learning",
+      "idea_en": "FedLoG condenses class representations and graph structure across clients into global synthetic data, then trains local models on it to fill missing knowledge and reduce local overfitting.",
+      "idea_zh": "FedLoG 将各客户端的类别表示与图结构凝缩成全局合成数据，再用其训练本地模型以补充缺失知识并缓解本地过拟合。",
+      "paper": "https://openreview.net/forum?id=cH65nS5sOz",
+      "arxiv": "https://arxiv.org/abs/2503.03995",
+      "code": "https://github.com/sung-won-kim/FedLoG",
+      "evidence": "https://iclr.cc/virtual/2025/poster/29061"
+    },
+    {
+      "title": "Temporal Heterogeneous Graph Generation with Privacy, Utility, and Efficiency",
+      "authors": [
+        "Xinyu He",
+        "Dongqi Fu",
+        "Hanghang Tong",
+        "Ross Maciejewski",
+        "Jingrui He"
+      ],
+      "tag": "THePUff",
+      "status": "official",
+      "track": "Conference",
+      "topic": "private-learning",
+      "idea_en": "THePUff differentially perturbs temporal heterogeneous graphs, then trains a generator adversarially with original and perturbed graphs to balance privacy and utility.",
+      "idea_zh": "THePUff 对时序异构图施加差分隐私扰动，再利用原图与扰动图对抗训练生成器，以兼顾隐私与效用。",
+      "paper": "https://openreview.net/forum?id=tj5xJInWty",
+      "code": "https://github.com/xinyuu-he/THePUff",
+      "evidence": "https://iclr.cc/virtual/2025/poster/28030"
+    },
+    {
+      "title": "Towards Generalization Bounds of GCNs for Adversarially Robust Node Classification",
+      "authors": [
+        "Wen Wen",
+        "Han Li",
+        "Tieliang Gong",
+        "Hong Chen"
+      ],
+      "status": "official",
+      "track": "Conference",
+      "topic": "robustness",
+      "idea_en": "Adversarial transductive Rademacher bounds connect GCN generalization under norm-bounded feature perturbations to feature dimension, graph normalization and weight regularization.",
+      "idea_zh": "对抗传导 Rademacher 界将 GCN 在范数有界特征扰动下的泛化误差与特征维度、图归一化及权重正则化联系起来。",
+      "paper": "https://openreview.net/forum?id=cp3aW7C5tD",
+      "evidence": "https://iclr.cc/virtual/2025/poster/29027"
+    }
+  ]
+}
