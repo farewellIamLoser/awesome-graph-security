@@ -1,0 +1,243 @@
+{
+  "venue": "CIKM",
+  "year": 2025,
+  "edition": "CIKM 2025, Seoul",
+  "checked_on": "2026-12-03",
+  "sources": [
+    "https://www.sigweb.sigweb.hosting.acm.org/toc/cikm25.html",
+    "https://cikm2025.org/program/accepted-papers",
+    "https://api.crossref.org/works/10.1145/3746252"
+  ],
+  "notes": "Enumerated 764 main-track proceedings papers (436 Full Research, 184 Short Research, 93 Applied Research, 51 Resource) from the official ACM SIGWEB table of contents, all with official abstracts. The separate accepted list has 766 main-track entries; title variants and two accepted-only records absent from the final TOC are documented in the log. Screened 147 broad keyword candidates plus 12 strict-scope audit cases on their abstracts, including every federated title. Includes all identified FGL methods, without asserting differential-privacy guarantees for ordinary FGL. All 12 inclusions appear in both official sources. Crossref title-query access returned HTTP 429; the complete official SIGWEB TOC supplied coverage instead. PriviRec has an author-linked earlier arXiv title, Secure Federated Graph-Filtering for Recommender Systems; FROG has a plural-title preprint, with official title and author order retained here. Optional code links are author/paper-linked and returned HTTP 200. No provisional entries. See work/logs/CIKM-2025.md.",
+  "papers": [
+    {
+      "title": "Adversarially Attacking Graph Properties and Sparsification in Graph Learning",
+      "authors": [
+        "Chunjiang Zhu",
+        "Blake Gaines",
+        "Jing Deng",
+        "Jinbo Bi"
+      ],
+      "status": "official",
+      "track": "Short Research",
+      "topic": "adv-attack",
+      "idea_en": "The attacks perturb graph spectral properties, shortest-path distances and sparsification, exposing how corrupted structural information degrades downstream GNNs and graph transformers.",
+      "idea_zh": "这些攻击扰动图的谱性质、最短路径距离与图稀疏化过程，揭示受损结构信息如何降低下游 GNN 和图 Transformer 的性能。",
+      "paper": "https://doi.org/10.1145/3746252.3760882",
+      "evidence": "https://www.sigweb.sigweb.hosting.acm.org/toc/cikm25.html"
+    },
+    {
+      "title": "Curriculum Guided Personalized Subgraph Federated Learning",
+      "authors": [
+        "Minku Kang",
+        "Hogun Park"
+      ],
+      "status": "official",
+      "track": "Full Research",
+      "topic": "private-learning",
+      "idea_en": "CUFL orders local training edges by reconstruction difficulty and estimates client similarity from reconstructed reference-graph structures to personalize federated subgraph learning.",
+      "idea_zh": "CUFL 按重构难度安排本地训练边，并从重构的参考图结构估计客户端相似度，实现个性化子图联邦学习。",
+      "paper": "https://doi.org/10.1145/3746252.3761128",
+      "evidence": "https://www.sigweb.sigweb.hosting.acm.org/toc/cikm25.html",
+      "tag": "CUFL",
+      "arxiv": "https://arxiv.org/abs/2509.00402",
+      "code": "https://github.com/Kang-Min-Ku/CUFL"
+    },
+    {
+      "title": "Densest Subgraph Discovery on Decentralized Graphs with Local Edge Differential Privacy",
+      "authors": [
+        "Wenping Tong",
+        "Yi Zhou",
+        "Yanhao Wang",
+        "Cen Chen",
+        "Minghao Zhao"
+      ],
+      "status": "official",
+      "track": "Short Research",
+      "topic": "private-learning",
+      "idea_en": "Users randomize local edges with randomized response, and the server applies degree-corrected greedy peeling to discover dense subgraphs with local edge differential privacy.",
+      "idea_zh": "用户通过随机响应扰动本地边，服务器再采用度校正的贪心剥离算法，在局部边差分隐私下发现稠密子图。",
+      "paper": "https://doi.org/10.1145/3746252.3760885",
+      "evidence": "https://www.sigweb.sigweb.hosting.acm.org/toc/cikm25.html"
+    },
+    {
+      "title": "Efficient Knowledge Graph Unlearning with Zeroth-order Information",
+      "authors": [
+        "Yang Xiao",
+        "Ruimeng Ye",
+        "Bohan Liu",
+        "Xiaolong Ma",
+        "Bo Hui"
+      ],
+      "status": "official",
+      "track": "Full Research",
+      "topic": "unlearning",
+      "idea_en": "The KG unlearning method approximates influence-based parameter updates using Taylor expansion, Fisher matrices and zeroth-order optimization, avoiding explicit gradient and Hessian computation.",
+      "idea_zh": "该知识图谱遗忘方法结合泰勒展开、Fisher 矩阵与零阶优化近似影响函数驱动的参数更新，避免显式计算梯度与 Hessian。",
+      "paper": "https://doi.org/10.1145/3746252.3761379",
+      "evidence": "https://www.sigweb.sigweb.hosting.acm.org/toc/cikm25.html",
+      "arxiv": "https://arxiv.org/abs/2508.14013",
+      "code": "https://github.com/NKUShaw/ZOWFKGIF"
+    },
+    {
+      "title": "FedGC: Contrastive-enhanced Subgraph Federated Learning with Grouping Pseudo-Label",
+      "authors": [
+        "Keao Xi",
+        "Nannan Wu",
+        "Yiming Zhao",
+        "Wenjun Wang"
+      ],
+      "status": "official",
+      "track": "Full Research",
+      "topic": "private-learning",
+      "idea_en": "FedGC groups subgraph clients by pseudo-label distributions on a server reference graph and combines local-global contrastive tasks with personalized weighted aggregation.",
+      "idea_zh": "FedGC 根据服务器参考图上的伪标签分布对子图客户端分组，结合局部—全局对比任务与个性化加权聚合。",
+      "paper": "https://doi.org/10.1145/3746252.3761329",
+      "evidence": "https://www.sigweb.sigweb.hosting.acm.org/toc/cikm25.html",
+      "tag": "FedGC"
+    },
+    {
+      "title": "FedGVD: Efficient Federated Graph Learning via Unidirectional Distillation with Dynamic Virtual Nodes",
+      "authors": [
+        "Zhehao Dai",
+        "Guojiang Shen",
+        "Yuyue Hu",
+        "Jiaxin Du",
+        "Xiao Han",
+        "Xiangjie Kong"
+      ],
+      "status": "official",
+      "track": "Full Research",
+      "topic": "private-learning",
+      "idea_en": "FedGVD condenses local subgraphs, generates server-side virtual nodes for a global graph, and distills global knowledge into heterogeneous local models without exchanging local parameters.",
+      "idea_zh": "FedGVD 凝缩本地子图并在服务器生成虚拟节点构建全局图，再将全局知识蒸馏给异构本地模型，无需交换本地参数。",
+      "paper": "https://doi.org/10.1145/3746252.3761338",
+      "evidence": "https://www.sigweb.sigweb.hosting.acm.org/toc/cikm25.html",
+      "tag": "FedGVD",
+      "code": "https://github.com/Jasonxx4/FedGVD"
+    },
+    {
+      "title": "FROG: Fair Removal on Graph",
+      "authors": [
+        "Ziheng Chen",
+        "Jiali Cheng",
+        "Hadi Amiri",
+        "Kaushiki Nag",
+        "Lu Lin",
+        "Sijia Liu",
+        "Gabriele Tolomei",
+        "Xiangguo Sun"
+      ],
+      "status": "official",
+      "track": "Full Research",
+      "topic": "unlearning",
+      "idea_en": "FROG jointly rewires the graph and updates the model, removing redundant edges that hinder forgetting and augmenting selected edges to preserve fairness during graph unlearning.",
+      "idea_zh": "FROG 联合重连图结构与更新模型，删除阻碍遗忘的冗余边，并通过定向加边在图遗忘中保持公平性。",
+      "paper": "https://doi.org/10.1145/3746252.3761341",
+      "evidence": "https://www.sigweb.sigweb.hosting.acm.org/toc/cikm25.html",
+      "tag": "FROG",
+      "arxiv": "https://arxiv.org/abs/2503.18197"
+    },
+    {
+      "title": "Leveraging Vulnerabilities in Temporal Graph Neural Networks via Strategic High-Impact Assaults",
+      "authors": [
+        "Dong Hyun Jeon",
+        "Lijing Zhu",
+        "Haifang Li",
+        "Pengze Li",
+        "Jingna Feng",
+        "Tiehang Duan",
+        "Houbing Herbert Song",
+        "Cui Tao",
+        "Shuteng Niu"
+      ],
+      "status": "official",
+      "track": "Full Research",
+      "topic": "adv-attack",
+      "idea_en": "HIA uses a surrogate to identify structurally and temporally influential nodes, then selectively injects and deletes edges to disrupt temporal GNN link prediction with few perturbations.",
+      "idea_zh": "HIA 用替代模型识别结构和时间上的关键节点，再选择性注入与删除边，以少量扰动攻击时序 GNN 的链接预测。",
+      "paper": "https://doi.org/10.1145/3746252.3761282",
+      "evidence": "https://www.sigweb.sigweb.hosting.acm.org/toc/cikm25.html",
+      "tag": "HIA",
+      "arxiv": "https://arxiv.org/abs/2509.25418",
+      "code": "https://github.com/ryandhjeon/hia"
+    },
+    {
+      "title": "PKGRec: Personal Knowledge Graph Construction and Mining for Federated Recommendation Enhancement",
+      "authors": [
+        "Haochen Yuan",
+        "Yang Zhang",
+        "Quan Z. Sheng",
+        "Lina Yao",
+        "Yipeng Zhou",
+        "Xiang He",
+        "Zhongjie Wang"
+      ],
+      "status": "official",
+      "track": "Full Research",
+      "topic": "private-learning",
+      "idea_en": "PKGRec applies staged convolutions to users, items and other entities in private personal KGs, then expands cross-user graph information through federated aggregation of trained gradients.",
+      "idea_zh": "PKGRec 对私有个人知识图谱中的用户、物品和其他实体分阶段卷积，再通过已训练梯度的联邦聚合扩展跨用户图信息。",
+      "paper": "https://doi.org/10.1145/3746252.3761301",
+      "evidence": "https://www.sigweb.sigweb.hosting.acm.org/toc/cikm25.html",
+      "tag": "PKGRec",
+      "code": "https://github.com/1172910113/pkg_rec"
+    },
+    {
+      "title": "PriviRec: Confidential and Decentralized Graph Filtering for Recommender Systems",
+      "authors": [
+        "Julien Nicolas",
+        "César Sabater",
+        "Mohamed Maouche",
+        "Mark Coates",
+        "Sonia Ben Mokhtar"
+      ],
+      "status": "official",
+      "track": "Full Research",
+      "topic": "private-learning",
+      "idea_en": "PriviRec combines secure aggregation with distributed randomized power iteration to compute recommender graph filters privately, while low-rank projections reduce communication.",
+      "idea_zh": "PriviRec 结合安全聚合与分布式随机幂迭代，保密计算推荐图滤波器，并以低秩投影降低通信开销。",
+      "paper": "https://doi.org/10.1145/3746252.3761152",
+      "evidence": "https://www.sigweb.sigweb.hosting.acm.org/toc/cikm25.html",
+      "tag": "PriviRec",
+      "arxiv": "https://arxiv.org/abs/2501.16888"
+    },
+    {
+      "title": "Rethinking Client-oriented Federated Graph Learning",
+      "authors": [
+        "Zekai Chen",
+        "Xunkai Li",
+        "Yinlin Zhu",
+        "Rong-Hua Li",
+        "Guoren Wang"
+      ],
+      "status": "official",
+      "track": "Full Research",
+      "topic": "private-learning",
+      "idea_en": "FedC4 condenses client graphs into synthetic embeddings and tailors transmitted node representations to each target client for efficient client-client federated collaboration.",
+      "idea_zh": "FedC4 将客户端图凝缩为合成嵌入，并按目标客户端特征定制传输的节点表示，实现高效的客户端间联邦协作。",
+      "paper": "https://doi.org/10.1145/3746252.3761228",
+      "evidence": "https://www.sigweb.sigweb.hosting.acm.org/toc/cikm25.html",
+      "tag": "FedC4",
+      "arxiv": "https://arxiv.org/abs/2504.14188",
+      "code": "https://github.com/Ereshkigal1/FedC4"
+    },
+    {
+      "title": "Robust Heterogeneous GNNs via Semantic Attention and Contrastive Learning",
+      "authors": [
+        "Chongjie Zhao",
+        "Jinyan Wang",
+        "Linlin Su",
+        "Zeming Gan",
+        "Ziyang Zhou"
+      ],
+      "status": "official",
+      "track": "Full Research",
+      "topic": "robustness",
+      "idea_en": "Meta-path-guided semantic attention suppresses malicious edges, while local-global structural contrastive learning trains heterogeneous GNNs to retain perturbation-invariant representations.",
+      "idea_zh": "元路径引导的语义注意力抑制恶意边，局部—全局结构对比学习则使异构 GNN 保持扰动不变的表示。",
+      "paper": "https://doi.org/10.1145/3746252.3761343",
+      "evidence": "https://www.sigweb.sigweb.hosting.acm.org/toc/cikm25.html"
+    }
+  ]
+}

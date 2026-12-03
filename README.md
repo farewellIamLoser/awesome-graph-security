@@ -10,7 +10,7 @@
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/stargazers"><img src="https://img.shields.io/github/stars/farewellIamLoser/awesome-graph-security?style=flat&color=yellow" alt="Stars"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/commits/main"><img src="https://img.shields.io/github/last-commit/farewellIamLoser/awesome-graph-security?style=flat" alt="Last commit"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat" alt="PRs welcome"></a>
-    <img src="https://img.shields.io/badge/papers-263-blue?style=flat" alt="Papers">
+    <img src="https://img.shields.io/badge/papers-275-blue?style=flat" alt="Papers">
   </p>
 </div>
 
@@ -44,6 +44,7 @@
 <details open>
 <summary><h3 id="update-log">📢 Update Log (Beijing Time, UTC+8)</h3></summary>
 
+- 2026-12-03 15:53 · Added CIKM 2025 (12 papers)
 - 2026-12-03 15:47 · Added WSDM 2025 (2 papers)
 - 2026-12-03 15:46 · Added WWW 2025 (11 papers)
 - 2026-12-03 15:45 · Added IJCAI 2025 (16 papers)
@@ -103,7 +104,7 @@
 |  | LoG — <sub>Learning on Graphs Conference</sub> | — | — | — |
 | Data Mining &amp; Web | KDD — <sub>ACM SIGKDD Conference on Knowledge Discovery and Data Mining</sub> | 19 | 19 | — |
 |  | WWW — <sub>The Web Conference</sub> | 11 | — | — |
-|  | CIKM — <sub>ACM International Conference on Information and Knowledge Management</sub> | — | — | — |
+|  | CIKM — <sub>ACM International Conference on Information and Knowledge Management</sub> | 12 | — | — |
 |  | WSDM — <sub>ACM International Conference on Web Search and Data Mining</sub> | 2 | — | — |
 |  | ICDM — <sub>IEEE International Conference on Data Mining</sub> | — | — | — |
 | Artificial Intelligence | AAAI — <sub>AAAI Conference on Artificial Intelligence</sub> | 28 | 30 | — |
@@ -118,7 +119,7 @@
 | Databases | SIGMOD — <sub>ACM SIGMOD International Conference on Management of Data</sub> | — | — | — |
 |  | VLDB — <sub>Proceedings of the VLDB Endowment (PVLDB)</sub> | 7 | — | — |
 |  | ICDE — <sub>IEEE International Conference on Data Engineering</sub> | — | — | — |
-| **Total** | **263** | 145 | 118 | 0 |
+| **Total** | **275** | 157 | 118 | 0 |
 
 `—` = not yet included or not yet announced; `0` = checked, no matching papers.
 
@@ -127,7 +128,7 @@
 
 
 <details open>
-<summary><h2 id="adv-attack">⚔️ Adversarial Attacks (Evasion &amp; Poisoning) (32)</h2></summary>
+<summary><h2 id="adv-attack">⚔️ Adversarial Attacks (Evasion &amp; Poisoning) (34)</h2></summary>
 
 | **Pub.** | **Title** | **Key Idea** | **Links** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
@@ -157,6 +158,8 @@
 | KDD<br><sup>2025</sup> | Prompt as a Double-Edged Sword: A Dynamic Equilibrium Gradient-Assigned Attack against Graph Prompt Learning `MetaGpro` <br> <sup><sub>*Ju Jia, Jingxuan Yu, Di Wu, Cong Wu, Hengjie Zhu, Lina Wang*</sub></sup> | Uses a surrogate graph-prompt learner with over-robust contrastive training and dynamically reweights topology-perturbation gradients toward nodes near misclassification. | [Paper](https://doi.org/10.1145/3711896.3737091) |
 | KDD<br><sup>2025</sup> | Revisiting Graph Adversarial Attack: A Perspective of Budget Optimization `BRAF` <br> <sup><sub>*Xiangchao Wen, Zhen Liu, Yuxin You*</sub></sup> | Filters ineffective perturbations from existing graph evasion and poisoning attacks to reduce the attack budget without retaining redundant graph edits. | [Paper](https://doi.org/10.1145/3711896.3737107)\|[Code](https://github.com/Xiangchao-Wen/Filter-Graph-Attack) |
 | KDD<br><sup>2025</sup> | Robustness Evaluation of Graph-based News Detection Using Network Structural Information `SI2AF` <br> <sup><sub>*Xianghua Zeng, Hao Peng, Angsheng Li*</sub></sup> | Uses structural entropy to partition social graphs and coordinates malicious-account agents to manipulate target-news subgraphs against black-box GNN detectors. | [Paper](https://doi.org/10.1145/3711896.3737113)\|[arXiv](https://arxiv.org/abs/2505.14453) |
+| CIKM<br><sup>2025</sup> | Adversarially Attacking Graph Properties and Sparsification in Graph Learning <br> <sup><sub>*Chunjiang Zhu, Blake Gaines, Jing Deng, Jinbo Bi*</sub></sup> | The attacks perturb graph spectral properties, shortest-path distances and sparsification, exposing how corrupted structural information degrades downstream GNNs and graph transformers. | [Paper](https://doi.org/10.1145/3746252.3760882) |
+| CIKM<br><sup>2025</sup> | Leveraging Vulnerabilities in Temporal Graph Neural Networks via Strategic High-Impact Assaults `HIA` <br> <sup><sub>*Dong Hyun Jeon, Lijing Zhu, Haifang Li, Pengze Li, Jingna Feng, Tiehang Duan, et al.*</sub></sup> | HIA uses a surrogate to identify structurally and temporally influential nodes, then selectively injects and deletes edges to disrupt temporal GNN link prediction with few perturbations. | [Paper](https://doi.org/10.1145/3746252.3761282)\|[arXiv](https://arxiv.org/abs/2509.25418)\|[Code](https://github.com/ryandhjeon/hia) |
 | AAAI<br><sup>2025</sup> | Highly Imperceptible Black-Box Graph Injection Attacks with Reinforcement Learning `TEANI` <br> <sup><sub>*Maochang Zhao, Jing Zhang*</sub></sup> | TEANI treats injected-node feature generation as a Markov process and uses black-box query feedback to learn budget-constrained features for stealthy targeted GNN evasion. | [Paper](https://doi.org/10.1609/aaai.v39i12.33458) |
 | AAAI<br><sup>2025</sup> | Hypergraph Attacks via Injecting Homogeneous Nodes into Elite Hyperedges `IE-Attack` <br> <sup><sub>*Meixia He, Peican Zhu, Keke Tang, Yangming Guo*</sub></sup> | IE-Attack selects elite hyperedges using node spanning and injects homogeneous nodes generated by kernel density estimation to fool hypergraph neural networks inconspicuously. | [Paper](https://doi.org/10.1609/aaai.v39i1.32005)\|[arXiv](https://arxiv.org/abs/2412.18365) |
 | AAAI<br><sup>2025</sup> | Practicable Black-Box Evasion Attacks on Link Prediction in Dynamic Graphs—a Graph Sequential Embedding Method `GSE-METP` <br> <sup><sub>*Jiate Li, Meng Pang, Binghui Wang*</sub></sup> | GSE-METP embeds dynamic graph sequences for reinforcement-learning evasion and shares a multi-environment interaction buffer to attack link predictors under query and perturbation limits. | [Paper](https://doi.org/10.1609/aaai.v39i25.34824)\|[arXiv](https://arxiv.org/abs/2412.13134)\|[Code](https://github.com/JetRichardLee/GSE-METP) |
@@ -171,7 +174,7 @@
 
 
 <details open>
-<summary><h2 id="robustness">🛡️ Adversarial Robustness &amp; Defenses (40)</h2></summary>
+<summary><h2 id="robustness">🛡️ Adversarial Robustness &amp; Defenses (41)</h2></summary>
 
 | **Pub.** | **Title** | **Key Idea** | **Links** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
@@ -202,6 +205,7 @@
 | KDD<br><sup>2025</sup> | On Measuring Unnoticeability of Graph Adversarial Attacks: Observations, New Measure, and Applications `HideNSeek` <br> <sup><sub>*Hyeonsoo Jo, Hyunjin Hwang, Fanchen Bu, Soo Yong Lee, Chanyoung Park, Kijung Shin*</sub></sup> | Learns an edge scorer to distinguish original from adversarial edges and aggregates its scores with imbalance awareness to measure attack noticeability and purify graphs. | [Paper](https://doi.org/10.1145/3690624.3709163)\|[arXiv](https://arxiv.org/abs/2501.05015)\|[Code](https://github.com/HyeonsooJo/Resources-for-HideNSeek) |
 | KDD<br><sup>2025</sup> | TrustGLM: Evaluating the Robustness of GraphLLMs Against Prompt, Text, and Structure Attacks `TrustGLM` <br> <sup><sub>*Qihai Zhang, Xinyue Sheng, Yuanfu Sun, Qiaoyu Tan*</sub></sup> | Benchmarks GraphLLMs under node-text, graph-structure, and prompt attacks, then tests data augmentation and adversarial training defenses for each attack surface. | [Paper](https://doi.org/10.1145/3711896.3737429)\|[arXiv](https://arxiv.org/abs/2506.11844)\|[Code](https://github.com/Palasonic5/TrustGLM.git) |
 | WWW<br><sup>2025</sup> | Robust Graph Learning Against Adversarial Evasion Attacks via Prior-Free Diffusion-Based Structure Purification `DiffSP` <br> <sup><sub>*Jiayi Luo, Qingyun Sun, Haonan Yuan, Xingcheng Fu, Jianxin Li*</sub></sup> | Learns clean graph distributions with diffusion, using anisotropic noising and transfer-entropy-guided denoising to purify adversarial structures without attack priors. | [Paper](https://doi.org/10.1145/3696410.3714815)\|[arXiv](https://arxiv.org/abs/2502.05000)\|[Code](https://github.com/RingBDStack/DiffSP) |
+| CIKM<br><sup>2025</sup> | Robust Heterogeneous GNNs via Semantic Attention and Contrastive Learning <br> <sup><sub>*Chongjie Zhao, Jinyan Wang, Linlin Su, Zeming Gan, Ziyang Zhou*</sub></sup> | Meta-path-guided semantic attention suppresses malicious edges, while local-global structural contrastive learning trains heterogeneous GNNs to retain perturbation-invariant representations. | [Paper](https://doi.org/10.1145/3746252.3761343) |
 | AAAI<br><sup>2025</sup> | Adversarial Contrastive Graph Masked AutoEncoder Against Graph Structure and Feature Dual Attacks `ACGMAE` <br> <sup><sub>*Weixuan Shen, Xiaobo Shen, Shirui Pan*</sub></sup> | ACGMAE combines adversarial feature masking and reconstruction with contrastive alignment of attacked and kNN graphs, weighting neighbor positives to suppress malicious edges. | [Paper](https://doi.org/10.1609/aaai.v39i12.33364) |
 | AAAI<br><sup>2025</sup> | Alleviating Performance Disparity in Adversarial Spatiotemporal Graph Learning Under Zero-Inflated Distribution `MinGRE` <br> <sup><sub>*Songran Bai, Yuheng Ji, Yue Liu, Xingwei Zhang, Xiaolong Zheng, Daniel Dajun Zeng*</sub></sup> | MinGRE reweights spatiotemporal gradients with multidimensional attention and uses uncertainty-guided contrastive loss to reduce class disparities during adversarial graph training. | [Paper](https://doi.org/10.1609/aaai.v39i11.33244)\|[arXiv](https://arxiv.org/abs/2504.00721) |
 | AAAI<br><sup>2025</sup> | Crossfire: An Elastic Defense Framework for Graph Neural Networks Under Bit Flip Attacks `Crossfire` <br> <sup><sub>*Lorenz Kummer, Samir Moustafa, Wilfried Gansterer, Nils Morten Kriege*</sub></sup> | Crossfire exploits sparse GNN weights and combines hashing, honeypots and bit-level correction of out-of-distribution weights to restore models after bit-flip attacks without retraining. | [Paper](https://doi.org/10.1609/aaai.v39i17.33979)\|[arXiv](https://arxiv.org/abs/2501.13776)\|[Code](https://github.com/lorenz0890/crossfireaaai2025) |
@@ -320,7 +324,7 @@
 
 
 <details open>
-<summary><h2 id="private-learning">🔐 Differential Privacy, Federated &amp; Private Graph Analytics (115)</h2></summary>
+<summary><h2 id="private-learning">🔐 Differential Privacy, Federated &amp; Private Graph Analytics (122)</h2></summary>
 
 | **Pub.** | **Title** | **Key Idea** | **Links** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
@@ -411,6 +415,13 @@
 | WWW<br><sup>2025</sup> | Horizontal Federated Heterogeneous Graph Learning: A Multi-Scale Adaptive Solution to Data Distribution Challenges `MAFedHGL` <br> <sup><sub>*Jia Wang, Yawen Li, Zhe Xue, Yingxia Shao, Zeli Guan, Wenling Li*</sub></sup> | Combines masked higher-order topology mining and semantic reconstruction with clustering-coefficient-weighted aggregation for horizontal federated heterogeneous graphs. | [Paper](https://doi.org/10.1145/3696410.3714722) |
 | WWW<br><sup>2025</sup> | P4GCN: Vertical Federated Social Recommendation with Privacy-Preserving Two-Party Graph Convolution Network `P4GCN` <br> <sup><sub>*Zheng Wang, Wanwan Wang, Yimin Huang, Zhaopeng Peng, Ziqi Yang, Ming Yao, et al.*</sub></sup> | Uses Sandwich-Encryption for two-party graph convolutions so vertically federated social recommendation exploits another platform’s social graph without exposing sensitive data. | [Paper](https://doi.org/10.1145/3696410.3714721)\|[arXiv](https://arxiv.org/abs/2410.13905) |
 | WWW<br><sup>2025</sup> | Towards Collaborative Anti-Money Laundering Among Financial Institutions `CSGM` <br> <sup><sub>*Zhihua Tian, Yuan Ding, Xiang Yu, Enchao Gong, Jian Liu, Kui Ren*</sub></sup> | Uses MinHash signatures and Bloom filters to match scatter-gather transaction sets across institutions without exchanging their private transaction graphs. | [Paper](https://doi.org/10.1145/3696410.3714576)\|[arXiv](https://arxiv.org/abs/2502.19952v1)\|[Code](https://github.com/zhihuat/Collaborative-AML) |
+| CIKM<br><sup>2025</sup> | Curriculum Guided Personalized Subgraph Federated Learning `CUFL` <br> <sup><sub>*Minku Kang, Hogun Park*</sub></sup> | CUFL orders local training edges by reconstruction difficulty and estimates client similarity from reconstructed reference-graph structures to personalize federated subgraph learning. | [Paper](https://doi.org/10.1145/3746252.3761128)\|[arXiv](https://arxiv.org/abs/2509.00402)\|[Code](https://github.com/Kang-Min-Ku/CUFL) |
+| CIKM<br><sup>2025</sup> | Densest Subgraph Discovery on Decentralized Graphs with Local Edge Differential Privacy <br> <sup><sub>*Wenping Tong, Yi Zhou, Yanhao Wang, Cen Chen, Minghao Zhao*</sub></sup> | Users randomize local edges with randomized response, and the server applies degree-corrected greedy peeling to discover dense subgraphs with local edge differential privacy. | [Paper](https://doi.org/10.1145/3746252.3760885) |
+| CIKM<br><sup>2025</sup> | FedGC: Contrastive-enhanced Subgraph Federated Learning with Grouping Pseudo-Label `FedGC` <br> <sup><sub>*Keao Xi, Nannan Wu, Yiming Zhao, Wenjun Wang*</sub></sup> | FedGC groups subgraph clients by pseudo-label distributions on a server reference graph and combines local-global contrastive tasks with personalized weighted aggregation. | [Paper](https://doi.org/10.1145/3746252.3761329) |
+| CIKM<br><sup>2025</sup> | FedGVD: Efficient Federated Graph Learning via Unidirectional Distillation with Dynamic Virtual Nodes `FedGVD` <br> <sup><sub>*Zhehao Dai, Guojiang Shen, Yuyue Hu, Jiaxin Du, Xiao Han, Xiangjie Kong*</sub></sup> | FedGVD condenses local subgraphs, generates server-side virtual nodes for a global graph, and distills global knowledge into heterogeneous local models without exchanging local parameters. | [Paper](https://doi.org/10.1145/3746252.3761338)\|[Code](https://github.com/Jasonxx4/FedGVD) |
+| CIKM<br><sup>2025</sup> | PKGRec: Personal Knowledge Graph Construction and Mining for Federated Recommendation Enhancement `PKGRec` <br> <sup><sub>*Haochen Yuan, Yang Zhang, Quan Z. Sheng, Lina Yao, Yipeng Zhou, Xiang He, et al.*</sub></sup> | PKGRec applies staged convolutions to users, items and other entities in private personal KGs, then expands cross-user graph information through federated aggregation of trained gradients. | [Paper](https://doi.org/10.1145/3746252.3761301)\|[Code](https://github.com/1172910113/pkg_rec) |
+| CIKM<br><sup>2025</sup> | PriviRec: Confidential and Decentralized Graph Filtering for Recommender Systems `PriviRec` <br> <sup><sub>*Julien Nicolas, César Sabater, Mohamed Maouche, Mark Coates, Sonia Ben Mokhtar*</sub></sup> | PriviRec combines secure aggregation with distributed randomized power iteration to compute recommender graph filters privately, while low-rank projections reduce communication. | [Paper](https://doi.org/10.1145/3746252.3761152)\|[arXiv](https://arxiv.org/abs/2501.16888) |
+| CIKM<br><sup>2025</sup> | Rethinking Client-oriented Federated Graph Learning `FedC4` <br> <sup><sub>*Zekai Chen, Xunkai Li, Yinlin Zhu, Rong-Hua Li, Guoren Wang*</sub></sup> | FedC4 condenses client graphs into synthetic embeddings and tailors transmitted node representations to each target client for efficient client-client federated collaboration. | [Paper](https://doi.org/10.1145/3746252.3761228)\|[arXiv](https://arxiv.org/abs/2504.14188)\|[Code](https://github.com/Ereshkigal1/FedC4) |
 | WSDM<br><sup>2025</sup> | FedGF: Enhancing Structural Knowledge via Graph Factorization for Federated Graph Learning `FedGF` <br> <sup><sub>*Pengyang Zhou, Chaochao Chen, Weiming Liu, Xinting Liao, Fengyuan Yu, Zhihui Fu, et al.*</sub></sup> | FedGF factorizes client graphs into shared graph atoms, reconstructs global structure, discovers local links, and alternates global-local alignment to refine atoms and GNNs. | [Paper](https://doi.org/10.1145/3701551.3703493) |
 | AAAI<br><sup>2025</sup> | Federated Graph Anomaly Detection Through Contrastive Learning with Global Negative Pairs `FedCLGN` <br> <sup><sub>*Nannan Wu, Yazheng Zhao, Hongdou Dong, Keao Xi, Wei Yu, Wenjun Wang*</sub></sup> | FedCLGN shares embeddings of pseudo-labeled anomalous negative pairs through the server and uses graph diffusion to strengthen federated contrastive graph anomaly detection. | [Paper](https://doi.org/10.1609/aaai.v39i20.35458) |
 | AAAI<br><sup>2025</sup> | Federated Graph Condensation with Information Bottleneck Principles `FGC` <br> <sup><sub>*Bo Yan, Sihao He, Cheng Yang, Shang Liu, Yang Cao, Chuan Shi*</sub></sup> | FGC separates client-side gradient computation from server-side graph condensation and applies an information bottleneck to local features to curb membership leakage. | [Paper](https://doi.org/10.1609/aaai.v39i12.33417)\|[arXiv](https://arxiv.org/abs/2405.03911)\|[Code](https://github.com/BUPT-GAMMA/FedGC) |
@@ -447,7 +458,7 @@
 
 
 <details open>
-<summary><h2 id="unlearning">🧹 Graph Unlearning (17)</h2></summary>
+<summary><h2 id="unlearning">🧹 Graph Unlearning (19)</h2></summary>
 
 | **Pub.** | **Title** | **Key Idea** | **Links** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
@@ -464,6 +475,8 @@
 | KDD<br><sup>2025</sup> | Verification of Incomplete Graph Unlearning through Adversarial Perturbations `PANDA` <br> <sup><sub>*Kun Wu, Wendy Hui Wang*</sub></sup> | Injects challenge edges that jointly alter token-node predictions, then requests their deletion and checks prediction changes to detect incomplete edge unlearning. | [Paper](https://doi.org/10.1145/3711896.3737179)\|[Code](https://github.com/kunwu522/unlearning-verification-gnn) |
 | WWW<br><sup>2025</sup> | Dynamic Graph Unlearning: A General and Efficient Post-Processing Method via Gradient Transformation <br> <sup><sub>*He Zhang, Bang Wu, Xiangwen Yang, Xingliang Yuan, Xiaoning Liu, Xun Yi*</sub></sup> | Learns a gradient transformation that maps deletion requests for continuous-time interaction events directly to DGNN parameter updates, avoiding preprocessing and full retraining. | [Paper](https://doi.org/10.1145/3696410.3714911)\|[arXiv](https://arxiv.org/abs/2405.14407) |
 | WWW<br><sup>2025</sup> | Subgraph Federated Unlearning `ReGEnUnlearn` <br> <sup><sub>*Fan Liu, Hao Liu*</sub></sup> | Uses reinforced subgraph sampling to reduce cross-client interference, then graph-prompt knowledge distillation and tailored gradient ascent to erase target-client contributions. | [Paper](https://doi.org/10.1145/3696410.3714821) |
+| CIKM<br><sup>2025</sup> | Efficient Knowledge Graph Unlearning with Zeroth-order Information <br> <sup><sub>*Yang Xiao, Ruimeng Ye, Bohan Liu, Xiaolong Ma, Bo Hui*</sub></sup> | The KG unlearning method approximates influence-based parameter updates using Taylor expansion, Fisher matrices and zeroth-order optimization, avoiding explicit gradient and Hessian computation. | [Paper](https://doi.org/10.1145/3746252.3761379)\|[arXiv](https://arxiv.org/abs/2508.14013)\|[Code](https://github.com/NKUShaw/ZOWFKGIF) |
+| CIKM<br><sup>2025</sup> | FROG: Fair Removal on Graph `FROG` <br> <sup><sub>*Ziheng Chen, Jiali Cheng, Hadi Amiri, Kaushiki Nag, Lu Lin, Sijia Liu, et al.*</sub></sup> | FROG jointly rewires the graph and updates the model, removing redundant edges that hinder forgetting and augmenting selected edges to preserve fairness during graph unlearning. | [Paper](https://doi.org/10.1145/3746252.3761341)\|[arXiv](https://arxiv.org/abs/2503.18197) |
 | AAAI<br><sup>2025</sup> | Community-Centric Graph Unlearning `CGE` <br> <sup><sub>*Yi Li, Shichao Zhang, Guixian Zhang, Debo Cheng*</sub></sup> | CGE contracts community subgraphs into nodes of a smaller mapped graph and performs node-level unlearning there, reducing training data and parameters requiring updates. | [Paper](https://doi.org/10.1609/aaai.v39i17.34041)\|[arXiv](https://arxiv.org/abs/2408.09705)\|[Code](https://github.com/liiiyi/CCGU) |
 | AAAI<br><sup>2025</sup> | Erase Then Rectify: A Training-Free Parameter Editing Approach for Cost-Effective Graph Unlearning `ETR` <br> <sup><sub>*Zhe-Rui Yang, Jindong Han, Chang-Dong Wang, Hao Liu*</sub></sup> | ETR masks parameters responsible for deleted graph samples and their propagated influence, then applies an approximate retained-data gradient to recover utility without retraining. | [Paper](https://doi.org/10.1609/aaai.v39i12.33423)\|[arXiv](https://arxiv.org/abs/2409.16684)\|[Code](https://github.com/AllminerLab/ETR) |
 | AAAI<br><sup>2025</sup> | Multi-Modal Recommendation Unlearning for Legal, Licensing, and Modality Constraints `MMRecUn` <br> <sup><sub>*Yash Sinha, Murari Mandal, Mohan Kankanhalli*</sub></sup> | MMRecUn applies reverse Bayesian personalized ranking to forgotten user-item graph interactions while retaining forward ranking on the remaining interactions to preserve recommendations. | [Paper](https://doi.org/10.1609/aaai.v39i12.33367)\|[arXiv](https://arxiv.org/abs/2405.15328)\|[Code](https://github.com/MachineUnlearn/MMRecUN) |

@@ -11,7 +11,7 @@
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/stargazers"><img src="https://img.shields.io/github/stars/farewellIamLoser/awesome-graph-security?style=flat&color=yellow" alt="Stars"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/commits/main"><img src="https://img.shields.io/github/last-commit/farewellIamLoser/awesome-graph-security?style=flat" alt="Last commit"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat" alt="PRs welcome"></a>
-    <img src="https://img.shields.io/badge/papers-263-blue?style=flat" alt="Papers">
+    <img src="https://img.shields.io/badge/papers-275-blue?style=flat" alt="Papers">
   </p>
 </div>
 
@@ -45,6 +45,7 @@
 <details open>
 <summary><h3 id="update-log">📢 更新日志（北京时间）</h3></summary>
 
+- 2026-12-03 15:53 · 新增 CIKM 2025（12 篇）
 - 2026-12-03 15:47 · 新增 WSDM 2025（2 篇）
 - 2026-12-03 15:46 · 新增 WWW 2025（11 篇）
 - 2026-12-03 15:45 · 新增 IJCAI 2025（16 篇）
@@ -104,7 +105,7 @@
 |  | LoG — <sub>Learning on Graphs Conference</sub> | — | — | — |
 | 数据挖掘与 Web | KDD — <sub>ACM SIGKDD Conference on Knowledge Discovery and Data Mining</sub> | 19 | 19 | — |
 |  | WWW — <sub>The Web Conference</sub> | 11 | — | — |
-|  | CIKM — <sub>ACM International Conference on Information and Knowledge Management</sub> | — | — | — |
+|  | CIKM — <sub>ACM International Conference on Information and Knowledge Management</sub> | 12 | — | — |
 |  | WSDM — <sub>ACM International Conference on Web Search and Data Mining</sub> | 2 | — | — |
 |  | ICDM — <sub>IEEE International Conference on Data Mining</sub> | — | — | — |
 | 人工智能 | AAAI — <sub>AAAI Conference on Artificial Intelligence</sub> | 28 | 30 | — |
@@ -119,7 +120,7 @@
 | 数据库 | SIGMOD — <sub>ACM SIGMOD International Conference on Management of Data</sub> | — | — | — |
 |  | VLDB — <sub>Proceedings of the VLDB Endowment (PVLDB)</sub> | 7 | — | — |
 |  | ICDE — <sub>IEEE International Conference on Data Engineering</sub> | — | — | — |
-| **合计** | **263** | 145 | 118 | 0 |
+| **合计** | **275** | 157 | 118 | 0 |
 
 `—` = 尚未收录或尚未公布；`0` = 已核查，无相关论文。
 
@@ -128,7 +129,7 @@
 
 
 <details open>
-<summary><h2 id="adv-attack">⚔️ 对抗攻击（逃逸与投毒） (32)</h2></summary>
+<summary><h2 id="adv-attack">⚔️ 对抗攻击（逃逸与投毒） (34)</h2></summary>
 
 | **发表** | **标题** | **核心思路** | **链接** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
@@ -158,6 +159,8 @@
 | KDD<br><sup>2025</sup> | Prompt as a Double-Edged Sword: A Dynamic Equilibrium Gradient-Assigned Attack against Graph Prompt Learning `MetaGpro` <br> <sup><sub>*Ju Jia, Jingxuan Yu, Di Wu, Cong Wu, Hengjie Zhu, Lina Wang*</sub></sup> | MetaGpro 对代理图提示模型采用过鲁棒对比训练，并动态调整拓扑扰动梯度权重，重点攻击接近误分类区域的节点。 | [论文](https://doi.org/10.1145/3711896.3737091) |
 | KDD<br><sup>2025</sup> | Revisiting Graph Adversarial Attack: A Perspective of Budget Optimization `BRAF` <br> <sup><sub>*Xiangchao Wen, Zhen Liu, Yuxin You*</sub></sup> | BRAF 从已有图逃逸攻击和投毒攻击中筛除无效扰动，去掉冗余图修改以减少攻击预算。 | [论文](https://doi.org/10.1145/3711896.3737107)\|[代码](https://github.com/Xiangchao-Wen/Filter-Graph-Attack) |
 | KDD<br><sup>2025</sup> | Robustness Evaluation of Graph-based News Detection Using Network Structural Information `SI2AF` <br> <sup><sub>*Xianghua Zeng, Hao Peng, Angsheng Li*</sub></sup> | SI2AF 用结构熵划分社交图，并协调控制恶意账号的智能体操纵目标新闻子图，对黑盒 GNN 检测器实施逃逸攻击。 | [论文](https://doi.org/10.1145/3711896.3737113)\|[arXiv](https://arxiv.org/abs/2505.14453) |
+| CIKM<br><sup>2025</sup> | Adversarially Attacking Graph Properties and Sparsification in Graph Learning <br> <sup><sub>*Chunjiang Zhu, Blake Gaines, Jing Deng, Jinbo Bi*</sub></sup> | 这些攻击扰动图的谱性质、最短路径距离与图稀疏化过程，揭示受损结构信息如何降低下游 GNN 和图 Transformer 的性能。 | [论文](https://doi.org/10.1145/3746252.3760882) |
+| CIKM<br><sup>2025</sup> | Leveraging Vulnerabilities in Temporal Graph Neural Networks via Strategic High-Impact Assaults `HIA` <br> <sup><sub>*Dong Hyun Jeon, Lijing Zhu, Haifang Li, Pengze Li, Jingna Feng, Tiehang Duan, et al.*</sub></sup> | HIA 用替代模型识别结构和时间上的关键节点，再选择性注入与删除边，以少量扰动攻击时序 GNN 的链接预测。 | [论文](https://doi.org/10.1145/3746252.3761282)\|[arXiv](https://arxiv.org/abs/2509.25418)\|[代码](https://github.com/ryandhjeon/hia) |
 | AAAI<br><sup>2025</sup> | Highly Imperceptible Black-Box Graph Injection Attacks with Reinforcement Learning `TEANI` <br> <sup><sub>*Maochang Zhao, Jing Zhang*</sub></sup> | TEANI 将注入节点的特征生成建模为马尔可夫过程，并用黑盒查询反馈学习预算受限的隐蔽特征以定向逃逸 GNN。 | [论文](https://doi.org/10.1609/aaai.v39i12.33458) |
 | AAAI<br><sup>2025</sup> | Hypergraph Attacks via Injecting Homogeneous Nodes into Elite Hyperedges `IE-Attack` <br> <sup><sub>*Meixia He, Peican Zhu, Keke Tang, Yangming Guo*</sub></sup> | IE-Attack 根据节点跨越性选择精英超边，再注入由核密度估计生成的同质节点，以隐蔽地误导超图神经网络。 | [论文](https://doi.org/10.1609/aaai.v39i1.32005)\|[arXiv](https://arxiv.org/abs/2412.18365) |
 | AAAI<br><sup>2025</sup> | Practicable Black-Box Evasion Attacks on Link Prediction in Dynamic Graphs—a Graph Sequential Embedding Method `GSE-METP` <br> <sup><sub>*Jiate Li, Meng Pang, Binghui Wang*</sub></sup> | GSE-METP 将动态图序列嵌入强化学习逃逸过程，并共享多环境交互缓冲区，在查询及扰动预算内攻击链接预测器。 | [论文](https://doi.org/10.1609/aaai.v39i25.34824)\|[arXiv](https://arxiv.org/abs/2412.13134)\|[代码](https://github.com/JetRichardLee/GSE-METP) |
@@ -172,7 +175,7 @@
 
 
 <details open>
-<summary><h2 id="robustness">🛡️ 对抗鲁棒性与防御 (40)</h2></summary>
+<summary><h2 id="robustness">🛡️ 对抗鲁棒性与防御 (41)</h2></summary>
 
 | **发表** | **标题** | **核心思路** | **链接** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
@@ -203,6 +206,7 @@
 | KDD<br><sup>2025</sup> | On Measuring Unnoticeability of Graph Adversarial Attacks: Observations, New Measure, and Applications `HideNSeek` <br> <sup><sub>*Hyeonsoo Jo, Hyunjin Hwang, Fanchen Bu, Soo Yong Lee, Chanyoung Park, Kijung Shin*</sub></sup> | HideNSeek 学习区分原始边与攻击边的评分器，通过不平衡感知聚合衡量攻击可察觉性，并移除可疑边来净化图。 | [论文](https://doi.org/10.1145/3690624.3709163)\|[arXiv](https://arxiv.org/abs/2501.05015)\|[代码](https://github.com/HyeonsooJo/Resources-for-HideNSeek) |
 | KDD<br><sup>2025</sup> | TrustGLM: Evaluating the Robustness of GraphLLMs Against Prompt, Text, and Structure Attacks `TrustGLM` <br> <sup><sub>*Qihai Zhang, Xinyue Sheng, Yuanfu Sun, Qiaoyu Tan*</sub></sup> | TrustGLM 从节点文本、图结构和提示三个攻击面评测 GraphLLM，并测试针对各攻击面的数据增强与对抗训练防御。 | [论文](https://doi.org/10.1145/3711896.3737429)\|[arXiv](https://arxiv.org/abs/2506.11844)\|[代码](https://github.com/Palasonic5/TrustGLM.git) |
 | WWW<br><sup>2025</sup> | Robust Graph Learning Against Adversarial Evasion Attacks via Prior-Free Diffusion-Based Structure Purification `DiffSP` <br> <sup><sub>*Jiayi Luo, Qingyun Sun, Haonan Yuan, Xingcheng Fu, Jianxin Li*</sub></sup> | DiffSP 用扩散模型学习干净图分布，通过各向异性加噪与图传递熵引导去噪，在无需攻击先验的情况下净化对抗结构。 | [论文](https://doi.org/10.1145/3696410.3714815)\|[arXiv](https://arxiv.org/abs/2502.05000)\|[代码](https://github.com/RingBDStack/DiffSP) |
+| CIKM<br><sup>2025</sup> | Robust Heterogeneous GNNs via Semantic Attention and Contrastive Learning <br> <sup><sub>*Chongjie Zhao, Jinyan Wang, Linlin Su, Zeming Gan, Ziyang Zhou*</sub></sup> | 元路径引导的语义注意力抑制恶意边，局部—全局结构对比学习则使异构 GNN 保持扰动不变的表示。 | [论文](https://doi.org/10.1145/3746252.3761343) |
 | AAAI<br><sup>2025</sup> | Adversarial Contrastive Graph Masked AutoEncoder Against Graph Structure and Feature Dual Attacks `ACGMAE` <br> <sup><sub>*Weixuan Shen, Xiaobo Shen, Shirui Pan*</sub></sup> | ACGMAE 结合对抗特征掩蔽与重构，并对攻击图和 kNN 图进行对比对齐，通过邻居正样本加权抑制恶意边。 | [论文](https://doi.org/10.1609/aaai.v39i12.33364) |
 | AAAI<br><sup>2025</sup> | Alleviating Performance Disparity in Adversarial Spatiotemporal Graph Learning Under Zero-Inflated Distribution `MinGRE` <br> <sup><sub>*Songran Bai, Yuheng Ji, Yue Liu, Xingwei Zhang, Xiaolong Zheng, Daniel Dajun Zeng*</sub></sup> | MinGRE 用多维注意力重加权时空梯度，并以不确定性引导的对比损失缩小对抗图训练中的类别性能差距。 | [论文](https://doi.org/10.1609/aaai.v39i11.33244)\|[arXiv](https://arxiv.org/abs/2504.00721) |
 | AAAI<br><sup>2025</sup> | Crossfire: An Elastic Defense Framework for Graph Neural Networks Under Bit Flip Attacks `Crossfire` <br> <sup><sub>*Lorenz Kummer, Samir Moustafa, Wilfried Gansterer, Nils Morten Kriege*</sub></sup> | Crossfire 利用 GNN 权重稀疏性，结合哈希、蜜罐和异常权重的位级纠正，无需重训练即可修复位翻转攻击。 | [论文](https://doi.org/10.1609/aaai.v39i17.33979)\|[arXiv](https://arxiv.org/abs/2501.13776)\|[代码](https://github.com/lorenz0890/crossfireaaai2025) |
@@ -321,7 +325,7 @@
 
 
 <details open>
-<summary><h2 id="private-learning">🔐 差分隐私、联邦图学习与隐私图分析 (115)</h2></summary>
+<summary><h2 id="private-learning">🔐 差分隐私、联邦图学习与隐私图分析 (122)</h2></summary>
 
 | **发表** | **标题** | **核心思路** | **链接** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
@@ -412,6 +416,13 @@
 | WWW<br><sup>2025</sup> | Horizontal Federated Heterogeneous Graph Learning: A Multi-Scale Adaptive Solution to Data Distribution Challenges `MAFedHGL` <br> <sup><sub>*Jia Wang, Yawen Li, Zhe Xue, Yingxia Shao, Zeli Guan, Wenling Li*</sub></sup> | MAFedHGL 结合掩码高阶拓扑挖掘、语义重构及基于聚类系数的聚合权重，适应横向联邦异构图的数据分布差异。 | [论文](https://doi.org/10.1145/3696410.3714722) |
 | WWW<br><sup>2025</sup> | P4GCN: Vertical Federated Social Recommendation with Privacy-Preserving Two-Party Graph Convolution Network `P4GCN` <br> <sup><sub>*Zheng Wang, Wanwan Wang, Yimin Huang, Zhaopeng Peng, Ziqi Yang, Ming Yao, et al.*</sub></sup> | P4GCN 通过 Sandwich-Encryption 保护两方图卷积，使纵向联邦社交推荐在不暴露敏感数据的情况下利用另一平台的社交图。 | [论文](https://doi.org/10.1145/3696410.3714721)\|[arXiv](https://arxiv.org/abs/2410.13905) |
 | WWW<br><sup>2025</sup> | Towards Collaborative Anti-Money Laundering Among Financial Institutions `CSGM` <br> <sup><sub>*Zhihua Tian, Yuan Ding, Xiang Yu, Enchao Gong, Jian Liu, Kui Ren*</sub></sup> | CSGM 利用 MinHash 签名和 Bloom filter 匹配跨机构的分散—汇聚交易集合，无需交换各机构的私有交易图。 | [论文](https://doi.org/10.1145/3696410.3714576)\|[arXiv](https://arxiv.org/abs/2502.19952v1)\|[代码](https://github.com/zhihuat/Collaborative-AML) |
+| CIKM<br><sup>2025</sup> | Curriculum Guided Personalized Subgraph Federated Learning `CUFL` <br> <sup><sub>*Minku Kang, Hogun Park*</sub></sup> | CUFL 按重构难度安排本地训练边，并从重构的参考图结构估计客户端相似度，实现个性化子图联邦学习。 | [论文](https://doi.org/10.1145/3746252.3761128)\|[arXiv](https://arxiv.org/abs/2509.00402)\|[代码](https://github.com/Kang-Min-Ku/CUFL) |
+| CIKM<br><sup>2025</sup> | Densest Subgraph Discovery on Decentralized Graphs with Local Edge Differential Privacy <br> <sup><sub>*Wenping Tong, Yi Zhou, Yanhao Wang, Cen Chen, Minghao Zhao*</sub></sup> | 用户通过随机响应扰动本地边，服务器再采用度校正的贪心剥离算法，在局部边差分隐私下发现稠密子图。 | [论文](https://doi.org/10.1145/3746252.3760885) |
+| CIKM<br><sup>2025</sup> | FedGC: Contrastive-enhanced Subgraph Federated Learning with Grouping Pseudo-Label `FedGC` <br> <sup><sub>*Keao Xi, Nannan Wu, Yiming Zhao, Wenjun Wang*</sub></sup> | FedGC 根据服务器参考图上的伪标签分布对子图客户端分组，结合局部—全局对比任务与个性化加权聚合。 | [论文](https://doi.org/10.1145/3746252.3761329) |
+| CIKM<br><sup>2025</sup> | FedGVD: Efficient Federated Graph Learning via Unidirectional Distillation with Dynamic Virtual Nodes `FedGVD` <br> <sup><sub>*Zhehao Dai, Guojiang Shen, Yuyue Hu, Jiaxin Du, Xiao Han, Xiangjie Kong*</sub></sup> | FedGVD 凝缩本地子图并在服务器生成虚拟节点构建全局图，再将全局知识蒸馏给异构本地模型，无需交换本地参数。 | [论文](https://doi.org/10.1145/3746252.3761338)\|[代码](https://github.com/Jasonxx4/FedGVD) |
+| CIKM<br><sup>2025</sup> | PKGRec: Personal Knowledge Graph Construction and Mining for Federated Recommendation Enhancement `PKGRec` <br> <sup><sub>*Haochen Yuan, Yang Zhang, Quan Z. Sheng, Lina Yao, Yipeng Zhou, Xiang He, et al.*</sub></sup> | PKGRec 对私有个人知识图谱中的用户、物品和其他实体分阶段卷积，再通过已训练梯度的联邦聚合扩展跨用户图信息。 | [论文](https://doi.org/10.1145/3746252.3761301)\|[代码](https://github.com/1172910113/pkg_rec) |
+| CIKM<br><sup>2025</sup> | PriviRec: Confidential and Decentralized Graph Filtering for Recommender Systems `PriviRec` <br> <sup><sub>*Julien Nicolas, César Sabater, Mohamed Maouche, Mark Coates, Sonia Ben Mokhtar*</sub></sup> | PriviRec 结合安全聚合与分布式随机幂迭代，保密计算推荐图滤波器，并以低秩投影降低通信开销。 | [论文](https://doi.org/10.1145/3746252.3761152)\|[arXiv](https://arxiv.org/abs/2501.16888) |
+| CIKM<br><sup>2025</sup> | Rethinking Client-oriented Federated Graph Learning `FedC4` <br> <sup><sub>*Zekai Chen, Xunkai Li, Yinlin Zhu, Rong-Hua Li, Guoren Wang*</sub></sup> | FedC4 将客户端图凝缩为合成嵌入，并按目标客户端特征定制传输的节点表示，实现高效的客户端间联邦协作。 | [论文](https://doi.org/10.1145/3746252.3761228)\|[arXiv](https://arxiv.org/abs/2504.14188)\|[代码](https://github.com/Ereshkigal1/FedC4) |
 | WSDM<br><sup>2025</sup> | FedGF: Enhancing Structural Knowledge via Graph Factorization for Federated Graph Learning `FedGF` <br> <sup><sub>*Pengyang Zhou, Chaochao Chen, Weiming Liu, Xinting Liao, Fengyuan Yu, Zhihui Fu, et al.*</sub></sup> | FedGF 将客户端图分解为共享图原子以重构全局结构、挖掘局部潜在链接，并交替对齐全局与局部结构以优化图原子和 GNN。 | [论文](https://doi.org/10.1145/3701551.3703493) |
 | AAAI<br><sup>2025</sup> | Federated Graph Anomaly Detection Through Contrastive Learning with Global Negative Pairs `FedCLGN` <br> <sup><sub>*Nannan Wu, Yazheng Zhao, Hongdou Dong, Keao Xi, Wei Yu, Wenjun Wang*</sub></sup> | FedCLGN 通过服务器共享伪标注异常负样本对的嵌入，并用图扩散增强联邦对比式图异常检测。 | [论文](https://doi.org/10.1609/aaai.v39i20.35458) |
 | AAAI<br><sup>2025</sup> | Federated Graph Condensation with Information Bottleneck Principles `FGC` <br> <sup><sub>*Bo Yan, Sihao He, Cheng Yang, Shang Liu, Yang Cao, Chuan Shi*</sub></sup> | FGC 将客户端梯度计算与服务器图凝聚分离，并对本地特征施加信息瓶颈以抑制成员隐私泄露。 | [论文](https://doi.org/10.1609/aaai.v39i12.33417)\|[arXiv](https://arxiv.org/abs/2405.03911)\|[代码](https://github.com/BUPT-GAMMA/FedGC) |
@@ -448,7 +459,7 @@
 
 
 <details open>
-<summary><h2 id="unlearning">🧹 图遗忘 (17)</h2></summary>
+<summary><h2 id="unlearning">🧹 图遗忘 (19)</h2></summary>
 
 | **发表** | **标题** | **核心思路** | **链接** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
@@ -465,6 +476,8 @@
 | KDD<br><sup>2025</sup> | Verification of Incomplete Graph Unlearning through Adversarial Perturbations `PANDA` <br> <sup><sub>*Kun Wu, Wendy Hui Wang*</sub></sup> | PANDA 注入共同改变标记节点预测的挑战边，再请求删除这些边并检查预测变化，以验证是否发生不完整的边遗忘。 | [论文](https://doi.org/10.1145/3711896.3737179)\|[代码](https://github.com/kunwu522/unlearning-verification-gnn) |
 | WWW<br><sup>2025</sup> | Dynamic Graph Unlearning: A General and Efficient Post-Processing Method via Gradient Transformation <br> <sup><sub>*He Zhang, Bang Wu, Xiangwen Yang, Xingliang Yuan, Xiaoning Liu, Xun Yi*</sub></sup> | 通过学习梯度变换，将连续时间交互事件的删除请求直接映射为动态图神经网络的参数更新，避免预处理和完整重训。 | [论文](https://doi.org/10.1145/3696410.3714911)\|[arXiv](https://arxiv.org/abs/2405.14407) |
 | WWW<br><sup>2025</sup> | Subgraph Federated Unlearning `ReGEnUnlearn` <br> <sup><sub>*Fan Liu, Hao Liu*</sub></sup> | ReGEnUnlearn 以强化学习采样子图来减少跨客户端干扰，再结合图提示知识蒸馏与定制梯度上升，消除目标客户端的贡献。 | [论文](https://doi.org/10.1145/3696410.3714821) |
+| CIKM<br><sup>2025</sup> | Efficient Knowledge Graph Unlearning with Zeroth-order Information <br> <sup><sub>*Yang Xiao, Ruimeng Ye, Bohan Liu, Xiaolong Ma, Bo Hui*</sub></sup> | 该知识图谱遗忘方法结合泰勒展开、Fisher 矩阵与零阶优化近似影响函数驱动的参数更新，避免显式计算梯度与 Hessian。 | [论文](https://doi.org/10.1145/3746252.3761379)\|[arXiv](https://arxiv.org/abs/2508.14013)\|[代码](https://github.com/NKUShaw/ZOWFKGIF) |
+| CIKM<br><sup>2025</sup> | FROG: Fair Removal on Graph `FROG` <br> <sup><sub>*Ziheng Chen, Jiali Cheng, Hadi Amiri, Kaushiki Nag, Lu Lin, Sijia Liu, et al.*</sub></sup> | FROG 联合重连图结构与更新模型，删除阻碍遗忘的冗余边，并通过定向加边在图遗忘中保持公平性。 | [论文](https://doi.org/10.1145/3746252.3761341)\|[arXiv](https://arxiv.org/abs/2503.18197) |
 | AAAI<br><sup>2025</sup> | Community-Centric Graph Unlearning `CGE` <br> <sup><sub>*Yi Li, Shichao Zhang, Guixian Zhang, Debo Cheng*</sub></sup> | CGE 将社区子图映射为更小图中的节点，并在映射图上执行节点级遗忘，减少训练数据及需要更新的参数。 | [论文](https://doi.org/10.1609/aaai.v39i17.34041)\|[arXiv](https://arxiv.org/abs/2408.09705)\|[代码](https://github.com/liiiyi/CCGU) |
 | AAAI<br><sup>2025</sup> | Erase Then Rectify: A Training-Free Parameter Editing Approach for Cost-Effective Graph Unlearning `ETR` <br> <sup><sub>*Zhe-Rui Yang, Jindong Han, Chang-Dong Wang, Hao Liu*</sub></sup> | ETR 掩蔽承载待删除图样本及其传播影响的参数，再用保留数据的近似梯度恢复模型效用，无需重训练。 | [论文](https://doi.org/10.1609/aaai.v39i12.33423)\|[arXiv](https://arxiv.org/abs/2409.16684)\|[代码](https://github.com/AllminerLab/ETR) |
 | AAAI<br><sup>2025</sup> | Multi-Modal Recommendation Unlearning for Legal, Licensing, and Modality Constraints `MMRecUn` <br> <sup><sub>*Yash Sinha, Murari Mandal, Mohan Kankanhalli*</sub></sup> | MMRecUn 对待遗忘的用户—物品图交互执行反向贝叶斯个性化排序，同时对保留交互维持正向排序以保持推荐效用。 | [论文](https://doi.org/10.1609/aaai.v39i12.33367)\|[arXiv](https://arxiv.org/abs/2405.15328)\|[代码](https://github.com/MachineUnlearn/MMRecUN) |
