@@ -1,0 +1,575 @@
+{
+  "venue": "AAAI",
+  "year": 2025,
+  "edition": "AAAI-25, Philadelphia",
+  "checked_on": "2026-12-02",
+  "sources": [
+    "https://api.crossref.org/works?query.container-title=Proceedings+of+the+AAAI+Conference+on+Artificial+Intelligence&filter=prefix%3A10.1609%2Cfrom-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2025-12-31&rows=1000&cursor=%2A",
+    "https://api.crossref.org/works?query.container-title=Proceedings+of+the+AAAI+Conference+on+Artificial+Intelligence&filter=prefix%3A10.1609%2Cfrom-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2025-12-31&rows=1000&cursor=MTc0NDM2NTcwNTAwMCwxMC4xNjA5JTJGYWFhaS52MzlpNC4zMjQ3NA%3D%3D",
+    "https://api.crossref.org/works?query.container-title=Proceedings+of+the+AAAI+Conference+on+Artificial+Intelligence&filter=prefix%3A10.1609%2Cfrom-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2025-12-31&rows=1000&cursor=MTc0NDM3NDQwNzAwMCwxMC4xNjA5JTJGYWFhaS52MzlpMTQuMzM1OTY%3D",
+    "https://api.crossref.org/works?query.container-title=Proceedings+of+the+AAAI+Conference+on+Artificial+Intelligence&filter=prefix%3A10.1609%2Cfrom-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2025-12-31&rows=1000&cursor=MTc0NDM3OTI1ODAwMCwxMC4xNjA5JTJGYWFhaS52MzlpMjUuMzQ4NjU%3D",
+    "https://api.crossref.org/works?query.container-title=Proceedings+of+the+AAAI+Conference+on+Artificial+Intelligence&filter=prefix%3A10.1609%2Cfrom-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2025-12-31&rows=1000&cursor=MTc2MDUzNDYxMjAwMCwxMC4xNjA5JTJGYWllcy52OGkyLjM2NjE0",
+    "https://api.crossref.org/works/10.1609/aaai.v39i20.35458",
+    "https://api.crossref.org/works/10.1609/aaai.v39i12.33417",
+    "https://api.crossref.org/works/10.1609/aaai.v39i18.34077",
+    "https://api.crossref.org/works/10.1609/aaai.v39i21.34459",
+    "https://api.crossref.org/works/10.1609/aaai.v39i17.34007",
+    "https://api.crossref.org/works/10.1609/aaai.v39i18.34063",
+    "https://api.crossref.org/works/10.1609/aaai.v39i19.34277",
+    "https://api.crossref.org/works/10.1609/aaai.v39i18.34064",
+    "https://api.crossref.org/works/10.1609/aaai.v39i12.33458",
+    "https://api.crossref.org/works/10.1609/aaai.v39i18.34135",
+    "https://api.crossref.org/works/10.1609/aaai.v39i16.33814",
+    "https://api.crossref.org/works/10.1609/aaai.v39i11.33244",
+    "https://api.crossref.org/works/10.1609/aaai.v39i21.34378",
+    "https://api.crossref.org/works/10.1609/aaai.v39i12.33400",
+    "https://api.crossref.org/works/10.1609/aaai.v39i20.35409",
+    "https://api.crossref.org/works/10.1609/aaai.v39i1.32045",
+    "https://api.crossref.org/works/10.1609/aaai.v39i16.33822",
+    "https://api.crossref.org/works/10.1609/aaai.v39i17.33944",
+    "https://api.crossref.org/works/10.1609/aaai.v39i12.33352",
+    "https://api.crossref.org/works/10.1609/aaai.v39i15.33760",
+    "https://api.crossref.org/works/10.1609/aaai.v39i16.33830",
+    "https://api.crossref.org/works/10.1609/aaai.v39i15.33691",
+    "https://api.crossref.org/works/10.1609/aaai.v39i20.35466",
+    "https://api.crossref.org/works/10.1609/aaai.v39i17.34041",
+    "https://api.crossref.org/works/10.1609/aaai.v39i17.33979"
+  ],
+  "notes": "Crossref publisher-deposited DOI metadata is the official record because AAAI OJS is known to require Anubis; no direct OJS fetch or bypass was attempted. Exhausted all 4,290 date-filtered prefix records, retaining 3,486 exact-container volume-39 records. Main Technical issues 1–25 (3,028 papers), AI Alignment issue 26 (66), and AI for Social Impact in issue 27 before page 28576 (88) yield 3,182 main-conference papers, all with publisher abstracts. Screened 409 broad title/abstract keyword hits plus 10 manual checks; included 31. Federated graph/hypergraph and anchor-graph multi-view clustering are included under the explicit FGL exception; generic non-graph FL, augmentation, generalization, non-adversarial noise robustness and uncertainty calibration are excluded. All included papers occur in publisher-deposited Crossref enumeration records; DOI evidence links identify those publisher records. Twenty-five additional individual-record fetches succeeded, while six returned HTTP 429 and were not retried; no dagger cases. The similar arXiv 2401.00163 and PaperCGBA/CGBA repository are different works and were not attached. HyperDefender’s abstract is non-mechanistic, so its author repository/notebook supplied the HyLa detail. Optional links were included only after title/provenance checks; unverified links were omitted. See work/logs/AAAI-2025.md for limitations, borderline decisions and validation. Reviewer decision: federated multi-view clustering papers excluded — clients hold multi-view feature data and the anchor / similarity graphs are constructed only as a clustering tool, so they are not federated graph learning (same rule as ICML 2025 and NeurIPS 2026).",
+  "papers": [
+    {
+      "title": "Adversarial Contrastive Graph Masked AutoEncoder Against Graph Structure and Feature Dual Attacks",
+      "authors": [
+        "Weixuan Shen",
+        "Xiaobo Shen",
+        "Shirui Pan"
+      ],
+      "tag": "ACGMAE",
+      "status": "official",
+      "track": "Main Technical",
+      "topic": "robustness",
+      "idea_en": "ACGMAE combines adversarial feature masking and reconstruction with contrastive alignment of attacked and kNN graphs, weighting neighbor positives to suppress malicious edges.",
+      "idea_zh": "ACGMAE 结合对抗特征掩蔽与重构，并对攻击图和 kNN 图进行对比对齐，通过邻居正样本加权抑制恶意边。",
+      "paper": "https://doi.org/10.1609/aaai.v39i12.33364",
+      "evidence": "https://doi.org/10.1609/aaai.v39i12.33364"
+    },
+    {
+      "title": "Alleviating Performance Disparity in Adversarial Spatiotemporal Graph Learning Under Zero-Inflated Distribution",
+      "authors": [
+        "Songran Bai",
+        "Yuheng Ji",
+        "Yue Liu",
+        "Xingwei Zhang",
+        "Xiaolong Zheng",
+        "Daniel Dajun Zeng"
+      ],
+      "tag": "MinGRE",
+      "status": "official",
+      "track": "Main Technical",
+      "topic": "robustness",
+      "idea_en": "MinGRE reweights spatiotemporal gradients with multidimensional attention and uses uncertainty-guided contrastive loss to reduce class disparities during adversarial graph training.",
+      "idea_zh": "MinGRE 用多维注意力重加权时空梯度，并以不确定性引导的对比损失缩小对抗图训练中的类别性能差距。",
+      "paper": "https://doi.org/10.1609/aaai.v39i11.33244",
+      "arxiv": "https://arxiv.org/abs/2504.00721",
+      "evidence": "https://doi.org/10.1609/aaai.v39i11.33244"
+    },
+    {
+      "title": "Backdoor Attack on Propagation-based Rumor Detectors",
+      "authors": [
+        "Di Jin",
+        "Yujun Zhang",
+        "Bingdao Feng",
+        "Xiaobao Wang",
+        "Dongxiao He",
+        "Zhen Wang"
+      ],
+      "tag": "IBAttack",
+      "status": "official",
+      "track": "Main Technical",
+      "topic": "backdoor",
+      "idea_en": "IBAttack attaches adaptively generated discrete trigger nodes to critical nodes of rumor propagation trees, inducing targeted predictions while preserving clean detection performance.",
+      "idea_zh": "IBAttack 将自适应生成的离散触发节点附着于谣言传播树的关键节点，在保持正常检测性能的同时诱发定向预测。",
+      "paper": "https://doi.org/10.1609/aaai.v39i17.33944",
+      "evidence": "https://doi.org/10.1609/aaai.v39i17.33944"
+    },
+    {
+      "title": "Clean-Label Graph Backdoor Attack in the Node Classification Task",
+      "authors": [
+        "Hui Xia",
+        "Xiangwei Zhao",
+        "Rui Zhang",
+        "Shuo Xu",
+        "Luming Wang"
+      ],
+      "tag": "CGBA",
+      "status": "official",
+      "track": "Main Technical",
+      "topic": "backdoor",
+      "idea_en": "CGBA selects uncertain low-degree nodes within the target class and optimizes confidence-boosting feature triggers to implant a graph backdoor without changing their labels.",
+      "idea_zh": "CGBA 选择目标类别中预测不确定的低度节点，并优化增强置信度的特征触发器，在不改变标签的情况下植入图后门。",
+      "paper": "https://doi.org/10.1609/aaai.v39i20.35466",
+      "evidence": "https://doi.org/10.1609/aaai.v39i20.35466"
+    },
+    {
+      "title": "Community-Centric Graph Unlearning",
+      "authors": [
+        "Yi Li",
+        "Shichao Zhang",
+        "Guixian Zhang",
+        "Debo Cheng"
+      ],
+      "tag": "CGE",
+      "status": "official",
+      "track": "Main Technical",
+      "topic": "unlearning",
+      "idea_en": "CGE contracts community subgraphs into nodes of a smaller mapped graph and performs node-level unlearning there, reducing training data and parameters requiring updates.",
+      "idea_zh": "CGE 将社区子图映射为更小图中的节点，并在映射图上执行节点级遗忘，减少训练数据及需要更新的参数。",
+      "paper": "https://doi.org/10.1609/aaai.v39i17.34041",
+      "arxiv": "https://arxiv.org/abs/2408.09705",
+      "code": "https://github.com/liiiyi/CCGU",
+      "evidence": "https://doi.org/10.1609/aaai.v39i17.34041"
+    },
+    {
+      "title": "Crossfire: An Elastic Defense Framework for Graph Neural Networks Under Bit Flip Attacks",
+      "authors": [
+        "Lorenz Kummer",
+        "Samir Moustafa",
+        "Wilfried Gansterer",
+        "Nils Morten Kriege"
+      ],
+      "tag": "Crossfire",
+      "status": "official",
+      "track": "Main Technical",
+      "topic": "robustness",
+      "idea_en": "Crossfire exploits sparse GNN weights and combines hashing, honeypots and bit-level correction of out-of-distribution weights to restore models after bit-flip attacks without retraining.",
+      "idea_zh": "Crossfire 利用 GNN 权重稀疏性，结合哈希、蜜罐和异常权重的位级纠正，无需重训练即可修复位翻转攻击。",
+      "paper": "https://doi.org/10.1609/aaai.v39i17.33979",
+      "arxiv": "https://arxiv.org/abs/2501.13776",
+      "code": "https://github.com/lorenz0890/crossfireaaai2025",
+      "evidence": "https://doi.org/10.1609/aaai.v39i17.33979"
+    },
+    {
+      "title": "Erase Then Rectify: A Training-Free Parameter Editing Approach for Cost-Effective Graph Unlearning",
+      "authors": [
+        "Zhe-Rui Yang",
+        "Jindong Han",
+        "Chang-Dong Wang",
+        "Hao Liu"
+      ],
+      "tag": "ETR",
+      "status": "official",
+      "track": "Main Technical",
+      "topic": "unlearning",
+      "idea_en": "ETR masks parameters responsible for deleted graph samples and their propagated influence, then applies an approximate retained-data gradient to recover utility without retraining.",
+      "idea_zh": "ETR 掩蔽承载待删除图样本及其传播影响的参数，再用保留数据的近似梯度恢复模型效用，无需重训练。",
+      "paper": "https://doi.org/10.1609/aaai.v39i12.33423",
+      "arxiv": "https://arxiv.org/abs/2409.16684",
+      "code": "https://github.com/AllminerLab/ETR",
+      "evidence": "https://doi.org/10.1609/aaai.v39i12.33423"
+    },
+    {
+      "title": "Federated Graph Anomaly Detection Through Contrastive Learning with Global Negative Pairs",
+      "authors": [
+        "Nannan Wu",
+        "Yazheng Zhao",
+        "Hongdou Dong",
+        "Keao Xi",
+        "Wei Yu",
+        "Wenjun Wang"
+      ],
+      "tag": "FedCLGN",
+      "status": "official",
+      "track": "Main Technical",
+      "topic": "private-learning",
+      "idea_en": "FedCLGN shares embeddings of pseudo-labeled anomalous negative pairs through the server and uses graph diffusion to strengthen federated contrastive graph anomaly detection.",
+      "idea_zh": "FedCLGN 通过服务器共享伪标注异常负样本对的嵌入，并用图扩散增强联邦对比式图异常检测。",
+      "paper": "https://doi.org/10.1609/aaai.v39i20.35458",
+      "evidence": "https://doi.org/10.1609/aaai.v39i20.35458"
+    },
+    {
+      "title": "Federated Graph Condensation with Information Bottleneck Principles",
+      "authors": [
+        "Bo Yan",
+        "Sihao He",
+        "Cheng Yang",
+        "Shang Liu",
+        "Yang Cao",
+        "Chuan Shi"
+      ],
+      "tag": "FGC",
+      "status": "official",
+      "track": "Main Technical",
+      "topic": "private-learning",
+      "idea_en": "FGC separates client-side gradient computation from server-side graph condensation and applies an information bottleneck to local features to curb membership leakage.",
+      "idea_zh": "FGC 将客户端梯度计算与服务器图凝聚分离，并对本地特征施加信息瓶颈以抑制成员隐私泄露。",
+      "paper": "https://doi.org/10.1609/aaai.v39i12.33417",
+      "arxiv": "https://arxiv.org/abs/2405.03911",
+      "code": "https://github.com/BUPT-GAMMA/FedGC",
+      "evidence": "https://doi.org/10.1609/aaai.v39i12.33417"
+    },
+    {
+      "title": "Federated Graph-Level Clustering Network",
+      "authors": [
+        "Jingxin Liu",
+        "Jieren Cheng",
+        "Renda Han",
+        "Wenxuan Tu",
+        "Jiaxin Wang",
+        "Xin Peng"
+      ],
+      "tag": "FedGCN",
+      "status": "official",
+      "track": "Main Technical",
+      "topic": "private-learning",
+      "idea_en": "FedGCN uploads topology-oriented cluster prototypes rather than raw graphs and estimates Gaussian consensus prototypes on the server to guide local graph clustering.",
+      "idea_zh": "FedGCN 上传面向拓扑的聚类原型而非原始图，并在服务器上估计高斯共识原型以指导本地图聚类。",
+      "paper": "https://doi.org/10.1609/aaai.v39i18.34077",
+      "evidence": "https://doi.org/10.1609/aaai.v39i18.34077"
+    },
+    {
+      "title": "FedGOG: Federated Graph Out-of-Distribution Generalization with Diffusion Data Exploration and Latent Embedding Decorrelation",
+      "authors": [
+        "Pengyang Zhou",
+        "Chaochao Chen",
+        "Weiming Liu",
+        "Xinting Liao",
+        "Wenkai Shen",
+        "Jiahe Xu",
+        "Zhihui Fu",
+        "Jun Wang",
+        "Wu Wen",
+        "Xiaolin Zheng"
+      ],
+      "tag": "FedGOG",
+      "status": "official",
+      "track": "Main Technical",
+      "topic": "private-learning",
+      "idea_en": "FedGOG jointly learns graph diffusion models across clients to explore global data distributions and decorrelates invariant and spurious GNN embeddings for federated OOD generalization.",
+      "idea_zh": "FedGOG 跨客户端联合学习图扩散模型以探索全局数据分布，并解耦不变与伪相关 GNN 嵌入以实现联邦分布外泛化。",
+      "paper": "https://doi.org/10.1609/aaai.v39i21.34459",
+      "code": "https://github.com/PengyangZhou/FedGOG",
+      "evidence": "https://doi.org/10.1609/aaai.v39i21.34459"
+    },
+    {
+      "title": "Graph Agent Network: Empowering Nodes with Inference Capabilities for Adversarial Resilience",
+      "authors": [
+        "Ao Liu",
+        "Wenshan Li",
+        "Tao Li",
+        "Beibei Li",
+        "Guangquan Xu",
+        "Pan Zhou",
+        "Wengang Ma",
+        "Hanyuan Huang"
+      ],
+      "tag": "GAgN",
+      "status": "official",
+      "track": "Main Technical",
+      "topic": "robustness",
+      "idea_en": "GAgN gives each node a one-hop agent that infers embeddings, degrees and neighbor relations through decentralized interactions, filtering adversarial edges and limiting malicious propagation.",
+      "idea_zh": "GAgN 为每个节点设置一跳视野的智能体，通过去中心化交互推断嵌入、度数和邻居关系，以过滤对抗边并限制恶意传播。",
+      "paper": "https://doi.org/10.1609/aaai.v39i18.34063",
+      "arxiv": "https://arxiv.org/abs/2306.06909",
+      "evidence": "https://doi.org/10.1609/aaai.v39i18.34063"
+    },
+    {
+      "title": "Grimm: A Plug-and-Play Perturbation Rectifier for Graph Neural Networks Defending Against Poisoning Attacks",
+      "authors": [
+        "Ao Liu",
+        "Wenshan Li",
+        "Beibei Li",
+        "Wengang Ma",
+        "Tao Li",
+        "Pan Zhou"
+      ],
+      "tag": "Grimm",
+      "status": "official",
+      "track": "Main Technical",
+      "topic": "robustness",
+      "idea_en": "Grimm monitors node-feature trajectories across training epochs, detects anomalous trajectories of attacked nodes and rectifies poisoned edges in parallel with the protected GNN.",
+      "idea_zh": "Grimm 监测训练各轮的节点特征轨迹，识别受攻击节点的异常轨迹，并与受保护 GNN 并行修正投毒边。",
+      "paper": "https://doi.org/10.1609/aaai.v39i18.34064",
+      "arxiv": "https://arxiv.org/abs/2412.08555",
+      "evidence": "https://doi.org/10.1609/aaai.v39i18.34064"
+    },
+    {
+      "title": "Highly Imperceptible Black-Box Graph Injection Attacks with Reinforcement Learning",
+      "authors": [
+        "Maochang Zhao",
+        "Jing Zhang"
+      ],
+      "tag": "TEANI",
+      "status": "official",
+      "track": "Main Technical",
+      "topic": "adv-attack",
+      "idea_en": "TEANI treats injected-node feature generation as a Markov process and uses black-box query feedback to learn budget-constrained features for stealthy targeted GNN evasion.",
+      "idea_zh": "TEANI 将注入节点的特征生成建模为马尔可夫过程，并用黑盒查询反馈学习预算受限的隐蔽特征以定向逃逸 GNN。",
+      "paper": "https://doi.org/10.1609/aaai.v39i12.33458",
+      "evidence": "https://doi.org/10.1609/aaai.v39i12.33458"
+    },
+    {
+      "title": "HyperDefender: A Robust Framework for Hyperbolic GNNs",
+      "authors": [
+        "Nikita Malik",
+        "Rahul Gupta",
+        "Sandeep Kumar"
+      ],
+      "tag": "HyperDefender",
+      "status": "official",
+      "track": "Main Technical",
+      "topic": "robustness",
+      "idea_en": "HyperDefender transforms learned hyperbolic embeddings into HyLa features and combines them with graph defense mechanisms to resist attacks that disrupt hierarchical graph structure.",
+      "idea_zh": "HyperDefender 将学得的双曲嵌入转换为 HyLa 特征，再结合图防御机制抵抗破坏层次图结构的攻击。",
+      "paper": "https://doi.org/10.1609/aaai.v39i18.34135",
+      "code": "https://github.com/nikimal99/HyperDefender",
+      "evidence": "https://doi.org/10.1609/aaai.v39i18.34135"
+    },
+    {
+      "title": "Hypergraph Attacks via Injecting Homogeneous Nodes into Elite Hyperedges",
+      "authors": [
+        "Meixia He",
+        "Peican Zhu",
+        "Keke Tang",
+        "Yangming Guo"
+      ],
+      "tag": "IE-Attack",
+      "status": "official",
+      "track": "Main Technical",
+      "topic": "adv-attack",
+      "idea_en": "IE-Attack selects elite hyperedges using node spanning and injects homogeneous nodes generated by kernel density estimation to fool hypergraph neural networks inconspicuously.",
+      "idea_zh": "IE-Attack 根据节点跨越性选择精英超边，再注入由核密度估计生成的同质节点，以隐蔽地误导超图神经网络。",
+      "paper": "https://doi.org/10.1609/aaai.v39i1.32005",
+      "arxiv": "https://arxiv.org/abs/2412.18365",
+      "evidence": "https://doi.org/10.1609/aaai.v39i1.32005"
+    },
+    {
+      "title": "Large Language Models Enhanced Personalized Graph Neural Architecture Search in Federated Learning",
+      "authors": [
+        "Hui Fang",
+        "Yang Gao",
+        "Peng Zhang",
+        "Jiangchao Yao",
+        "Hongyang Chen",
+        "Haishuai Wang"
+      ],
+      "tag": "PFGNAS",
+      "status": "official",
+      "track": "Main Technical",
+      "topic": "private-learning",
+      "idea_en": "PFGNAS uses task-specific LLM prompts to search personalized GNN architectures and shares supernet weights to mitigate client drift across heterogeneous federated graphs.",
+      "idea_zh": "PFGNAS 用任务专属 LLM 提示搜索个性化 GNN 架构，并共享超网权重以缓解异质联邦图上的客户端漂移。",
+      "paper": "https://doi.org/10.1609/aaai.v39i16.33814",
+      "code": "https://github.com/HuiFang-hub/PFGNAS",
+      "evidence": "https://doi.org/10.1609/aaai.v39i16.33814"
+    },
+    {
+      "title": "Modeling Inter-Intra Heterogeneity for Graph Federated Learning",
+      "authors": [
+        "Wentao Yu",
+        "Shuo Chen",
+        "Yongxin Tong",
+        "Tianlong Gu",
+        "Chen Gong"
+      ],
+      "tag": "FedIIH",
+      "status": "official",
+      "track": "Main Technical",
+      "topic": "private-learning",
+      "idea_en": "FedIIH estimates inter-client graph distributions with a hierarchical variational model and partitions local GNN parameters by disentangled latent factors to handle intra-graph heterogeneity.",
+      "idea_zh": "FedIIH 用层次变分模型估计客户端间图分布，并按解耦的潜在因子划分本地 GNN 参数，以处理图内异质性。",
+      "paper": "https://doi.org/10.1609/aaai.v39i21.34378",
+      "arxiv": "https://arxiv.org/abs/2412.11402",
+      "code": "https://github.com/blgpb/FedIIH",
+      "evidence": "https://doi.org/10.1609/aaai.v39i21.34378"
+    },
+    {
+      "title": "Multi-Modal Recommendation Unlearning for Legal, Licensing, and Modality Constraints",
+      "authors": [
+        "Yash Sinha",
+        "Murari Mandal",
+        "Mohan Kankanhalli"
+      ],
+      "tag": "MMRecUn",
+      "status": "official",
+      "track": "Main Technical",
+      "topic": "unlearning",
+      "idea_en": "MMRecUn applies reverse Bayesian personalized ranking to forgotten user-item graph interactions while retaining forward ranking on the remaining interactions to preserve recommendations.",
+      "idea_zh": "MMRecUn 对待遗忘的用户—物品图交互执行反向贝叶斯个性化排序，同时对保留交互维持正向排序以保持推荐效用。",
+      "paper": "https://doi.org/10.1609/aaai.v39i12.33367",
+      "arxiv": "https://arxiv.org/abs/2405.15328",
+      "code": "https://github.com/MachineUnlearn/MMRecUN",
+      "evidence": "https://doi.org/10.1609/aaai.v39i12.33367"
+    },
+    {
+      "title": "Practicable Black-Box Evasion Attacks on Link Prediction in Dynamic Graphs—a Graph Sequential Embedding Method",
+      "authors": [
+        "Jiate Li",
+        "Meng Pang",
+        "Binghui Wang"
+      ],
+      "tag": "GSE-METP",
+      "status": "official",
+      "track": "Main Technical",
+      "topic": "adv-attack",
+      "idea_en": "GSE-METP embeds dynamic graph sequences for reinforcement-learning evasion and shares a multi-environment interaction buffer to attack link predictors under query and perturbation limits.",
+      "idea_zh": "GSE-METP 将动态图序列嵌入强化学习逃逸过程，并共享多环境交互缓冲区，在查询及扰动预算内攻击链接预测器。",
+      "paper": "https://doi.org/10.1609/aaai.v39i25.34824",
+      "arxiv": "https://arxiv.org/abs/2412.13134",
+      "code": "https://github.com/JetRichardLee/GSE-METP",
+      "evidence": "https://doi.org/10.1609/aaai.v39i25.34824"
+    },
+    {
+      "title": "Prompt-based Unifying Inference Attack on Graph Neural Networks",
+      "authors": [
+        "Yuecen Wei",
+        "Xingcheng Fu",
+        "Lingyun Liu",
+        "Qingyun Sun",
+        "Hao Peng",
+        "Chunming Hu"
+      ],
+      "tag": "ProIA",
+      "status": "official",
+      "track": "Main Technical",
+      "topic": "privacy-attack",
+      "idea_en": "ProIA preserves graph topology during pretraining and adapts a unified prompt with disentanglement factors to infer private information across different GNN inference-attack tasks.",
+      "idea_zh": "ProIA 在预训练中保留图拓扑，并利用统一提示和解耦因子适配不同 GNN 推断攻击任务以获取隐私信息。",
+      "paper": "https://doi.org/10.1609/aaai.v39i12.33400",
+      "arxiv": "https://arxiv.org/abs/2412.15735",
+      "evidence": "https://doi.org/10.1609/aaai.v39i12.33400"
+    },
+    {
+      "title": "Refine then Classify: Robust Graph Neural Networks with Reliable Neighborhood Contrastive Refinement",
+      "authors": [
+        "Shuman Zhuang",
+        "Zhihao Wu",
+        "Zhaoliang Chen",
+        "Hong-Ning Dai",
+        "Ximeng Liu"
+      ],
+      "tag": "GRANCE",
+      "status": "official",
+      "track": "Main Technical",
+      "topic": "robustness",
+      "idea_en": "GRANCE contrasts local topological and semantic neighborhoods with a neighbor estimator to refine attack-resistant node representations before training an improved GNN classifier.",
+      "idea_zh": "GRANCE 结合邻居估计器对比局部拓扑与语义邻域，先提炼抵抗攻击的节点表示，再训练改进的 GNN 分类器。",
+      "paper": "https://doi.org/10.1609/aaai.v39i12.33471",
+      "code": "https://github.com/shumanzhuang/GRANCE",
+      "evidence": "https://doi.org/10.1609/aaai.v39i12.33471"
+    },
+    {
+      "title": "Reinforcement Active Client Selection for Federated Heterogeneous Graph Learning",
+      "authors": [
+        "Jia Wang",
+        "Yawen Li",
+        "Yingxia Shao",
+        "Zhe Xue",
+        "Zeli Guan",
+        "Ang Li",
+        "Guanhua Ye"
+      ],
+      "tag": "RAFHGL",
+      "status": "official",
+      "track": "Main Technical",
+      "topic": "private-learning",
+      "idea_en": "RAFHGL uses active-learning node scores and a reinforcement-learning client selector to choose valuable graph clients, with prototype-based loss correction to stabilize federated training.",
+      "idea_zh": "RAFHGL 利用主动学习节点分数与强化学习客户端选择器挑选高价值图客户端，并用原型校正损失以稳定联邦训练。",
+      "paper": "https://doi.org/10.1609/aaai.v39i20.35409",
+      "evidence": "https://doi.org/10.1609/aaai.v39i20.35409"
+    },
+    {
+      "title": "Robust Heterogeneous Graph Classification for Molecular Property Prediction with Information Bottleneck",
+      "authors": [
+        "Zhibin Ni",
+        "Chang Liu",
+        "Hai Wan",
+        "Xibin Zhao"
+      ],
+      "tag": "RHGC",
+      "status": "official",
+      "track": "Main Technical",
+      "topic": "robustness",
+      "idea_en": "RHGC purifies node semantics with stochastic graph attention and an independence criterion, then disentangles global graph information to resist attacks on heterogeneous molecular graphs.",
+      "idea_zh": "RHGC 用随机图注意力和独立性准则净化节点语义，再解耦全局图信息，以抵抗异质分子图上的攻击。",
+      "paper": "https://doi.org/10.1609/aaai.v39i1.32045",
+      "evidence": "https://doi.org/10.1609/aaai.v39i1.32045"
+    },
+    {
+      "title": "Trust-GRS: A Trustworthy Training Framework for Graph Neural Network Based Recommender Systems Against Shilling Attacks",
+      "authors": [
+        "Lingyu Mu",
+        "Zhengxiao Liu",
+        "Zhitong Zhu",
+        "Zheng Lin"
+      ],
+      "tag": "Trust-GRS",
+      "status": "official",
+      "track": "Main Technical",
+      "topic": "robustness",
+      "idea_en": "Trust-GRS estimates fake-profile probabilities without prior attack knowledge and uses them to make GNN neighborhood aggregation and contrastive recommendation learning trustworthy.",
+      "idea_zh": "Trust-GRS 无需攻击先验即可估计虚假用户档案概率，并据此保护 GNN 邻域聚合与对比推荐学习。",
+      "paper": "https://doi.org/10.1609/aaai.v39i12.33352",
+      "code": "https://github.com/IIE-MLY/Trsut-GRS",
+      "evidence": "https://doi.org/10.1609/aaai.v39i12.33352"
+    },
+    {
+      "title": "Unveiling the Threat of Fraud Gangs to Graph Neural Networks: Multi-Target Graph Injection Attacks Against GNN-Based Fraud Detectors",
+      "authors": [
+        "Jinhyeok Choi",
+        "Heehyeon Kim",
+        "Joyce Jiyoung Whang"
+      ],
+      "tag": "MonTi",
+      "status": "official",
+      "track": "Main Technical",
+      "topic": "adv-attack",
+      "idea_en": "MonTi jointly generates injected-node attributes and edges with a transformer encoder and adaptively allocates degree budgets to conceal multiple fraud targets from GNN detectors.",
+      "idea_zh": "MonTi 用 Transformer 编码器联合生成注入节点的属性与边，并自适应分配度数预算，使多个欺诈目标逃避 GNN 检测。",
+      "paper": "https://doi.org/10.1609/aaai.v39i15.33760",
+      "arxiv": "https://arxiv.org/abs/2412.18370",
+      "code": "https://github.com/bdi-lab/MonTi",
+      "evidence": "https://doi.org/10.1609/aaai.v39i15.33760"
+    },
+    {
+      "title": "Virtual Nodes Can Help: Tackling Distribution Shifts in Federated Graph Learning",
+      "authors": [
+        "Xingbo Fu",
+        "Zihan Chen",
+        "Yinhan He",
+        "Song Wang",
+        "Binchi Zhang",
+        "Chen Chen",
+        "Jundong Li"
+      ],
+      "tag": "FedVN",
+      "status": "official",
+      "track": "Main Technical",
+      "topic": "private-learning",
+      "idea_en": "FedVN jointly learns shared virtual nodes and client-specific edge generators that connect them to local graphs, reducing graph distribution shifts during federated GNN training.",
+      "idea_zh": "FedVN 联合学习共享虚拟节点和客户端专属边生成器，将虚拟节点连接到本地图，以减轻联邦 GNN 训练中的分布偏移。",
+      "paper": "https://doi.org/10.1609/aaai.v39i16.33830",
+      "arxiv": "https://arxiv.org/abs/2412.19229",
+      "code": "https://github.com/xbfu/FedVN",
+      "evidence": "https://doi.org/10.1609/aaai.v39i16.33830"
+    },
+    {
+      "title": "When Witnesses Defend: A Witness Graph Topological Layer for Adversarial Graph Learning",
+      "authors": [
+        "Naheed Anjum Arafat",
+        "Debabrota Basu",
+        "Yulia Gel",
+        "Yuzhou Chen"
+      ],
+      "tag": "WGTL",
+      "status": "official",
+      "track": "Main Technical",
+      "topic": "robustness",
+      "idea_en": "WGTL encodes local and global persistent topology through landmark-based witness complexes and regularizes GNN training with a robust topological loss to resist graph perturbations.",
+      "idea_zh": "WGTL 通过基于地标的见证复形编码局部与全局持久拓扑，并以鲁棒拓扑损失正则化 GNN 训练以抵抗图扰动。",
+      "paper": "https://doi.org/10.1609/aaai.v39i15.33691",
+      "arxiv": "https://arxiv.org/abs/2409.14161",
+      "code": "https://github.com/toggled/WGTL",
+      "evidence": "https://doi.org/10.1609/aaai.v39i15.33691"
+    }
+  ]
+}
