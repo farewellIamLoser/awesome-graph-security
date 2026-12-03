@@ -10,7 +10,7 @@
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/stargazers"><img src="https://img.shields.io/github/stars/farewellIamLoser/awesome-graph-security?style=flat&color=yellow" alt="Stars"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/commits/main"><img src="https://img.shields.io/github/last-commit/farewellIamLoser/awesome-graph-security?style=flat" alt="Last commit"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat" alt="PRs welcome"></a>
-    <img src="https://img.shields.io/badge/papers-261-blue?style=flat" alt="Papers">
+    <img src="https://img.shields.io/badge/papers-263-blue?style=flat" alt="Papers">
   </p>
 </div>
 
@@ -44,6 +44,7 @@
 <details open>
 <summary><h3 id="update-log">📢 Update Log (Beijing Time, UTC+8)</h3></summary>
 
+- 2026-12-03 15:47 · Added WSDM 2025 (2 papers)
 - 2026-12-03 15:46 · Added WWW 2025 (11 papers)
 - 2026-12-03 15:45 · Added IJCAI 2025 (16 papers)
 - 2026-12-03 15:40 · Added KDD 2026 (19 papers)
@@ -103,7 +104,7 @@
 | Data Mining &amp; Web | KDD — <sub>ACM SIGKDD Conference on Knowledge Discovery and Data Mining</sub> | 19 | 19 | — |
 |  | WWW — <sub>The Web Conference</sub> | 11 | — | — |
 |  | CIKM — <sub>ACM International Conference on Information and Knowledge Management</sub> | — | — | — |
-|  | WSDM — <sub>ACM International Conference on Web Search and Data Mining</sub> | — | — | — |
+|  | WSDM — <sub>ACM International Conference on Web Search and Data Mining</sub> | 2 | — | — |
 |  | ICDM — <sub>IEEE International Conference on Data Mining</sub> | — | — | — |
 | Artificial Intelligence | AAAI — <sub>AAAI Conference on Artificial Intelligence</sub> | 28 | 30 | — |
 |  | IJCAI — <sub>International Joint Conference on Artificial Intelligence</sub> | 16 | — | — |
@@ -117,7 +118,7 @@
 | Databases | SIGMOD — <sub>ACM SIGMOD International Conference on Management of Data</sub> | — | — | — |
 |  | VLDB — <sub>Proceedings of the VLDB Endowment (PVLDB)</sub> | 7 | — | — |
 |  | ICDE — <sub>IEEE International Conference on Data Engineering</sub> | — | — | — |
-| **Total** | **261** | 143 | 118 | 0 |
+| **Total** | **263** | 145 | 118 | 0 |
 
 `—` = not yet included or not yet announced; `0` = checked, no matching papers.
 
@@ -222,7 +223,7 @@
 
 
 <details open>
-<summary><h2 id="certified">📐 Certified Robustness (9)</h2></summary>
+<summary><h2 id="certified">📐 Certified Robustness (10)</h2></summary>
 
 | **Pub.** | **Title** | **Key Idea** | **Links** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
@@ -233,6 +234,7 @@
 | ICLR<br><sup>2025</sup> | Exact Certification of (Graph) Neural Networks Against Label Poisoning <br> <sup><sub>*Mahalakshmi Sabanayagam, Lukas Gosch, Stephan Günnemann, Debarghya Ghoshdastidar*</sub></sup> | An NTK model of wide-network training converts label-flipping bilevel optimization into a MILP, yielding exact individual and collective GNN robustness certificates. | [Paper](https://openreview.net/forum?id=d9aWa875kj)\|[arXiv](https://arxiv.org/abs/2412.00537)\|[Code](https://github.com/saper0/qpcert) |
 | ICLR<br><sup>2025</sup> | Provably Robust Explainable Graph Neural Networks against Graph Perturbation Attacks `XGNNCert` <br> <sup><sub>*Jiate Li, Meng Pang, Yun Dong, Jinyuan Jia, Binghui Wang*</sub></sup> | XGNNCert hashes edges into hybrid subgraphs and aggregates GNN predictions and explanations by voting, bounding how many edge changes can alter the output. | [Paper](https://openreview.net/forum?id=iFK0xoceR0)\|[arXiv](https://arxiv.org/abs/2502.04224)\|[Code](https://github.com/JetRichardLee/XGNNCert) |
 | NeurIPS<br><sup>2025</sup> | Improved Robust Estimation for Erdős-Rényi Graphs: The Sparse Regime and Optimal Breakdown Point <br> <sup><sub>*Hongjie Chen, Jingqiu Ding, Yiding Hua, Stefan Tiegel*</sub></sup> | Sum-of-squares certificates enable near-optimal edge-density estimation in sparse Erdős–Rényi graphs despite adversarial edge changes incident to a fraction of nodes. | [Paper](https://proceedings.neurips.cc/paper_files/paper/2025/hash/b9f14874e61ff77e7bd71f6877c9be89-Abstract-Conference.html)\|[arXiv](https://arxiv.org/abs/2503.03923) |
+| WSDM<br><sup>2025</sup> | Robustness Verification of Deep Graph Neural Networks Tightened by Linear Approximation <br> <sup><sub>*Xingyu Zeng, Han Li, Qi Qi, Jingyu Wang, Haodong Deng, Haifeng Sun, et al.*</sub></sup> | A dual backpropagation network models residual connections, while linear approximations tighten intermediate activation bounds to certify robustness of deep GNNs. | [Paper](https://doi.org/10.1145/3701551.3703506) |
 | IJCAI<br><sup>2025</sup> | Verifying Quantized Graph Neural Networks is PSPACE-complete <br> <sup><sub>*Marco Sälzer, François Schwarzentruber, Nicolas Troquard*</sub></sup> | Translates linear-constrained validity of fixed-width quantized GNNs into a logical language and supplies a proof system, establishing PSPACE-completeness of verification. | [Paper](https://www.ijcai.org/proceedings/2025/519)\|[arXiv](https://arxiv.org/abs/2502.16244)\|[Code](https://github.com/francoisschwarzentruber/ijcai2025-verifquantgnn) |
 | USENIX Sec<br><sup>2025</sup> | AGNNCert: Defending Graph Neural Networks against Arbitrary Perturbations with Deterministic Certification `AGNNCert` <br> <sup><sub>*Jiate Li, Binghui Wang*</sub></sup> | AGNNCert bounds changes in GNN subgraph votes to deterministically certify node and graph predictions against combined edge, node, and node-feature perturbations. | [Paper](https://www.usenix.org/conference/usenixsecurity25/presentation/li-jiate)\|[arXiv](https://arxiv.org/abs/2502.00765)\|[Code](https://github.com/JetRichardLee/AGNNCert) |
 
@@ -318,7 +320,7 @@
 
 
 <details open>
-<summary><h2 id="private-learning">🔐 Differential Privacy, Federated &amp; Private Graph Analytics (114)</h2></summary>
+<summary><h2 id="private-learning">🔐 Differential Privacy, Federated &amp; Private Graph Analytics (115)</h2></summary>
 
 | **Pub.** | **Title** | **Key Idea** | **Links** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
@@ -409,6 +411,7 @@
 | WWW<br><sup>2025</sup> | Horizontal Federated Heterogeneous Graph Learning: A Multi-Scale Adaptive Solution to Data Distribution Challenges `MAFedHGL` <br> <sup><sub>*Jia Wang, Yawen Li, Zhe Xue, Yingxia Shao, Zeli Guan, Wenling Li*</sub></sup> | Combines masked higher-order topology mining and semantic reconstruction with clustering-coefficient-weighted aggregation for horizontal federated heterogeneous graphs. | [Paper](https://doi.org/10.1145/3696410.3714722) |
 | WWW<br><sup>2025</sup> | P4GCN: Vertical Federated Social Recommendation with Privacy-Preserving Two-Party Graph Convolution Network `P4GCN` <br> <sup><sub>*Zheng Wang, Wanwan Wang, Yimin Huang, Zhaopeng Peng, Ziqi Yang, Ming Yao, et al.*</sub></sup> | Uses Sandwich-Encryption for two-party graph convolutions so vertically federated social recommendation exploits another platform’s social graph without exposing sensitive data. | [Paper](https://doi.org/10.1145/3696410.3714721)\|[arXiv](https://arxiv.org/abs/2410.13905) |
 | WWW<br><sup>2025</sup> | Towards Collaborative Anti-Money Laundering Among Financial Institutions `CSGM` <br> <sup><sub>*Zhihua Tian, Yuan Ding, Xiang Yu, Enchao Gong, Jian Liu, Kui Ren*</sub></sup> | Uses MinHash signatures and Bloom filters to match scatter-gather transaction sets across institutions without exchanging their private transaction graphs. | [Paper](https://doi.org/10.1145/3696410.3714576)\|[arXiv](https://arxiv.org/abs/2502.19952v1)\|[Code](https://github.com/zhihuat/Collaborative-AML) |
+| WSDM<br><sup>2025</sup> | FedGF: Enhancing Structural Knowledge via Graph Factorization for Federated Graph Learning `FedGF` <br> <sup><sub>*Pengyang Zhou, Chaochao Chen, Weiming Liu, Xinting Liao, Fengyuan Yu, Zhihui Fu, et al.*</sub></sup> | FedGF factorizes client graphs into shared graph atoms, reconstructs global structure, discovers local links, and alternates global-local alignment to refine atoms and GNNs. | [Paper](https://doi.org/10.1145/3701551.3703493) |
 | AAAI<br><sup>2025</sup> | Federated Graph Anomaly Detection Through Contrastive Learning with Global Negative Pairs `FedCLGN` <br> <sup><sub>*Nannan Wu, Yazheng Zhao, Hongdou Dong, Keao Xi, Wei Yu, Wenjun Wang*</sub></sup> | FedCLGN shares embeddings of pseudo-labeled anomalous negative pairs through the server and uses graph diffusion to strengthen federated contrastive graph anomaly detection. | [Paper](https://doi.org/10.1609/aaai.v39i20.35458) |
 | AAAI<br><sup>2025</sup> | Federated Graph Condensation with Information Bottleneck Principles `FGC` <br> <sup><sub>*Bo Yan, Sihao He, Cheng Yang, Shang Liu, Yang Cao, Chuan Shi*</sub></sup> | FGC separates client-side gradient computation from server-side graph condensation and applies an information bottleneck to local features to curb membership leakage. | [Paper](https://doi.org/10.1609/aaai.v39i12.33417)\|[arXiv](https://arxiv.org/abs/2405.03911)\|[Code](https://github.com/BUPT-GAMMA/FedGC) |
 | AAAI<br><sup>2025</sup> | Federated Graph-Level Clustering Network `FedGCN` <br> <sup><sub>*Jingxin Liu, Jieren Cheng, Renda Han, Wenxuan Tu, Jiaxin Wang, Xin Peng*</sub></sup> | FedGCN uploads topology-oriented cluster prototypes rather than raw graphs and estimates Gaussian consensus prototypes on the server to guide local graph clustering. | [Paper](https://doi.org/10.1609/aaai.v39i18.34077) |

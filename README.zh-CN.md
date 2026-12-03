@@ -11,7 +11,7 @@
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/stargazers"><img src="https://img.shields.io/github/stars/farewellIamLoser/awesome-graph-security?style=flat&color=yellow" alt="Stars"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/commits/main"><img src="https://img.shields.io/github/last-commit/farewellIamLoser/awesome-graph-security?style=flat" alt="Last commit"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat" alt="PRs welcome"></a>
-    <img src="https://img.shields.io/badge/papers-261-blue?style=flat" alt="Papers">
+    <img src="https://img.shields.io/badge/papers-263-blue?style=flat" alt="Papers">
   </p>
 </div>
 
@@ -45,6 +45,7 @@
 <details open>
 <summary><h3 id="update-log">📢 更新日志（北京时间）</h3></summary>
 
+- 2026-12-03 15:47 · 新增 WSDM 2025（2 篇）
 - 2026-12-03 15:46 · 新增 WWW 2025（11 篇）
 - 2026-12-03 15:45 · 新增 IJCAI 2025（16 篇）
 - 2026-12-03 15:40 · 新增 KDD 2026（19 篇）
@@ -104,7 +105,7 @@
 | 数据挖掘与 Web | KDD — <sub>ACM SIGKDD Conference on Knowledge Discovery and Data Mining</sub> | 19 | 19 | — |
 |  | WWW — <sub>The Web Conference</sub> | 11 | — | — |
 |  | CIKM — <sub>ACM International Conference on Information and Knowledge Management</sub> | — | — | — |
-|  | WSDM — <sub>ACM International Conference on Web Search and Data Mining</sub> | — | — | — |
+|  | WSDM — <sub>ACM International Conference on Web Search and Data Mining</sub> | 2 | — | — |
 |  | ICDM — <sub>IEEE International Conference on Data Mining</sub> | — | — | — |
 | 人工智能 | AAAI — <sub>AAAI Conference on Artificial Intelligence</sub> | 28 | 30 | — |
 |  | IJCAI — <sub>International Joint Conference on Artificial Intelligence</sub> | 16 | — | — |
@@ -118,7 +119,7 @@
 | 数据库 | SIGMOD — <sub>ACM SIGMOD International Conference on Management of Data</sub> | — | — | — |
 |  | VLDB — <sub>Proceedings of the VLDB Endowment (PVLDB)</sub> | 7 | — | — |
 |  | ICDE — <sub>IEEE International Conference on Data Engineering</sub> | — | — | — |
-| **合计** | **261** | 143 | 118 | 0 |
+| **合计** | **263** | 145 | 118 | 0 |
 
 `—` = 尚未收录或尚未公布；`0` = 已核查，无相关论文。
 
@@ -223,7 +224,7 @@
 
 
 <details open>
-<summary><h2 id="certified">📐 认证鲁棒性 (9)</h2></summary>
+<summary><h2 id="certified">📐 认证鲁棒性 (10)</h2></summary>
 
 | **发表** | **标题** | **核心思路** | **链接** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
@@ -234,6 +235,7 @@
 | ICLR<br><sup>2025</sup> | Exact Certification of (Graph) Neural Networks Against Label Poisoning <br> <sup><sub>*Mahalakshmi Sabanayagam, Lukas Gosch, Stephan Günnemann, Debarghya Ghoshdastidar*</sub></sup> | 利用 NTK 刻画宽网络训练，将标签翻转的双层优化化为 MILP，得到 GNN 的精确单样本与集体鲁棒性证书。 | [论文](https://openreview.net/forum?id=d9aWa875kj)\|[arXiv](https://arxiv.org/abs/2412.00537)\|[代码](https://github.com/saper0/qpcert) |
 | ICLR<br><sup>2025</sup> | Provably Robust Explainable Graph Neural Networks against Graph Perturbation Attacks `XGNNCert` <br> <sup><sub>*Jiate Li, Meng Pang, Yun Dong, Jinyuan Jia, Binghui Wang*</sub></sup> | XGNNCert 将边哈希映射到混合子图，再投票聚合 GNN 预测与解释，约束边修改对输出的影响。 | [论文](https://openreview.net/forum?id=iFK0xoceR0)\|[arXiv](https://arxiv.org/abs/2502.04224)\|[代码](https://github.com/JetRichardLee/XGNNCert) |
 | NeurIPS<br><sup>2025</sup> | Improved Robust Estimation for Erdős-Rényi Graphs: The Sparse Regime and Optimal Breakdown Point <br> <sup><sub>*Hongjie Chen, Jingqiu Ding, Yiding Hua, Stefan Tiegel*</sub></sup> | 利用平方和证书，在攻击者任意修改部分节点关联边的情况下，对稀疏 Erdős–Rényi 图的边密度进行近最优估计。 | [论文](https://proceedings.neurips.cc/paper_files/paper/2025/hash/b9f14874e61ff77e7bd71f6877c9be89-Abstract-Conference.html)\|[arXiv](https://arxiv.org/abs/2503.03923) |
+| WSDM<br><sup>2025</sup> | Robustness Verification of Deep Graph Neural Networks Tightened by Linear Approximation <br> <sup><sub>*Xingyu Zeng, Han Li, Qi Qi, Jingyu Wang, Haodong Deng, Haifeng Sun, et al.*</sub></sup> | 通过对偶反向传播网络建模残差连接，并用线性近似收紧中间激活界，以认证深层 GNN 的鲁棒性。 | [论文](https://doi.org/10.1145/3701551.3703506) |
 | IJCAI<br><sup>2025</sup> | Verifying Quantized Graph Neural Networks is PSPACE-complete <br> <sup><sub>*Marco Sälzer, François Schwarzentruber, Nicolas Troquard*</sub></sup> | 该研究将固定宽度量化 GNN 的线性约束有效性问题转换为逻辑语言并给出证明系统，确立验证问题的 PSPACE 完全性。 | [论文](https://www.ijcai.org/proceedings/2025/519)\|[arXiv](https://arxiv.org/abs/2502.16244)\|[代码](https://github.com/francoisschwarzentruber/ijcai2025-verifquantgnn) |
 | USENIX Sec<br><sup>2025</sup> | AGNNCert: Defending Graph Neural Networks against Arbitrary Perturbations with Deterministic Certification `AGNNCert` <br> <sup><sub>*Jiate Li, Binghui Wang*</sub></sup> | AGNNCert 通过界定 GNN 子图投票的变化，为节点与图预测提供抵御边、节点及节点特征联合扰动的确定性认证。 | [论文](https://www.usenix.org/conference/usenixsecurity25/presentation/li-jiate)\|[arXiv](https://arxiv.org/abs/2502.00765)\|[代码](https://github.com/JetRichardLee/AGNNCert) |
 
@@ -319,7 +321,7 @@
 
 
 <details open>
-<summary><h2 id="private-learning">🔐 差分隐私、联邦图学习与隐私图分析 (114)</h2></summary>
+<summary><h2 id="private-learning">🔐 差分隐私、联邦图学习与隐私图分析 (115)</h2></summary>
 
 | **发表** | **标题** | **核心思路** | **链接** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
@@ -410,6 +412,7 @@
 | WWW<br><sup>2025</sup> | Horizontal Federated Heterogeneous Graph Learning: A Multi-Scale Adaptive Solution to Data Distribution Challenges `MAFedHGL` <br> <sup><sub>*Jia Wang, Yawen Li, Zhe Xue, Yingxia Shao, Zeli Guan, Wenling Li*</sub></sup> | MAFedHGL 结合掩码高阶拓扑挖掘、语义重构及基于聚类系数的聚合权重，适应横向联邦异构图的数据分布差异。 | [论文](https://doi.org/10.1145/3696410.3714722) |
 | WWW<br><sup>2025</sup> | P4GCN: Vertical Federated Social Recommendation with Privacy-Preserving Two-Party Graph Convolution Network `P4GCN` <br> <sup><sub>*Zheng Wang, Wanwan Wang, Yimin Huang, Zhaopeng Peng, Ziqi Yang, Ming Yao, et al.*</sub></sup> | P4GCN 通过 Sandwich-Encryption 保护两方图卷积，使纵向联邦社交推荐在不暴露敏感数据的情况下利用另一平台的社交图。 | [论文](https://doi.org/10.1145/3696410.3714721)\|[arXiv](https://arxiv.org/abs/2410.13905) |
 | WWW<br><sup>2025</sup> | Towards Collaborative Anti-Money Laundering Among Financial Institutions `CSGM` <br> <sup><sub>*Zhihua Tian, Yuan Ding, Xiang Yu, Enchao Gong, Jian Liu, Kui Ren*</sub></sup> | CSGM 利用 MinHash 签名和 Bloom filter 匹配跨机构的分散—汇聚交易集合，无需交换各机构的私有交易图。 | [论文](https://doi.org/10.1145/3696410.3714576)\|[arXiv](https://arxiv.org/abs/2502.19952v1)\|[代码](https://github.com/zhihuat/Collaborative-AML) |
+| WSDM<br><sup>2025</sup> | FedGF: Enhancing Structural Knowledge via Graph Factorization for Federated Graph Learning `FedGF` <br> <sup><sub>*Pengyang Zhou, Chaochao Chen, Weiming Liu, Xinting Liao, Fengyuan Yu, Zhihui Fu, et al.*</sub></sup> | FedGF 将客户端图分解为共享图原子以重构全局结构、挖掘局部潜在链接，并交替对齐全局与局部结构以优化图原子和 GNN。 | [论文](https://doi.org/10.1145/3701551.3703493) |
 | AAAI<br><sup>2025</sup> | Federated Graph Anomaly Detection Through Contrastive Learning with Global Negative Pairs `FedCLGN` <br> <sup><sub>*Nannan Wu, Yazheng Zhao, Hongdou Dong, Keao Xi, Wei Yu, Wenjun Wang*</sub></sup> | FedCLGN 通过服务器共享伪标注异常负样本对的嵌入，并用图扩散增强联邦对比式图异常检测。 | [论文](https://doi.org/10.1609/aaai.v39i20.35458) |
 | AAAI<br><sup>2025</sup> | Federated Graph Condensation with Information Bottleneck Principles `FGC` <br> <sup><sub>*Bo Yan, Sihao He, Cheng Yang, Shang Liu, Yang Cao, Chuan Shi*</sub></sup> | FGC 将客户端梯度计算与服务器图凝聚分离，并对本地特征施加信息瓶颈以抑制成员隐私泄露。 | [论文](https://doi.org/10.1609/aaai.v39i12.33417)\|[arXiv](https://arxiv.org/abs/2405.03911)\|[代码](https://github.com/BUPT-GAMMA/FedGC) |
 | AAAI<br><sup>2025</sup> | Federated Graph-Level Clustering Network `FedGCN` <br> <sup><sub>*Jingxin Liu, Jieren Cheng, Renda Han, Wenxuan Tu, Jiaxin Wang, Xin Peng*</sub></sup> | FedGCN 上传面向拓扑的聚类原型而非原始图，并在服务器上估计高斯共识原型以指导本地图聚类。 | [论文](https://doi.org/10.1609/aaai.v39i18.34077) |

@@ -1,0 +1,58 @@
+{
+  "venue": "WSDM",
+  "year": 2025,
+  "edition": "WSDM 2025, Hannover",
+  "checked_on": "2026-12-03",
+  "sources": [
+    "https://www.wsdm-conference.org/2025/",
+    "https://www.wsdm-conference.org/2025/accepted-papers/",
+    "https://www.wsdm-conference.org/2025/paper-presentation-schedule/",
+    "https://www.sigweb.org/toc/wsdm25.html",
+    "https://api.crossref.org/works/10.1145/3701551",
+    "https://api.crossref.org/works?query.container-title=Proceedings+of+the+Eighteenth+ACM+International+Conference+on+Web+Search+and+Data+Mining&filter=prefix%3A10.1145%2Ctype%3Aproceedings-article%2Cfrom-pub-date%3A2025-03-10%2Cuntil-pub-date%3A2025-03-10&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpage%2Cpublished%2Ctype%2Cabstract%2CURL&rows=1000&cursor=%2A"
+  ],
+  "notes": "Enumerated all 105 final main-conference papers (pages 1–990) from 150 exact-container publisher-deposited Crossref records; all 45 later records are tutorials, demonstrations, doctoral/industry/WSDM-day talk abstracts, or workshop descriptions. Reconciled the 106-entry official accepted list via 13 title aliases: Effective Learning in the Presence of Unstructured Interactions is accepted-list-only, absent from the final proceedings and presentation schedule, and recorded separately without inventing publication metadata. Cached all 105 main-paper abstracts: 62 from the ACM SIGWEB official TOC and 43 from the Semantic Scholar batch API (abstracts only, never venue proof). Read 44 keyword candidates and 24 additional manual boundary cases; included FedGF under the all-FGL exception and the deep residual-GNN certification paper. Excluded non-adversarial denoising/generalization, generic FL, and graph-as-a-tool applications. PPOA full text confirms matrix-factorization evaluation and explicitly excludes the GNN baseline. Crossref initially returned 429, then the large unselected response failed with IncompleteRead; a throttled compact exact-date query succeeded and exhausted its 161 results in one page. ACM DOI pages were inaccessible in the web tool; check_links later observed Cloudflare HTTP 403 challenges for both included DOI URLs, while both official evidence pages returned HTTP 200 (0 FAIL); no challenge was bypassed. Both included exact-title arXiv export searches returned zero entries; no official code was found, so arxiv/code are omitted. No dagger or under-review entries. See work/logs/WSDM-2025.md.",
+  "papers": [
+    {
+      "title": "FedGF: Enhancing Structural Knowledge via Graph Factorization for Federated Graph Learning",
+      "authors": [
+        "Pengyang Zhou",
+        "Chaochao Chen",
+        "Weiming Liu",
+        "Xinting Liao",
+        "Fengyuan Yu",
+        "Zhihui Fu",
+        "Xingyu Lou",
+        "Wu Wen",
+        "Xiaolin Zheng",
+        "Jun Wang"
+      ],
+      "tag": "FedGF",
+      "status": "official",
+      "topic": "private-learning",
+      "idea_en": "FedGF factorizes client graphs into shared graph atoms, reconstructs global structure, discovers local links, and alternates global-local alignment to refine atoms and GNNs.",
+      "idea_zh": "FedGF 将客户端图分解为共享图原子以重构全局结构、挖掘局部潜在链接，并交替对齐全局与局部结构以优化图原子和 GNN。",
+      "paper": "https://doi.org/10.1145/3701551.3703493",
+      "evidence": "https://www.sigweb.org/toc/wsdm25.html"
+    },
+    {
+      "title": "Robustness Verification of Deep Graph Neural Networks Tightened by Linear Approximation",
+      "authors": [
+        "Xingyu Zeng",
+        "Han Li",
+        "Qi Qi",
+        "Jingyu Wang",
+        "Haodong Deng",
+        "Haifeng Sun",
+        "Zirui Zhuang",
+        "Jianxin Liao"
+      ],
+      "status": "official",
+      "topic": "certified",
+      "idea_en": "A dual backpropagation network models residual connections, while linear approximations tighten intermediate activation bounds to certify robustness of deep GNNs.",
+      "idea_zh": "通过对偶反向传播网络建模残差连接，并用线性近似收紧中间激活界，以认证深层 GNN 的鲁棒性。",
+      "paper": "https://doi.org/10.1145/3701551.3703506",
+      "evidence": "https://www.wsdm-conference.org/2025/accepted-papers/"
+    }
+  ]
+}
