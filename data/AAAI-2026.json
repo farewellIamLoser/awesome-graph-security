@@ -1,0 +1,639 @@
+{
+  "venue": "AAAI",
+  "year": 2026,
+  "edition": "AAAI-26, Singapore",
+  "checked_on": "2026-12-02",
+  "sources": [
+    "https://aaai.org/proceeding/aaai-40-2026/",
+    "https://api.crossref.org/works?query.container-title=Proceedings+of+the+AAAI+Conference+on+Artificial+Intelligence&filter=prefix%3A10.1609%2Cfrom-pub-date%3A2026-01-01%2Cuntil-pub-date%3A2026-12-31&rows=1000&cursor=%2A",
+    "https://api.crossref.org/works?query.container-title=Proceedings+of+the+AAAI+Conference+on+Artificial+Intelligence&filter=prefix%3A10.1609%2Cfrom-pub-date%3A2026-01-01%2Cuntil-pub-date%3A2026-12-31&rows=1000&cursor=MTc3Mzc5MTI5NjAwMCwxMC4xNjA5JTJGYWFhaS52NDBpMTEuMzc4NTk%3D",
+    "https://api.crossref.org/works?query.container-title=Proceedings+of+the+AAAI+Conference+on+Artificial+Intelligence&filter=prefix%3A10.1609%2Cfrom-pub-date%3A2026-01-01%2Cuntil-pub-date%3A2026-12-31&rows=1000&cursor=MTc3Mzc5NTQ1NTAwMCwxMC4xNjA5JTJGYWFhaS52NDBpMjEuMzg3OTU%3D",
+    "https://api.crossref.org/works?query.container-title=Proceedings+of+the+AAAI+Conference+on+Artificial+Intelligence&filter=prefix%3A10.1609%2Cfrom-pub-date%3A2026-01-01%2Cuntil-pub-date%3A2026-12-31&rows=1000&cursor=MTc3Mzc5OTk1MzAwMCwxMC4xNjA5JTJGYWFhaS52NDBpMzIuMzk4OTk%3D",
+    "https://api.crossref.org/works?query.container-title=Proceedings+of+the+AAAI+Conference+on+Artificial+Intelligence&filter=prefix%3A10.1609%2Cfrom-pub-date%3A2026-01-01%2Cuntil-pub-date%3A2026-12-31&rows=1000&cursor=MTc3MzgwNTAxNzAwMCwxMC4xNjA5JTJGYWFhaS52NDBpNDIuNDA4ODM%3D",
+    "https://api.crossref.org/works?query.container-title=Proceedings+of+the+AAAI+Conference+on+Artificial+Intelligence&filter=prefix%3A10.1609%2Cfrom-pub-date%3A2026-01-01%2Cuntil-pub-date%3A2026-12-31&rows=1000&cursor=MTc3OTIyNjU0MDAwMCwxMC4xNjA5JTJGYWFhaXNzLnY4aTEuNDI1ODY%3D",
+    "https://api.crossref.org/works/10.1609/aaai.v40i28.39515",
+    "https://api.crossref.org/works/10.1609/aaai.v40i28.39569",
+    "https://api.crossref.org/works/10.1609/aaai.v40i28.39547",
+    "https://api.crossref.org/works/10.1609/aaai.v40i28.39573",
+    "https://api.crossref.org/works/10.1609/aaai.v40i31.39812",
+    "https://api.crossref.org/works/10.1609/aaai.v40i34.40118",
+    "https://api.crossref.org/works/10.1609/aaai.v40i26.39307",
+    "https://api.crossref.org/works/10.1609/aaai.v40i25.39251",
+    "https://api.crossref.org/works/10.1609/aaai.v40i25.39210",
+    "https://api.crossref.org/works/10.1609/aaai.v40i42.40878",
+    "https://api.crossref.org/works/10.1609/aaai.v40i29.39604",
+    "https://api.crossref.org/works/10.1609/aaai.v40i42.40896",
+    "https://api.crossref.org/works/10.1609/aaai.v40i18.38610",
+    "https://api.crossref.org/works/10.1609/aaai.v40i33.40047",
+    "https://api.crossref.org/works/10.1609/aaai.v40i34.40130",
+    "https://api.crossref.org/works/10.1609/aaai.v40i10.37770",
+    "https://api.crossref.org/works/10.1609/aaai.v40i33.40051",
+    "https://api.crossref.org/works/10.1609/aaai.v40i29.39624",
+    "https://api.crossref.org/works/10.1609/aaai.v40i29.39671",
+    "https://api.crossref.org/works/10.1609/aaai.v40i24.39038",
+    "https://api.crossref.org/works/10.1609/aaai.v40i27.39381",
+    "https://api.crossref.org/works/10.1609/aaai.v40i28.39546",
+    "https://api.crossref.org/works/10.1609/aaai.v40i34.40163",
+    "https://api.crossref.org/works/10.1609/aaai.v40i18.38576",
+    "https://api.crossref.org/works/10.1609/aaai.v40i38.40534",
+    "https://api.crossref.org/works/10.1609/aaai.v40i42.40854",
+    "https://api.crossref.org/works/10.1609/aaai.v40i29.39668",
+    "https://api.crossref.org/works/10.1609/aaai.v40i29.39593",
+    "https://api.crossref.org/works/10.1609/aaai.v40i26.39311",
+    "https://api.crossref.org/works/10.1609/aaai.v40i30.39732",
+    "https://api.crossref.org/works/10.1609/aaai.v40i1.36999",
+    "https://api.crossref.org/works/10.1609/aaai.v40i2.37083"
+  ],
+  "notes": "Crossref publisher-deposited metadata enumerates 4,920 unique volume-40 records with abstracts across all 48 issues; 4,417 main-conference papers comprise 4,149 Main Technical, 106 AI Alignment and 162 AI for Social Impact records. Excludes 19 Senior Member papers at the end of issue 46 and all 484 issue-47/48 records (IAAI/EAAI, journal/new-faculty, emerging-trends, doctoral/student/demo material). Screened 675 broad title/abstract keyword candidates plus two FL/topology safety-net cases; all 677 decisions and cached abstracts are retained. The strict main-contribution rule is applied; ALL FGL includes decentralized graph learning, federated anchor-graph clustering and federated communication-graph synthesis (DAWN). HiLoMix is graph-data de-anonymization, confirmed in its arXiv introduction. FGL inclusion does not imply a DP guarantee; PAGPL targets privacy-perturbed graph utility. OJS/DBLP/OpenReview/ACM/Semantic Scholar were not fetched. DOI redirects to protected OJS are reported as unvisited CHALLENGE by the guarded repository link checker; official acceptance comes from Crossref. Full search, metadata differences, optional-link omissions and validation results: work/logs/AAAI-2026.md. One Crossref HTTP 429 recovered after a 60-second backoff; the official Senior Member schedule endpoint returned HTTP 403 and was not bypassed. Final guarded link check: 82 URLs, 50 OK, 32 unvisited OJS-redirect CHALLENGE, 0 FAIL. Reviewer decision: federated multi-view clustering papers excluded — clients hold multi-view feature data and the anchor / similarity graphs are constructed only as a clustering tool, so they are not federated graph learning (same rule as ICML 2025 and NeurIPS 2026).",
+  "papers": [
+    {
+      "title": "Attribute-guided Dynamic Prompt Learning for Graph Neural Networks",
+      "authors": [
+        "Zhuomin Liang",
+        "Liang Bai",
+        "Xian Yang"
+      ],
+      "status": "official",
+      "track": "Main Technical Track",
+      "topic": "robustness",
+      "idea_en": "Encodes node attributes as individualized prompts, adapts them to the input structure, and trains with gradient-generated graph attacks to preserve GNN predictions under structural perturbations.",
+      "idea_zh": "将节点属性编码为个性化提示，按输入结构动态调整，并利用梯度生成的图攻击训练，使 GNN 在结构扰动下保持预测性能。",
+      "paper": "https://doi.org/10.1609/aaai.v40i28.39515",
+      "evidence": "https://api.crossref.org/works/10.1609/aaai.v40i28.39515"
+    },
+    {
+      "title": "Causality-inspired Federated Learning for Dynamic Spatio-Temporal Graphs",
+      "authors": [
+        "Yuxuan Liu",
+        "Wenchao Xu",
+        "Haozhao Wang",
+        "Zhiming He",
+        "Zhaofeng Shi",
+        "Chongyang Xu",
+        "Peichao Wang",
+        "Boyuan Zhang"
+      ],
+      "status": "official",
+      "track": "Main Technical Track",
+      "topic": "private-learning",
+      "idea_en": "SC-FSGL uses client-conditioned masks to separate invariant spatiotemporal factors from local noise and aligns causal prototypes through a shared contrastive codebook for federated graph learning.",
+      "idea_zh": "SC-FSGL 用客户端条件掩码分离不变时空因素与本地噪声，并通过共享对比因果码本对齐原型，实现异质图上的联邦学习。",
+      "paper": "https://doi.org/10.1609/aaai.v40i28.39569",
+      "evidence": "https://api.crossref.org/works/10.1609/aaai.v40i28.39569",
+      "tag": "SC-FSGL",
+      "arxiv": "https://arxiv.org/abs/2603.29384"
+    },
+    {
+      "title": "Causally-Aware Attribute Completion for Incomplete Federated Graph Clustering",
+      "authors": [
+        "Jingxin Liu",
+        "Wenxuan Tu",
+        "Haotian Wang",
+        "Renda Han",
+        "Haoyi Li",
+        "Junlong Wu",
+        "Xiangyan Tang"
+      ],
+      "status": "official",
+      "track": "Main Technical Track",
+      "topic": "private-learning",
+      "idea_en": "IFedGC aggregates local causal structures and high-confidence cluster centroids to guide missing-attribute completion across federated subgraphs without pooling raw graph data.",
+      "idea_zh": "IFedGC 聚合本地因果结构和高置信簇中心，指导联邦子图间的缺失属性补全，而不集中原始图数据。",
+      "paper": "https://doi.org/10.1609/aaai.v40i28.39547",
+      "evidence": "https://api.crossref.org/works/10.1609/aaai.v40i28.39547",
+      "tag": "IFedGC"
+    },
+    {
+      "title": "DA-DFGAS:Differentiable Federated Graph Neural Architecture Search with Distribution-Aware Attentive Aggregation",
+      "authors": [
+        "Zhaowei Liu",
+        "Yihao Jiang",
+        "Rufei Gao",
+        "Jinglei Liu",
+        "Dong Yang"
+      ],
+      "status": "official",
+      "track": "Main Technical Track",
+      "topic": "private-learning",
+      "idea_en": "DA-DFGAS personalizes federated GNN architectures through directed-tree paths and combines prediction-distribution attention with bi-level global-local optimization to handle client heterogeneity.",
+      "idea_zh": "DA-DFGAS 通过有向树路径个性化联邦 GNN 架构，并结合预测分布注意力与全局—本地双层优化处理客户端异质性。",
+      "paper": "https://doi.org/10.1609/aaai.v40i28.39573",
+      "evidence": "https://api.crossref.org/works/10.1609/aaai.v40i28.39573",
+      "tag": "DA-DFGAS"
+    },
+    {
+      "title": "DAWN: Distributed LLM Multi-Agent Workflow Synthesis",
+      "authors": [
+        "Guancheng Wan",
+        "Mo Zhou",
+        "Ziyi Wang",
+        "Xiaoran Shang",
+        "Eric Hanchen Jiang",
+        "Guibin Zhang",
+        "Jinhe Bi",
+        "Yunpu Ma",
+        "Zaixi Zhang",
+        "Ke Liang",
+        "Wenke Huang"
+      ],
+      "status": "official",
+      "track": "Main Technical Track",
+      "topic": "private-learning",
+      "idea_en": "DAWN federates communication-graph generation by denoising and aligning local updates with layer-wise SVD and regularizing workflows toward prototype graphs using fused Gromov-Wasserstein distance.",
+      "idea_zh": "DAWN 用逐层 SVD 去噪并对齐本地更新，以融合 Gromov-Wasserstein 距离约束工作流接近原型图，实现通信图的联邦生成。",
+      "paper": "https://doi.org/10.1609/aaai.v40i31.39812",
+      "evidence": "https://api.crossref.org/works/10.1609/aaai.v40i31.39812",
+      "tag": "DAWN"
+    },
+    {
+      "title": "DGTF: Cross-Domain Decentralized Graph Learning with Topology-Aware Knowledge Fusion",
+      "authors": [
+        "Ruisheng Zheng",
+        "Mingyi Li",
+        "Xiao Zhang",
+        "Hongjian Shi",
+        "Yanjie Fu",
+        "Yuan Yuan",
+        "Dongxiao Yu"
+      ],
+      "status": "official",
+      "track": "Main Technical Track",
+      "topic": "private-learning",
+      "idea_en": "DGTF extracts task-agnostic topological knowledge with contrastive learning and fuses it independently of model architecture to support privacy-preserving decentralized learning across graph domains.",
+      "idea_zh": "DGTF 通过对比学习提取任务无关的拓扑知识，并以不依赖模型架构的方式融合知识，支持跨图域的隐私保护去中心化学习。",
+      "paper": "https://doi.org/10.1609/aaai.v40i34.40118",
+      "evidence": "https://api.crossref.org/works/10.1609/aaai.v40i34.40118",
+      "tag": "DGTF"
+    },
+    {
+      "title": "Federated Graph-level Clustering Network with Attribute Inference",
+      "authors": [
+        "Renda Han",
+        "Junlong Wu",
+        "Wenxuan Tu",
+        "Jingxin Liu",
+        "Haotian Wang",
+        "Jieren Cheng"
+      ],
+      "status": "official",
+      "track": "Main Technical Track",
+      "topic": "private-learning",
+      "idea_en": "FedAI shares irreversible path digests and attribute-inference signals, then uses server-side graph-kernel affinities and structure-guided recovery to complete missing node attributes for federated graph clustering.",
+      "idea_zh": "FedAI 共享不可逆路径摘要和属性推断信号，由服务器利用图核亲和关系与结构引导恢复，补全联邦图聚类中的缺失节点属性。",
+      "paper": "https://doi.org/10.1609/aaai.v40i26.39307",
+      "evidence": "https://api.crossref.org/works/10.1609/aaai.v40i26.39307",
+      "tag": "FedAI"
+    },
+    {
+      "title": "FedSkeleton: Secure Multi-Party Graph Skeleton Construction for Privacy-Preserving Federated Time-Series Forecasting",
+      "authors": [
+        "Henggang Deng",
+        "Yuchao Tang",
+        "Wenjie Fu",
+        "Huandong Wang",
+        "Kun Chen",
+        "Tao Jiang"
+      ],
+      "status": "official",
+      "track": "Main Technical Track",
+      "topic": "private-learning",
+      "idea_en": "FedSkeleton securely constructs a shared graph skeleton without exposing local topology and combines local dynamics with skeleton information through a dual-stream federated forecasting model.",
+      "idea_zh": "FedSkeleton 在不暴露本地拓扑的情况下安全构建共享图骨架，并用双流联邦预测模型融合本地动态与骨架信息。",
+      "paper": "https://doi.org/10.1609/aaai.v40i25.39210",
+      "evidence": "https://api.crossref.org/works/10.1609/aaai.v40i25.39210",
+      "tag": "FedSkeleton",
+      "code": "https://github.com/tsinghua-fib-lab/FedSkeleton"
+    },
+    {
+      "title": "Generic Adversarial Attack Framework Against Graph-based Vertical Federated Learning",
+      "authors": [
+        "Yimin Liu",
+        "Peng Jiang",
+        "Qi Liu",
+        "Liehuang Zhu"
+      ],
+      "status": "official",
+      "track": "Main Technical Track",
+      "topic": "adv-attack",
+      "idea_en": "SGAC learns a server surrogate from out-of-domain auxiliary graphs and uses attribute-edge saliency to craft transferable inputs that monopolize joint predictions in graph-based vertical federated learning.",
+      "idea_zh": "SGAC 从域外辅助图学习服务器替身，并利用属性与边的显著性构造可迁移输入，劫持图垂直联邦学习的联合预测及贡献分配。",
+      "paper": "https://doi.org/10.1609/aaai.v40i42.40878",
+      "evidence": "https://api.crossref.org/works/10.1609/aaai.v40i42.40878",
+      "tag": "SGAC"
+    },
+    {
+      "title": "GraphTextack: A Realistic Black-Box Node Injection Attack on LLM-Enhanced GNNs",
+      "authors": [
+        "Jiaji Ma",
+        "Puja Trivedi",
+        "Danai Koutra"
+      ],
+      "status": "official",
+      "track": "Main Technical Track",
+      "topic": "adv-attack",
+      "idea_en": "GraphTextack uses multi-objective evolutionary search to jointly craft injected-node connectivity and text semantics, disrupting LLM-enhanced GNNs in a black-box setting without surrogate models.",
+      "idea_zh": "GraphTextack 以多目标进化搜索联合构造注入节点的连接和文本语义，在无需替身模型的黑盒条件下破坏 LLM 增强 GNN。",
+      "paper": "https://doi.org/10.1609/aaai.v40i29.39604",
+      "evidence": "https://api.crossref.org/works/10.1609/aaai.v40i29.39604",
+      "tag": "GraphTextack",
+      "arxiv": "https://arxiv.org/abs/2511.12423"
+    },
+    {
+      "title": "GUIC: Certified Graph Unlearning with Individual Fairness Guarantees",
+      "authors": [
+        "Zichong Wang",
+        "Tongliang Liu",
+        "Wenbin Zhang"
+      ],
+      "status": "official",
+      "track": "Main Technical Track",
+      "topic": "unlearning",
+      "idea_en": "GUIC detects removal-induced individual bias with a distance rule and applies certificate-driven graph-unlearning updates that preserve local Lipschitz constraints and individual fairness.",
+      "idea_zh": "GUIC 用距离规则识别删除引起的个体偏差，并通过证书驱动的图遗忘更新保留局部 Lipschitz 约束和个体公平性。",
+      "paper": "https://doi.org/10.1609/aaai.v40i42.40896",
+      "evidence": "https://api.crossref.org/works/10.1609/aaai.v40i42.40896",
+      "tag": "GUIC"
+    },
+    {
+      "title": "HiLoMix: Robust High- and Low-Frequency Graph Learning Framework for Mixing Address Association",
+      "authors": [
+        "Xiaofan Tu",
+        "Tiantian Duan",
+        "Shuyi Miao",
+        "Hanwen Zhang",
+        "Yi Sun"
+      ],
+      "status": "official",
+      "track": "Main Technical Track",
+      "topic": "privacy-attack",
+      "idea_en": "HiLoMix links mixer addresses using heterogeneous transaction graphs, high- and low-frequency GNN contrastive representations, confidence-weighted weak labels and stacked predictions.",
+      "idea_zh": "HiLoMix 利用异质交易图、高低频 GNN 对比表征、置信度加权弱标签和堆叠预测关联混币地址，揭示匿名交易中的地址联系。",
+      "paper": "https://doi.org/10.1609/aaai.v40i18.38610",
+      "evidence": "https://api.crossref.org/works/10.1609/aaai.v40i18.38610",
+      "tag": "HiLoMix",
+      "arxiv": "https://arxiv.org/abs/2511.07759"
+    },
+    {
+      "title": "Imprint of the Forgotten: Stealthy Membership Inference in Unlearned Graph Neural Networks",
+      "authors": [
+        "He Zhang",
+        "Bang Wu",
+        "Xiaoning Liu",
+        "Karin Verspoor",
+        "Xun Yi"
+      ],
+      "status": "official",
+      "track": "Main Technical Track",
+      "topic": "privacy-attack",
+      "idea_en": "Learns distributional patterns left by forgotten samples in an unlearned GNN to distinguish former training members from ordinary test data without comparing pre- and post-unlearning models.",
+      "idea_zh": "学习已遗忘样本在遗忘后 GNN 中留下的分布模式，无需比较遗忘前后模型，即可将原训练成员与普通测试数据区分。",
+      "paper": "https://doi.org/10.1609/aaai.v40i33.40047",
+      "evidence": "https://api.crossref.org/works/10.1609/aaai.v40i33.40047"
+    },
+    {
+      "title": "Inter-Client Dependency Recovery with Hidden Global Components for Federated Traffic Prediction",
+      "authors": [
+        "Hang Zhou",
+        "Wentao Yu",
+        "Yang Wei",
+        "Guangyu Li",
+        "Sha Xu",
+        "Chen Gong"
+      ],
+      "status": "official",
+      "track": "Main Technical Track",
+      "topic": "private-learning",
+      "idea_en": "FedHINT uses shared-query attention to extract hidden global traffic components as proxy nodes and learns proxy-local correlations to recover missing inter-client dependencies without sharing raw data.",
+      "idea_zh": "FedHINT 用共享查询注意力将隐含全局交通成分提取为代理节点，学习代理与本地节点的关联，在不共享原始数据时恢复跨客户端依赖。",
+      "paper": "https://doi.org/10.1609/aaai.v40i34.40130",
+      "evidence": "https://api.crossref.org/works/10.1609/aaai.v40i34.40130",
+      "tag": "FedHINT"
+    },
+    {
+      "title": "LORETTA: A Low Resource Framework to Poison Continuous Time Dynamic Graphs",
+      "authors": [
+        "Himanshu Pal",
+        "Venkata Sai Pranav Bachina",
+        "Ankit Gangwal",
+        "Charu Sharma"
+      ],
+      "status": "official",
+      "track": "Main Technical Track",
+      "topic": "adv-attack",
+      "idea_en": "LoReTTA removes high-impact temporal edges and replaces them with adversarial negatives through degree-preserving sampling, poisoning temporal GNNs without training a surrogate model.",
+      "idea_zh": "LoReTTA 删除高影响时序边，并通过保持度分布的采样补入对抗性负边，无需训练替身模型即可投毒时序 GNN。",
+      "paper": "https://doi.org/10.1609/aaai.v40i10.37770",
+      "evidence": "https://api.crossref.org/works/10.1609/aaai.v40i10.37770",
+      "tag": "LoReTTA",
+      "arxiv": "https://arxiv.org/abs/2511.07379",
+      "code": "https://github.com/ansh997/LoReTTA"
+    },
+    {
+      "title": "MultiKD: Backdoor Defense in Federated Graph Learning via Attention-Guided Multi-Teacher Distillation",
+      "authors": [
+        "Jiale Zhang",
+        "Yanan Wang",
+        "Bosen Rao",
+        "Chengcheng Zhu",
+        "Xiaobing Sun",
+        "Yu Li"
+      ],
+      "status": "official",
+      "track": "Main Technical Track",
+      "topic": "backdoor",
+      "idea_en": "MultiKD purifies the federated global GNN on the server by distilling multiple client teachers while aligning attention maps and inter-layer relations to suppress backdoors and retain useful knowledge.",
+      "idea_zh": "MultiKD 在服务器端蒸馏多个客户端教师，联合对齐注意力图和层间关系，净化联邦全局 GNN 的后门并保留有效知识。",
+      "paper": "https://doi.org/10.1609/aaai.v40i33.40051",
+      "evidence": "https://api.crossref.org/works/10.1609/aaai.v40i33.40051",
+      "tag": "MultiKD"
+    },
+    {
+      "title": "Neuro-Symbolic Federated Learning over Heterogeneous Data-Views: A Structured Approach to Distributive EHR Modelling",
+      "authors": [
+        "Soheila Molaei",
+        "Bahareh Fatemi",
+        "Anshul Thakur",
+        "Andrew Soltan",
+        "Fazle Rabbi",
+        "Andreas L. Opdahl",
+        "Kim Branson",
+        "Patrick Schwab",
+        "Danielle Belgrave",
+        "David A. Clifton"
+      ],
+      "status": "official",
+      "track": "Main Technical Track",
+      "topic": "private-learning",
+      "idea_en": "Represents each institution’s EHRs as typed relational graphs and shares a relation-aware message-passing model with learnable feature relevance, enabling federated prediction without schema alignment.",
+      "idea_zh": "将各机构电子病历表示为带类型的关系图，共享具有可学习特征相关性的关系感知消息传递模型，无需对齐数据模式即可联邦预测。",
+      "paper": "https://doi.org/10.1609/aaai.v40i29.39624",
+      "evidence": "https://api.crossref.org/works/10.1609/aaai.v40i29.39624"
+    },
+    {
+      "title": "On Stealing Graph Neural Network Models",
+      "authors": [
+        "Marcin Podhajski",
+        "Jan Dubiński",
+        "Franziska Boenisch",
+        "Adam Dziedzic",
+        "Agnieszka Pręgowska",
+        "Tomasz Paweł Michalak"
+      ],
+      "status": "official",
+      "track": "Main Technical Track",
+      "topic": "model-stealing",
+      "idea_en": "Obtains a GNN backbone without querying the victim and spends a fixed, small query budget on informative examples to extract the model despite query limits and extraction defenses.",
+      "idea_zh": "在不查询受害模型的情况下获取 GNN 骨干，再将有限查询预算用于高信息量样本，即使存在查询限制和抽取防御仍能窃取模型。",
+      "paper": "https://doi.org/10.1609/aaai.v40i29.39671",
+      "evidence": "https://api.crossref.org/works/10.1609/aaai.v40i29.39671",
+      "arxiv": "https://arxiv.org/abs/2511.07170",
+      "code": "https://github.com/m-podhajski/OnStealingGNNs"
+    },
+    {
+      "title": "PAGE: A Unified Approach for Federated Graph Unlearning",
+      "authors": [
+        "Yuming Ai",
+        "Xunkai Li",
+        "Jiaqi Chao",
+        "Bowen Fan",
+        "Zhengyu Wu",
+        "Yinlin Zhu",
+        "Rong-Hua Li",
+        "Guoren Wang"
+      ],
+      "status": "official",
+      "track": "Main Technical Track",
+      "topic": "unlearning",
+      "idea_en": "PAGE uses prototype gradients for local entity removal and generated adversarial graphs to erase residual knowledge across clients, supporting both meta-level and whole-client federated graph unlearning.",
+      "idea_zh": "PAGE 用原型梯度执行本地实体删除，再以生成的对抗图清除跨客户端残留知识，统一支持实体级和整客户端联邦图遗忘。",
+      "paper": "https://doi.org/10.1609/aaai.v40i24.39038",
+      "evidence": "https://api.crossref.org/works/10.1609/aaai.v40i24.39038",
+      "tag": "PAGE",
+      "code": "https://github.com/striker2333/PAGE"
+    },
+    {
+      "title": "PAGPL: Privacy-Aware Graph Prompt Learning Scheme via Adaptive Perturbation-Estimated Topology Recovery",
+      "authors": [
+        "Ju Jia",
+        "Jiansen Song",
+        "Jingxuan Yu",
+        "Jiabao Guo",
+        "Xiaoshuang Jia",
+        "Di Wu",
+        "Yali Yuan",
+        "Guang Cheng"
+      ],
+      "status": "official",
+      "track": "Main Technical Track",
+      "topic": "private-learning",
+      "idea_en": "PAGPL estimates privacy-perturbed topology with adaptive Bayesian recovery, filters residual noise during prompt generation and enforces progressive multi-view consistency for private graph prompt learning.",
+      "idea_zh": "PAGPL 以自适应贝叶斯恢复估计隐私扰动拓扑，在提示生成时过滤残余噪声，并通过渐进多视图一致性实现隐私扰动图上的提示学习。",
+      "paper": "https://doi.org/10.1609/aaai.v40i27.39381",
+      "evidence": "https://api.crossref.org/works/10.1609/aaai.v40i27.39381",
+      "tag": "PAGPL"
+    },
+    {
+      "title": "Personalized Federated Graph-Level Clustering Network",
+      "authors": [
+        "Jingxin Liu",
+        "Wenxuan Tu",
+        "Renda Han",
+        "Junlong Wu",
+        "Haotian Wang",
+        "Guohui Liu",
+        "Xiangyan Tang",
+        "Yue Yang"
+      ],
+      "status": "official",
+      "track": "Main Technical Track",
+      "topic": "private-learning",
+      "idea_en": "PERFECT reconstructs privacy-preserving representative graphs by min-max optimization and uses their server-side affinities plus cluster-wise gradients to personalize federated graph-clustering aggregation.",
+      "idea_zh": "PERFECT 通过极小极大优化重构隐私保护代表图，利用服务器端图间亲和关系及簇级梯度，实现个性化联邦图聚类聚合。",
+      "paper": "https://doi.org/10.1609/aaai.v40i28.39546",
+      "evidence": "https://api.crossref.org/works/10.1609/aaai.v40i28.39546",
+      "tag": "PERFECT"
+    },
+    {
+      "title": "Prior Refinement Is Better: Diffusion-Driven Graph Harmonization for Federated Graph Learning",
+      "authors": [
+        "Shuman Zhuang",
+        "Zhihao Wu",
+        "Wei Huang",
+        "Luojun Lin",
+        "Jia-Li Yin",
+        "Lele Fu",
+        "Hong-Ning Dai"
+      ],
+      "status": "official",
+      "track": "Main Technical Track",
+      "topic": "private-learning",
+      "idea_en": "FedGH synthesizes client-specific pseudo-graphs with conditional diffusion and uses server-side graph contrastive learning to guide local reconstruction, harmonizing graph distributions before federated training.",
+      "idea_zh": "FedGH 用条件扩散生成客户端伪图，并通过服务器端图对比学习指导本地重构，在联邦训练前协调各客户端的图分布。",
+      "paper": "https://doi.org/10.1609/aaai.v40i34.40163",
+      "evidence": "https://api.crossref.org/works/10.1609/aaai.v40i34.40163",
+      "tag": "FedGH"
+    },
+    {
+      "title": "Privacy Auditing of Multi-Domain Graph Pre-Trained Model Under Membership Inference Attacks",
+      "authors": [
+        "Jiayi Luo",
+        "Qingyun Sun",
+        "Yuecen Wei",
+        "Haonan Yuan",
+        "Xingcheng Fu",
+        "Jianxin Li"
+      ],
+      "status": "official",
+      "track": "Main Technical Track",
+      "topic": "privacy-attack",
+      "idea_en": "MGP-MIA amplifies membership signals through unlearning, incrementally trains shadow models with limited graphs and compares embedding similarities to audit multi-domain graph pre-trained models.",
+      "idea_zh": "MGP-MIA 通过遗忘放大成员信号，以有限图增量训练影子模型，并比较嵌入相似度，审计多域图预训练模型的成员隐私。",
+      "paper": "https://doi.org/10.1609/aaai.v40i18.38576",
+      "evidence": "https://api.crossref.org/works/10.1609/aaai.v40i18.38576",
+      "tag": "MGP-MIA",
+      "arxiv": "https://arxiv.org/abs/2511.17989"
+    },
+    {
+      "title": "Privacy-protected Retrieval-Augmented Generation for Knowledge Graph Question Answering",
+      "authors": [
+        "Yunfeng Ning",
+        "Mayi Xu",
+        "Jintao Wen",
+        "Qiankun Pi",
+        "Yuanyuan Zhu",
+        "Ming Zhong",
+        "Jiawei Jiang",
+        "Tieyun Qian"
+      ],
+      "status": "official",
+      "track": "Main Technical Track",
+      "topic": "kg-rag",
+      "idea_en": "ARoG hides KG entity semantics from LLMs, abstracts anonymous entities through neighboring relations and converts questions into concept paths to retrieve relevant private knowledge structurally.",
+      "idea_zh": "ARoG 对 LLM 隐藏知识图谱实体语义，通过邻接关系抽象匿名实体，并将问题转换为概念路径，以结构匹配检索相关私有知识。",
+      "paper": "https://doi.org/10.1609/aaai.v40i38.40534",
+      "evidence": "https://api.crossref.org/works/10.1609/aaai.v40i38.40534",
+      "tag": "ARoG",
+      "arxiv": "https://arxiv.org/abs/2508.08785",
+      "code": "https://github.com/NLPGM/ARoG"
+    },
+    {
+      "title": "RSA-CR: Resisting Shilling Attacks in Citation Recommendation via Dumbbell Inductive Learning",
+      "authors": [
+        "Xiyue Gao",
+        "Yukai Liu",
+        "Zhuoqi Ma",
+        "Xiaotian Qiao",
+        "Hui Li",
+        "Cai Xu",
+        "Kunhua Zhang",
+        "Jiangtao Cui"
+      ],
+      "status": "official",
+      "track": "Main Technical Track",
+      "topic": "robustness",
+      "idea_en": "RSA-CR resists citation shilling through a two-layer author-paper graph whose confidence-guided inductive aggregation combines historical collaborations, significant citations and content constraints.",
+      "idea_zh": "RSA-CR 构建作者—论文双层图，以置信度引导的归纳聚合结合历史合作、重要引用与内容约束，抵御引用推荐中的刷量攻击。",
+      "paper": "https://doi.org/10.1609/aaai.v40i42.40854",
+      "evidence": "https://api.crossref.org/works/10.1609/aaai.v40i42.40854",
+      "tag": "RSA-CR"
+    },
+    {
+      "title": "Surrogate as Teacher: Distillation-Guided Graph Poisoning Attack",
+      "authors": [
+        "Xingyu Peng",
+        "Ke Xu"
+      ],
+      "status": "official",
+      "track": "Main Technical Track",
+      "topic": "adv-attack",
+      "idea_en": "MetaDist poisons graphs by maximizing reverse-KL divergence between student predictions and teacher soft labels, while online student feedback updates the teacher as perturbations evolve.",
+      "idea_zh": "MetaDist 通过最大化学生预测与教师软标签之间的反向 KL 散度投毒图，并利用学生在线反馈更新教师，使攻击指导随扰动演化。",
+      "paper": "https://doi.org/10.1609/aaai.v40i29.39668",
+      "evidence": "https://api.crossref.org/works/10.1609/aaai.v40i29.39668",
+      "tag": "MetaDist",
+      "code": "https://github.com/Crysta1ovo/MetaDist"
+    },
+    {
+      "title": "Towards Effective, Stealthy, and Persistent Backdoor Attacks Targeting Graph Foundation Models",
+      "authors": [
+        "Jiayi Luo",
+        "Qingyun Sun",
+        "Lingjuan Lyu",
+        "Ziwei Zhang",
+        "Haonan Yuan",
+        "Xingcheng Fu",
+        "Jianxin Li"
+      ],
+      "status": "official",
+      "track": "Main Technical Track",
+      "topic": "backdoor",
+      "idea_en": "GFM-BA associates triggers with unlabeled prototypes, generates node-adaptive triggers and anchors backdoors in fine-tuning-insensitive parameters to compromise graph foundation models across downstream tasks.",
+      "idea_zh": "GFM-BA 将触发器关联到无标签原型，生成节点自适应触发器，并在对微调不敏感的参数中锚定后门，跨下游任务攻击图基础模型。",
+      "paper": "https://doi.org/10.1609/aaai.v40i29.39593",
+      "evidence": "https://api.crossref.org/works/10.1609/aaai.v40i29.39593",
+      "tag": "GFM-BA",
+      "arxiv": "https://arxiv.org/abs/2511.17982",
+      "code": "https://github.com/RingBDStack/GFM-BA"
+    },
+    {
+      "title": "Towards Robust Text-Attributed Federated Graph Learning: Multimodal Threats and Defense",
+      "authors": [
+        "Zitong Shi",
+        "Guancheng Wan",
+        "Wenke Huang",
+        "Yuxin Wu",
+        "Quan Zhang",
+        "Mang Ye"
+      ],
+      "status": "official",
+      "track": "Main Technical Track",
+      "topic": "private-learning",
+      "idea_en": "GTAE combines influence-guided topology perturbations with text-embedding refinements, while STRUM defends text-attributed federated graph models using local adversarial training and robustness-aware aggregation.",
+      "idea_zh": "GTAE 联合影响力引导的拓扑扰动与文本嵌入细化发起攻击，STRUM 以本地对抗训练和鲁棒性感知聚合保护文本属性联邦图模型。",
+      "paper": "https://doi.org/10.1609/aaai.v40i30.39732",
+      "evidence": "https://api.crossref.org/works/10.1609/aaai.v40i30.39732",
+      "tag": "GTAE / STRUM"
+    },
+    {
+      "title": "Transferable Hypergraph Attack via Injecting Nodes into Pivotal Hyperedges",
+      "authors": [
+        "Meixia He",
+        "Peican Zhu",
+        "Le Cheng",
+        "Yangming Guo",
+        "Manman Yuan",
+        "Keke Tang"
+      ],
+      "status": "official",
+      "track": "Main Technical Track",
+      "topic": "adv-attack",
+      "idea_en": "TH-Attack identifies pivotal hyperedges along HGNN aggregation paths and injects malicious nodes whose inverted features maximize semantic divergence, transferring attacks across hypergraph architectures.",
+      "idea_zh": "TH-Attack 识别 HGNN 聚合路径上的关键超边，注入以反转特征最大化语义差异的恶意节点，实现跨超图架构的可迁移攻击。",
+      "paper": "https://doi.org/10.1609/aaai.v40i1.36999",
+      "evidence": "https://api.crossref.org/works/10.1609/aaai.v40i1.36999",
+      "tag": "TH-Attack",
+      "arxiv": "https://arxiv.org/abs/2511.10698"
+    },
+    {
+      "title": "Unlocking Dynamic Inter-Client Spatial Dependencies: A Federated Spatio-temporal Graph Learning Method for Traffic Flow Forecasting",
+      "authors": [
+        "Feng Wang",
+        "Tianxiang Chen",
+        "Shuyue Wei",
+        "Qian Chu",
+        "Yi Zhang",
+        "Yifan Sun",
+        "Zhiming Zheng"
+      ],
+      "status": "official",
+      "track": "Main Technical Track",
+      "topic": "private-learning",
+      "idea_en": "FedSTGD decomposes nonlinear graph computations into client-server subtasks and augments node embeddings to reconstruct dynamic inter-client spatial dependencies in federated traffic forecasting.",
+      "idea_zh": "FedSTGD 将非线性图计算分解为客户端—服务器子任务，并增强节点嵌入，在联邦交通预测中重建动态跨客户端空间依赖。",
+      "paper": "https://doi.org/10.1609/aaai.v40i2.37083",
+      "evidence": "https://api.crossref.org/works/10.1609/aaai.v40i2.37083",
+      "tag": "FedSTGD",
+      "arxiv": "https://arxiv.org/abs/2511.10434"
+    }
+  ]
+}
