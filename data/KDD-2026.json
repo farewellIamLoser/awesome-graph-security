@@ -1,0 +1,374 @@
+{
+  "venue": "KDD",
+  "year": 2026,
+  "edition": "KDD 2026 (32nd ACM SIGKDD Conference), Jeju",
+  "checked_on": "2026-12-03",
+  "sources": [
+    "https://kdd2026.kdd.org/papers/",
+    "https://api.crossref.org/works/10.1145/3770854",
+    "https://api.crossref.org/works/10.1145/3770855",
+    "https://api.crossref.org/works/10.1145/3770854.3780158"
+  ],
+  "notes": "Enumerated 1407 unique non-withdrawn main-conference papers across Research, ADS, Datasets and Benchmarks, AI for Sciences, and Blue Sky Ideas; seven duplicate DOI entries and one withdrawn superseded entry were removed. Official conference records and publisher-deposited Crossref exact-container metadata establish acceptance, full authors and tracks; S2 is used only for abstracts, never venue proof. Reviewer fixes complete the abstract-level screen of all 291 original candidates (including the 169 former title-only cases and two former summary-only cases) plus 155 additional graph-title boundary checks: 446 unique abstracts read in total, 20 included and 426 excluded. The interrupted run cached 444 S2 batch abstracts; both gaps are now filled by title-matched primary arXiv abstracts fetched in a single id_list batch. No OpenAlex request or newly cached OpenAlex abstract was used in this continuation. No additional paper qualified under the final main-contribution scope. Spectral Ranking and DA^2-Unlearn are excluded as graph-incidental/general recommendation work; RxGuard is excluded because its Evidence KG supports clinical safety constraints, not protection of graph models/data. All federated graph learning remains in scope, including efficiency, heterogeneity and continual-learning methods; FedMed has graph-guided personalized aggregation. Devil's Hand has exact title/full-author/venue confirmation and evidence at its Crossref DOI record. ACM DL remains bot-protected; no challenge was bypassed. All 20 inclusions are official, with no dagger or under_review cases. CSGU retains seven official authors, not the five on its earlier preprint. FedTT's related preprint has a different title/authors and is not linked as an exact arXiv version. Optional code links retain their previously verified author provenance. See the screening audit and Reviewer fixes log for per-paper reasons, sources and limitations. Reviewer decision: FedMed excluded — its patient relation graph is constructed from EHR features as a modelling tool; clients do not hold graph data, so it is not federated graph learning (same rule as federated multi-view clustering).",
+  "papers": [
+    {
+      "title": "Adversarial Signed Graph Learning with Differential Privacy",
+      "authors": [
+        "Haobin Ke",
+        "Sen Zhang",
+        "Qingqing Ye",
+        "Xun Ran",
+        "Haibo Hu"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "private-learning",
+      "idea_en": "Splits positive and negative subgraphs and combines gradient-perturbed adversarial learning with constrained breadth-first trees to reduce sensitivity for node-level DP.",
+      "idea_zh": "ASGL 分离正负子图，结合梯度扰动对抗学习和受约束广度优先树降低敏感度，实现节点级差分隐私。",
+      "paper": "https://doi.org/10.1145/3770854.3780282",
+      "evidence": "https://kdd2026.kdd.org/papers/",
+      "tag": "ASGL",
+      "arxiv": "https://arxiv.org/abs/2512.00307",
+      "code": "https://github.com/KHBDL/ASGL-KDD26"
+    },
+    {
+      "title": "Certified Defense on the Fairness of Graph Neural Networks",
+      "authors": [
+        "Yushun Dong",
+        "Binchi Zhang",
+        "Hanghang Tong",
+        "Jundong Li"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "certified",
+      "idea_en": "Certifies that bounded adversarial changes to node attributes and graph structure cannot violate a GNN fairness threshold, without retraining the backbone.",
+      "idea_zh": "ELEGANT 在无需重训骨干 GNN 的情况下，认证有界节点属性与图结构攻击无法使模型违反公平性阈值。",
+      "paper": "https://doi.org/10.1145/3770854.3780323",
+      "evidence": "https://kdd2026.kdd.org/papers/",
+      "tag": "ELEGANT",
+      "arxiv": "https://arxiv.org/abs/2311.02757",
+      "code": "https://github.com/yushundong/ELEGANT"
+    },
+    {
+      "title": "Certified Signed Graph Unlearning",
+      "authors": [
+        "Junpeng Zhao",
+        "Lin Li",
+        "Yu Yang",
+        "Kaixi Hu",
+        "Kaize Shi",
+        "Jingling Yuan",
+        "Guandong Xu"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "unlearning",
+      "idea_en": "Finds deletion-affected neighborhoods through triangles, allocates privacy budgets using signed-graph sociological importance, and applies weighted certified parameter updates.",
+      "idea_zh": "CSGU 通过三角结构定位删除影响邻域，依据符号图的社会学重要性分配隐私预算，再进行加权认证参数更新。",
+      "paper": "https://doi.org/10.1145/3770855.3818038",
+      "evidence": "https://kdd2026.kdd.org/papers/",
+      "tag": "CSGU",
+      "arxiv": "https://arxiv.org/abs/2511.14168"
+    },
+    {
+      "title": "Communication-efficient Federated Graph Classification via Generative Diffusion Modeling",
+      "authors": [
+        "Xiuling Wang",
+        "Xin Huang",
+        "Haibo Hu",
+        "Jianliang Xu"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "private-learning",
+      "idea_en": "Shares client-trained graph diffusion generators, augments local training with their synthetic graphs, and aggregates GNN weights using only three communication rounds.",
+      "idea_zh": "CeFGC 共享各客户端训练的图扩散生成器，用合成图增强本地图训练，再聚合 GNN 权重，将通信限制为三轮。",
+      "paper": "https://doi.org/10.1145/3770854.3780262",
+      "evidence": "https://kdd2026.kdd.org/papers/",
+      "tag": "CeFGC",
+      "arxiv": "https://arxiv.org/abs/2601.15722"
+    },
+    {
+      "title": "Defending against Model Extraction for GNNs with Model Reprogramming",
+      "authors": [
+        "Yan Wen",
+        "Zhenyi Wang",
+        "Heng Huang"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "model-stealing",
+      "idea_en": "Gates reprogramming perturbations with learned topological prototypes to preserve benign graph queries while making extraction queries structurally sensitive.",
+      "idea_zh": "GraphRP 用学习到的拓扑原型门控重编程扰动，在保持正常图查询效用的同时提高模型抽取查询的结构敏感性。",
+      "paper": "https://doi.org/10.1145/3770855.3817983",
+      "evidence": "https://kdd2026.kdd.org/papers/",
+      "tag": "GraphRP",
+      "arxiv": "https://arxiv.org/abs/2608.11495"
+    },
+    {
+      "title": "Devil's Hand: Data Poisoning Attacks to Locally Private Graph Learning Protocols",
+      "authors": [
+        "Longzhu He",
+        "Chaozhuo Li",
+        "Peng Tang",
+        "Li Sun",
+        "Sen Su",
+        "Philip S. Yu"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "adv-attack",
+      "idea_en": "Injects fake users, links them to genuine users, and crafts their uploaded data to poison locally differentially private GNN learning.",
+      "idea_zh": "通过注入虚假用户、连接真实用户并精心构造上传数据，对本地差分隐私 GNN 学习协议实施数据投毒。",
+      "paper": "https://doi.org/10.1145/3770854.3780158",
+      "evidence": "https://api.crossref.org/works/10.1145/3770854.3780158",
+      "arxiv": "https://arxiv.org/abs/2506.09803"
+    },
+    {
+      "title": "Disagreement-Aware Subgraph Federated Learning via Uncertainty-Guided Local-Global Alignment",
+      "authors": [
+        "Keao Xi",
+        "Nannan Wu",
+        "Yiming Zhao",
+        "Wenjun Wang"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "private-learning",
+      "idea_en": "Uses a semantic anchor graph to weight cross-client disagreement and uncertainty-guided local-global alignment to balance specialization with shared GNN knowledge.",
+      "idea_zh": "FedDUA 用语义锚图刻画跨客户端分歧，并通过不确定性感知的本地—全局对齐平衡个性化能力与共享 GNN 知识。",
+      "paper": "https://doi.org/10.1145/3770855.3818126",
+      "evidence": "https://kdd2026.kdd.org/papers/",
+      "tag": "FedDUA"
+    },
+    {
+      "title": "Do Explanations Increase the Risk of Decision Logic Leakage? Explanation-Guided Stealing of Graph Models",
+      "authors": [
+        "Bin Ma",
+        "Yuyuan Feng",
+        "Minhua Lin",
+        "Enyan Dai"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "model-stealing",
+      "idea_en": "Trains a surrogate GNN to align target explanations and predictions, using explanation-guided graph augmentation to reduce the required queries.",
+      "idea_zh": "EGSteal 使代理 GNN 同时对齐目标模型的解释与预测，并通过解释引导的图增强减少所需查询。",
+      "paper": "https://doi.org/10.1145/3770855.3817949",
+      "evidence": "https://kdd2026.kdd.org/papers/",
+      "tag": "EGSteal",
+      "arxiv": "https://arxiv.org/abs/2506.03087",
+      "code": "https://github.com/beanmah/EGSteal"
+    },
+    {
+      "title": "FedFST: Mitigating Spectral Catastrophic Forgetting in Federated Graph Continual Learning",
+      "authors": [
+        "Hanyao Guo",
+        "Zihan Tan",
+        "Wenke Huang",
+        "Bin Yang",
+        "Mang Ye"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "private-learning",
+      "idea_en": "Restores historical high-frequency inconsistency knowledge and distills low-frequency semantics to curb catastrophic forgetting in federated continual GNN training.",
+      "idea_zh": "FedFST 恢复历史高频不一致性知识并蒸馏低频语义，缓解联邦持续 GNN 训练中的灾难性遗忘。",
+      "paper": "https://doi.org/10.1145/3770855.3817730",
+      "evidence": "https://kdd2026.kdd.org/papers/",
+      "tag": "FedFST",
+      "code": "https://github.com/YunQi572/FedFST"
+    },
+    {
+      "title": "FedPRE: Robust Federated Graph Learning against Topological Corruption",
+      "authors": [
+        "Zihan Tan",
+        "Guancheng Wan",
+        "Wenke Huang",
+        "Bin Yang",
+        "Mang Ye"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "private-learning",
+      "idea_en": "Weights federated aggregation by client feature-propagation robustness and strengthens local training against corrupted graph topology.",
+      "idea_zh": "FedPRE 根据客户端特征传播的鲁棒性调整联邦聚合权重，并增强本地训练对图拓扑损坏的抵抗能力。",
+      "paper": "https://doi.org/10.1145/3770854.3780330",
+      "evidence": "https://kdd2026.kdd.org/papers/",
+      "tag": "FedPRE",
+      "code": "https://github.com/OakleyTan/FedPRE"
+    },
+    {
+      "title": "FedRAHi: Reliability-Aware Hierarchical Collaboration for Federated Graph Foundation Models",
+      "authors": [
+        "Xiangkai Zhu",
+        "Yeyu Yan",
+        "Pengpeng Qiao",
+        "Tingrui Pei",
+        "Yanchun Li",
+        "Saiqin Long"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "private-learning",
+      "idea_en": "Quantizes nodes with hierarchical residual codebooks and uses shared codebooks to estimate client reliability for personalized federated graph-model aggregation.",
+      "idea_zh": "FedRAHi 用分层残差码本量化节点，并利用共享码本估计客户端可靠性，实现个性化联邦图模型聚合。",
+      "paper": "https://doi.org/10.1145/3770855.3817639",
+      "evidence": "https://kdd2026.kdd.org/papers/",
+      "tag": "FedRAHi"
+    },
+    {
+      "title": "FedTT: A Federated Spatio-Temporal Learning Framework for Cross-City Traffic Knowledge Transfer",
+      "authors": [
+        "Zhihao Zeng",
+        "Ziquan Fang",
+        "Yuting Huang",
+        "Yujie Fang",
+        "Lu Chen"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "private-learning",
+      "idea_en": "Combines cross-city domain alignment, spatio-temporal view imputation, and lightweight secret aggregation to transfer traffic-model knowledge without exposing raw city data.",
+      "idea_zh": "FedTT 结合跨城市域对齐、时空视图补全和轻量秘密聚合，在不暴露城市原始数据的情况下迁移交通模型知识。",
+      "paper": "https://doi.org/10.1145/3770855.3818124",
+      "evidence": "https://kdd2026.kdd.org/papers/",
+      "tag": "FedTT"
+    },
+    {
+      "title": "Graph Adversarial Defense with Virtual Spectral Anchor Injection",
+      "authors": [
+        "Xiangchao Wen",
+        "Zhen Liu",
+        "Yunfei Liu"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "robustness",
+      "idea_en": "Injects virtual spectral anchors and minimizes Dirichlet energy to stabilize class-level graph manifolds and guide perturbed nodes back toward their correct manifold.",
+      "idea_zh": "ANIE 注入虚拟谱锚节点并最小化狄利克雷能量，稳定类别级图流形，引导受扰动节点回归正确流形。",
+      "paper": "https://doi.org/10.1145/3770855.3818051",
+      "evidence": "https://kdd2026.kdd.org/papers/",
+      "tag": "ANIE"
+    },
+    {
+      "title": "Graph Defense Diffusion Model",
+      "authors": [
+        "Xin He",
+        "Wenqi Fan",
+        "Yili Wang",
+        "Chengyi Liu",
+        "Rui Miao",
+        "Xin Juan",
+        "Xin Wang"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "robustness",
+      "idea_en": "Iteratively diffuses and denoises attacked graphs using a structure-driven refiner, a feature-constrained regularizer, and attack-specific denoising strategies.",
+      "idea_zh": "GDDM 通过迭代扩散与去噪，结合结构驱动精炼器、特征约束正则器和攻击特定去噪策略，净化受攻击的图。",
+      "paper": "https://doi.org/10.1145/3770854.3780207",
+      "evidence": "https://kdd2026.kdd.org/papers/",
+      "tag": "GDDM",
+      "arxiv": "https://arxiv.org/abs/2501.11568"
+    },
+    {
+      "title": "Graph Perturbation Analysis for Subgraph Counting",
+      "authors": [
+        "Hanhua Xiao",
+        "Yuchen Li",
+        "Kyriakos Mouratidis"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "adv-attack",
+      "idea_en": "Selects edge additions that inflate subgraph counts using pruned top-k search and sampling, exposing vulnerabilities of GNN-based subgraph counters.",
+      "idea_zh": "topkSub 通过剪枝的 top-k 搜索与采样，选择可增大子图计数的新增边，揭示 GNN 子图计数模型的脆弱性。",
+      "paper": "https://doi.org/10.1145/3770854.3780256",
+      "evidence": "https://kdd2026.kdd.org/papers/",
+      "tag": "topkSub"
+    },
+    {
+      "title": "Improving Heterogeneous Graph Contrastive Learning Robustness via Hierarchical Vulnerability Protection",
+      "authors": [
+        "Jinhao Cui",
+        "Chaoyang Li",
+        "Jianyang Qin",
+        "Lingzhi Wang",
+        "Cuiyun Gao",
+        "Qing Liao"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "robustness",
+      "idea_en": "Detects attack-sensitive nodes without labels and protects them across aggregation layers to suppress perturbation noise while retaining graph structure for contrastive learning.",
+      "idea_zh": "HVP-HGCL 无需标签识别易受攻击的节点，并在各聚合层保护这些节点，抑制扰动噪声且保留对比学习所需的图结构。",
+      "paper": "https://doi.org/10.1145/3770854.3780241",
+      "evidence": "https://kdd2026.kdd.org/papers/",
+      "tag": "HVP-HGCL",
+      "code": "https://github.com/Gcjh/HVP-HGCL"
+    },
+    {
+      "title": "Mitigating Privacy Risks in Graph Condensation from a Hyperbolic Geometry Perspective",
+      "authors": [
+        "Yuecen Wei",
+        "Liu Yang",
+        "Beining Yang",
+        "Qingyun Sun",
+        "Hao Peng",
+        "Tianyu Wo",
+        "Chunming Hu",
+        "Xingcheng Fu"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "private-learning",
+      "idea_en": "Constrains graph-condensation gradient matching in hyperbolic space and adds geometry-adaptive DP noise, followed by distributionally robust post-processing.",
+      "idea_zh": "HDGC 在双曲空间约束图凝缩的梯度匹配并加入几何自适应差分隐私噪声，再通过分布鲁棒后处理缓解效用损失。",
+      "paper": "https://doi.org/10.1145/3770854.3780335",
+      "evidence": "https://kdd2026.kdd.org/papers/",
+      "tag": "HDGC"
+    },
+    {
+      "title": "Silencing the Poison: An Unsupervised Granular Ball Defense Approach in Local Smoothing Context for Recommender Systems",
+      "authors": [
+        "Yunmeng Zhao",
+        "Jun Shen",
+        "Shenbao Yu",
+        "Jiayin Li",
+        "Jiayin Lin"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "robustness",
+      "idea_en": "Uses unsupervised granular balls to find adversarial user clusters, then collapses high-risk representations with gravity gating to silence poisoning gradients without deleting graph nodes.",
+      "idea_zh": "SiPo 用无监督粒球识别对抗用户簇，再通过重力门控压缩高风险表示并阻断投毒梯度，无需删除交互图节点。",
+      "paper": "https://doi.org/10.1145/3770855.3817740",
+      "evidence": "https://kdd2026.kdd.org/papers/",
+      "tag": "SiPo",
+      "code": "https://github.com/KREML0/SiPo"
+    },
+    {
+      "title": "The Confidence Trap: Calibration Attacks for Graph Neural Networks",
+      "authors": [
+        "Cuong Dang",
+        "Jiahao Zhang",
+        "Hieu Ta Quang",
+        "Dung Le",
+        "Lu Cheng",
+        "Suhang Wang"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "adv-attack",
+      "idea_en": "Uses KL-based confidence objectives, edge reranking, label-recovery losses, and beam search to distort GNN calibration while preserving predicted labels.",
+      "idea_zh": "UGCA 结合基于 KL 散度的置信目标、边重排序、标签恢复损失和束搜索，在保持预测标签时破坏 GNN 校准。",
+      "paper": "https://doi.org/10.1145/3770855.3817898",
+      "evidence": "https://kdd2026.kdd.org/papers/",
+      "tag": "UGCA",
+      "arxiv": "https://arxiv.org/abs/2606.08467",
+      "code": "https://github.com/CaptainCuong/Graph-Calibration-Attack"
+    }
+  ]
+}
