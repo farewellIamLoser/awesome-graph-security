@@ -1,0 +1,328 @@
+{
+  "venue": "IJCAI",
+  "year": 2025,
+  "edition": "IJCAI 2025, Montreal",
+  "checked_on": "2026-12-03",
+  "sources": [
+    "https://www.ijcai.org/proceedings/2025/",
+    "https://www.ijcai.org/proceedings/2025/70",
+    "https://www.ijcai.org/proceedings/2025/308",
+    "https://www.ijcai.org/proceedings/2025/311",
+    "https://www.ijcai.org/proceedings/2025/333",
+    "https://www.ijcai.org/proceedings/2025/342",
+    "https://www.ijcai.org/proceedings/2025/345",
+    "https://www.ijcai.org/proceedings/2025/375",
+    "https://www.ijcai.org/proceedings/2025/384",
+    "https://www.ijcai.org/proceedings/2025/494",
+    "https://www.ijcai.org/proceedings/2025/519",
+    "https://www.ijcai.org/proceedings/2025/534",
+    "https://www.ijcai.org/proceedings/2025/570",
+    "https://www.ijcai.org/proceedings/2025/585",
+    "https://www.ijcai.org/proceedings/2025/602",
+    "https://www.ijcai.org/proceedings/2025/775",
+    "https://www.ijcai.org/proceedings/2025/877",
+    "https://www.ijcai.org/proceedings/2025/884"
+  ],
+  "notes": "Resumed cached research and re-fetched the official index plus all 17 included paper pages on 2026-12-03 (HTTP 200); index metadata unchanged. Enumerated 1,235 non-demo/non-DC proceedings entries: 1,202 full papers across six tracks plus 33 Sister/Journal extended abstracts or reprints, which are excluded from inclusion. All 1,235 abstracts are cached (900 Crossref, 335 official pages); reviewed 315 candidates including graph-title, security-title and ontology/knowledge-base safety nets. All 5 federated graph-learning method papers are included under the explicit FGL exception, including FedGM condensation. Ontology confidentiality and formal quantized-GNN verification are included; general fairness/OOD/noisy-label/augmentation/interpretability papers and security-application tools are excluded. Paper 519 uses the official detail-page citation spelling François Schwarzentruber (the index omits the cedilla). Eight exact-title arXiv matches and four author-code repositories were verified; an anonymous QUGIA code link returned HTTP 403 and is omitted. No dagger or unresolved attribution cases; see work/logs/IJCAI-2025.md. Reviewer decision: FMVC-IAI excluded — federated multi-view clustering that constructs consensus / anchor graphs from multi-view feature data; clients do not hold graph data, so it is not federated graph learning.",
+  "papers": [
+    {
+      "title": "GraphProt: Certified Black-Box Shielding Against Backdoored Graph Models",
+      "authors": [
+        "Xiao Yang",
+        "Yuni Lai",
+        "Kai Zhou",
+        "Gaolei Li",
+        "Jianhua Li",
+        "Hang Zhang"
+      ],
+      "status": "official",
+      "track": "Main Track",
+      "topic": "backdoor",
+      "idea_en": "Filters topology-feature anomalies, samples subgraphs using both structure and features, and majority-votes their predictions to shield black-box graph classifiers from backdoor triggers.",
+      "idea_zh": "GraphProt 过滤拓扑与特征异常，结合结构和特征采样子图并对预测多数投票，在黑盒条件下抵御图分类器的后门触发器。",
+      "paper": "https://www.ijcai.org/proceedings/2025/70",
+      "evidence": "https://www.ijcai.org/proceedings/2025/70",
+      "tag": "GraphProt"
+    },
+    {
+      "title": "Adaptive Graph Unlearning",
+      "authors": [
+        "Pengfei Ding",
+        "Yan Wang",
+        "Guanfeng Liu",
+        "Jiajie Zhu"
+      ],
+      "status": "official",
+      "track": "Main Track",
+      "topic": "unlearning",
+      "idea_en": "Adapts deletion objectives to each unlearning task and GNN architecture, then identifies and prioritizes affected neighbors to forget removed graph elements while preserving retained knowledge.",
+      "idea_zh": "AGU 按遗忘任务与 GNN 架构调整删除目标，识别并优先处理受影响邻居，以遗忘被删除图元素并保留其余知识。",
+      "paper": "https://www.ijcai.org/proceedings/2025/308",
+      "evidence": "https://www.ijcai.org/proceedings/2025/308",
+      "tag": "AGU",
+      "arxiv": "https://arxiv.org/abs/2505.12614",
+      "code": "https://github.com/Aliezzz/AGU"
+    },
+    {
+      "title": "Exploiting Self-Refining Normal Graph Structures for Robust Defense against Unsupervised Adversarial Attacks",
+      "authors": [
+        "Bingdao Feng",
+        "Di Jin",
+        "Xiaobao Wang",
+        "Dongxiao He",
+        "Jingyi Cao",
+        "Zhen Wang"
+      ],
+      "status": "official",
+      "track": "Main Track",
+      "topic": "robustness",
+      "idea_en": "Builds a cleaner graph with contrastive anomaly detection, then iteratively refines graph structure and embeddings using a mutual-information-based Graph Pollution Degree.",
+      "idea_zh": "该方法通过对比异常检测构建较干净的图，再利用基于互信息的 Graph Pollution Degree 迭代精炼图结构与表示。",
+      "paper": "https://www.ijcai.org/proceedings/2025/311",
+      "evidence": "https://www.ijcai.org/proceedings/2025/311"
+    },
+    {
+      "title": "FedCCH: Automatic Personalized Graph Federated Learning for Inter-Client and Intra-Client Heterogeneity",
+      "authors": [
+        "Pengfei Jiao",
+        "Zian Zhou",
+        "Meiting Xue",
+        "Huijun Tang",
+        "Zhidong Zhao",
+        "HuaMing Wu"
+      ],
+      "status": "official",
+      "track": "Main Track",
+      "topic": "private-learning",
+      "idea_en": "Normalizes each client's graph representations with learnable personalized factors and clusters clients by hash signatures to jointly handle intra-client and inter-client heterogeneity.",
+      "idea_zh": "FedCCH 以可学习的个性化因子归一化客户端内图表示，并按哈希签名聚类客户端，协同处理客户端内外异质性。",
+      "paper": "https://www.ijcai.org/proceedings/2025/333",
+      "evidence": "https://www.ijcai.org/proceedings/2025/333",
+      "tag": "FedCCH"
+    },
+    {
+      "title": "Single-Node Trigger Backdoor Attacks in Graph-Based Recommendation Systems",
+      "authors": [
+        "Runze Li",
+        "Di Jin",
+        "Xiaobao Wang",
+        "Dongxiao He",
+        "Bingdao Feng",
+        "Zhen Wang"
+      ],
+      "status": "official",
+      "track": "Main Track",
+      "topic": "backdoor",
+      "idea_en": "Generates a single fake-user trigger node to promote multiple target items to a chosen user, with constraints that limit effects on unrelated nodes and recommendation quality.",
+      "idea_zh": "SNT-BA 生成单个虚假用户触发节点，向指定用户提升多个目标物品的曝光，并通过约束减少对无关节点和推荐质量的影响。",
+      "paper": "https://www.ijcai.org/proceedings/2025/342",
+      "evidence": "https://www.ijcai.org/proceedings/2025/342",
+      "tag": "SNT-BA",
+      "arxiv": "https://arxiv.org/abs/2506.08401"
+    },
+    {
+      "title": "Query-Based and Unnoticeable Graph Injection Attack from Neighborhood Perspective",
+      "authors": [
+        "Chang Liu",
+        "Hai Huang",
+        "Xingquan Zuo"
+      ],
+      "status": "official",
+      "track": "Main Track",
+      "topic": "adv-attack",
+      "idea_en": "Selects injection edges from victim neighborhoods and generates homophily-preserving node features with a Bayesian framework, using victim queries instead of a surrogate model.",
+      "idea_zh": "QUGIA 根据受害节点邻域选择注入边，以贝叶斯框架生成保持同配性的节点特征，通过查询目标模型而非代理模型发动隐蔽攻击。",
+      "paper": "https://www.ijcai.org/proceedings/2025/345",
+      "evidence": "https://www.ijcai.org/proceedings/2025/345",
+      "tag": "QUGIA",
+      "arxiv": "https://arxiv.org/abs/2502.01936"
+    },
+    {
+      "title": "An Out-Of-Distribution Membership Inference Attack Approach for Cross-Domain Graph Attacks",
+      "authors": [
+        "Jinyan Wang",
+        "Liu Yang",
+        "Yuecen Wei",
+        "Jiaxuan Si",
+        "Chenhao Guo",
+        "Qingyun Sun",
+        "Xianxian Li",
+        "Xingcheng Fu"
+      ],
+      "status": "official",
+      "track": "Main Track",
+      "topic": "privacy-attack",
+      "idea_en": "Trains on cross-domain shadow subgraphs, extracts environment-invariant node representations, and uses risk extrapolation to transfer graph membership inference across domains.",
+      "idea_zh": "GOOD-MIA 构造跨域影子子图，提取环境不变的节点表示，并通过风险外推使图成员推断攻击适应新域。",
+      "paper": "https://www.ijcai.org/proceedings/2025/375",
+      "evidence": "https://www.ijcai.org/proceedings/2025/375",
+      "tag": "GOOD-MIA",
+      "arxiv": "https://arxiv.org/abs/2505.20074"
+    },
+    {
+      "title": "HeTa: Relation-wise Heterogeneous Graph Foundation Attack Model",
+      "authors": [
+        "Yuling Wang",
+        "Zihui Chen",
+        "Pengfei Jiao",
+        "Xiao Wang"
+      ],
+      "status": "official",
+      "track": "Main Track",
+      "topic": "adv-attack",
+      "idea_en": "Learns shared relation-aware attack units with a foundation surrogate, then perturbs relations sequentially so attacks transfer across heterogeneous GNNs and adapt to new graphs.",
+      "idea_zh": "HeTa 通过基础代理模型学习共享的关系感知攻击单元，再逐关系串行扰动，使攻击跨异构 GNN 迁移并适配新图。",
+      "paper": "https://www.ijcai.org/proceedings/2025/384",
+      "evidence": "https://www.ijcai.org/proceedings/2025/384",
+      "tag": "HeTa",
+      "arxiv": "https://arxiv.org/abs/2506.07428"
+    },
+    {
+      "title": "Assessing the Exposure to Public Knowledge in Policy-Protected Description Logic Ontologies",
+      "authors": [
+        "Gianluca Cima",
+        "Domenico Lembo",
+        "Lorenzo Marconi",
+        "Riccardo Rosati",
+        "Domenico Fabio Savo"
+      ],
+      "status": "official",
+      "track": "Main Track",
+      "topic": "kg-rag",
+      "idea_en": "Models confidentiality policies with epistemic dependencies and analyzes leakage and secure-view existence under public knowledge exposure using description-logic query rewriting.",
+      "idea_zh": "该框架以认知依赖表示知识保密策略，利用描述逻辑查询重写分析公开知识暴露引起的泄露及安全视图是否存在。",
+      "paper": "https://www.ijcai.org/proceedings/2025/494",
+      "evidence": "https://www.ijcai.org/proceedings/2025/494"
+    },
+    {
+      "title": "Verifying Quantized Graph Neural Networks is PSPACE-complete",
+      "authors": [
+        "Marco Sälzer",
+        "François Schwarzentruber",
+        "Nicolas Troquard"
+      ],
+      "status": "official",
+      "track": "Main Track",
+      "topic": "certified",
+      "idea_en": "Translates linear-constrained validity of fixed-width quantized GNNs into a logical language and supplies a proof system, establishing PSPACE-completeness of verification.",
+      "idea_zh": "该研究将固定宽度量化 GNN 的线性约束有效性问题转换为逻辑语言并给出证明系统，确立验证问题的 PSPACE 完全性。",
+      "paper": "https://www.ijcai.org/proceedings/2025/519",
+      "evidence": "https://www.ijcai.org/proceedings/2025/519",
+      "arxiv": "https://arxiv.org/abs/2502.16244",
+      "code": "https://github.com/francoisschwarzentruber/ijcai2025-verifquantgnn"
+    },
+    {
+      "title": "Adversarial Training for Graph Convolutional Networks: Stability and Generalization Analysis",
+      "authors": [
+        "Chang Cao",
+        "Han Li",
+        "Yulong Wang",
+        "Rui Wu",
+        "Hong Chen"
+      ],
+      "status": "official",
+      "track": "Main Track",
+      "topic": "robustness",
+      "idea_en": "Uses uniform stability to derive an expected adversarial generalization bound for multilayer GCNs under node and structure attacks, exposing effects of perturbations and graph architecture.",
+      "idea_zh": "该研究利用一致稳定性推导多层 GCN 在节点与结构攻击下的期望对抗泛化界，揭示扰动与图架构对泛化的影响。",
+      "paper": "https://www.ijcai.org/proceedings/2025/534",
+      "evidence": "https://www.ijcai.org/proceedings/2025/534"
+    },
+    {
+      "title": "ADPFedGNN: Adaptive Decoupling Personalized Federated Graph Neural Network",
+      "authors": [
+        "Zeli Guan",
+        "Yawen Li",
+        "Junping Du",
+        "Runqing Tang",
+        "Xiaolong Meng"
+      ],
+      "status": "official",
+      "track": "Main Track",
+      "topic": "private-learning",
+      "idea_en": "Decouples global and local GNN parameters with learned masks and mutual-information minimization, selects neighbors by reinforcement learning, and aggregates masked parameters.",
+      "idea_zh": "ADPFedGNN 通过可学习掩码与互信息最小化解耦全局和局部 GNN 参数，用强化学习选择邻居并聚合掩码参数。",
+      "paper": "https://www.ijcai.org/proceedings/2025/585",
+      "evidence": "https://www.ijcai.org/proceedings/2025/585",
+      "tag": "ADPFedGNN"
+    },
+    {
+      "title": "FedBG: Proactively Mitigating Bias in Cross-Domain Graph Federated Learning Using Background Data",
+      "authors": [
+        "Sheng Huang",
+        "Lele Fu",
+        "Tianchi Liao",
+        "Bowen Deng",
+        "Chuanfu Zhang",
+        "Chuan Chen"
+      ],
+      "status": "official",
+      "track": "Main Track",
+      "topic": "private-learning",
+      "idea_en": "Uses background graphs to correct client feature and topology biases before training, mixes them for privacy, and restores their diversity with graph generation.",
+      "idea_zh": "FedBG 利用背景图预先校正客户端的特征与拓扑偏差，通过混合背景图保护隐私，再以图生成恢复其多样性。",
+      "paper": "https://www.ijcai.org/proceedings/2025/602",
+      "evidence": "https://www.ijcai.org/proceedings/2025/602",
+      "tag": "FedBG"
+    },
+    {
+      "title": "Rethinking Federated Graph Learning: A Data Condensation Perspective",
+      "authors": [
+        "Hao Zhang",
+        "Xunkai Li",
+        "Yinlin Zhu",
+        "Lianglin Hu"
+      ],
+      "status": "official",
+      "track": "Main Track",
+      "topic": "private-learning",
+      "idea_en": "Condenses client graphs into a shared optimization carrier and aggregates their knowledge through condensed-graph consensus with a single data transmission.",
+      "idea_zh": "FedGM 将客户端图凝缩为共享优化载体，以凝缩图共识聚合分布式知识，仅需一次凝缩数据传输。",
+      "paper": "https://www.ijcai.org/proceedings/2025/775",
+      "evidence": "https://www.ijcai.org/proceedings/2025/775",
+      "tag": "FedGM",
+      "arxiv": "https://arxiv.org/abs/2505.02573",
+      "code": "https://github.com/hanhan1900/FedGM"
+    },
+    {
+      "title": "Backdoor Attack on Vertical Federated Graph Neural Network Learning",
+      "authors": [
+        "Jirui Yang",
+        "Peng Chen",
+        "Zhihui Lu",
+        "Jianping Zeng",
+        "Qiang Duan",
+        "Xin Du",
+        "Ruijun Deng"
+      ],
+      "status": "official",
+      "track": "Main Track",
+      "topic": "backdoor",
+      "idea_en": "Uses multi-hop triggers and backdoor retention to poison vertically federated GNNs with only four target-class nodes despite unavailable labels.",
+      "idea_zh": "BVG 结合多跳触发器与后门保持机制，在无法访问标签时仅凭四个目标类别节点对纵向联邦 GNN 实施后门攻击。",
+      "paper": "https://www.ijcai.org/proceedings/2025/877",
+      "evidence": "https://www.ijcai.org/proceedings/2025/877",
+      "tag": "BVG",
+      "arxiv": "https://arxiv.org/abs/2410.11290",
+      "code": "https://github.com/yangjr01/VFGNN_backdoor"
+    },
+    {
+      "title": "Sanitizing Backdoored Graph Neural Networks: A Multidimensional Approach",
+      "authors": [
+        "Rong Zhao",
+        "Jilian Zhang",
+        "Yu Wang",
+        "Yinyan Zhang",
+        "Jian Weng"
+      ],
+      "status": "official",
+      "track": "Main Track",
+      "topic": "backdoor",
+      "idea_en": "Detects trigger anomalies jointly in node features, embeddings, and class probabilities, then prunes anomalous nodes and edges to sanitize backdoored GNNs.",
+      "idea_zh": "MAD 联合检测节点特征、嵌入和类别预测概率中的触发器异常，再剪除异常节点与边以净化被植入后门的 GNN。",
+      "paper": "https://www.ijcai.org/proceedings/2025/884",
+      "evidence": "https://www.ijcai.org/proceedings/2025/884",
+      "tag": "MAD"
+    }
+  ]
+}
