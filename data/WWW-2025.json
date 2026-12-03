@@ -1,0 +1,222 @@
+{
+  "venue": "WWW",
+  "year": 2025,
+  "edition": "The Web Conference 2025 (WWW 2025), Sydney",
+  "checked_on": "2026-12-03",
+  "sources": [
+    "https://api.crossref.org/works/10.1145/3696410",
+    "https://archives.iw3c2.org/www2025/proceedings.html",
+    "https://archives.iw3c2.org/www2025/www2025-proceedings.pdf",
+    "https://www.sigweb.sigweb.hosting.acm.org/toc/www25a.html"
+  ],
+  "notes": "Complete official main-volume frontmatter enumerates 447 DOI entries: 5 keynote abstracts plus 442 papers (409 research-session papers and 33 published Web4Good papers); the non-DOI Yannis Ioannidis keynote is also excluded. The chairs report 32 accepted Web4Good papers, but the archival TOC lists 33; the archival list controls coverage. Companion volume excluded. Reviewer fix: all 442 papers now have complete cached abstracts (100 official SIGWEB; 342 OpenAlex DOI-batch abstracts); all titles and abstracts re-screened, 199 candidates reviewed including 74 newly surfaced candidates, and all 10 prior inclusions rechecked under the final main-contribution/all-FGL rules. Added CSGM for privacy-preserving cross-institution graph analytics; 11 official papers total. Official title/full author order/evidence come from the archived proceedings, never abstract aggregators. CSGM retains six published authors despite later arXiv/repository author-list variants. Semantic Scholar POST batch returned four 429s with 30/60/120-second backoff; seven OpenAlex DOI batches of at most 50, sequential and at least one second apart, supplied all remaining abstracts. Prior partial/interleaved excerpts are superseded. No dagger cases. Generic non-graph FL, constructed-anchor-graph clustering, source-free adaptation without a privacy mechanism, natural-noise/OOD robustness and security application papers are outside scope; details, source limitations and validation results are in work/logs/WWW-2025.md.",
+  "papers": [
+    {
+      "title": "Achieving Personalized Privacy-Preserving Graph Neural Network via Topology Awareness",
+      "authors": [
+        "Dian Lei",
+        "Zijun Song",
+        "Yanli Yuan",
+        "Chunhai Li",
+        "Liehuang Zhu"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "private-learning",
+      "idea_en": "Allocates node-specific local-DP budgets from adjacency entropy and reweights neighborhood aggregation to limit utility loss from heterogeneous privacy noise.",
+      "idea_zh": "TDP-GNN 依据邻接信息熵分配节点级个性化本地差分隐私预算，并对邻域聚合加权以抑制差异化隐私噪声造成的效用损失。",
+      "paper": "https://doi.org/10.1145/3696410.3714555",
+      "evidence": "https://archives.iw3c2.org/www2025/www2025-proceedings.pdf",
+      "tag": "TDP-GNN"
+    },
+    {
+      "title": "Dynamic Graph Unlearning: A General and Efficient Post-Processing Method via Gradient Transformation",
+      "authors": [
+        "He Zhang",
+        "Bang Wu",
+        "Xiangwen Yang",
+        "Xingliang Yuan",
+        "Xiaoning Liu",
+        "Xun Yi"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "unlearning",
+      "idea_en": "Learns a gradient transformation that maps deletion requests for continuous-time interaction events directly to DGNN parameter updates, avoiding preprocessing and full retraining.",
+      "idea_zh": "通过学习梯度变换，将连续时间交互事件的删除请求直接映射为动态图神经网络的参数更新，避免预处理和完整重训。",
+      "paper": "https://doi.org/10.1145/3696410.3714911",
+      "evidence": "https://archives.iw3c2.org/www2025/www2025-proceedings.pdf",
+      "arxiv": "https://arxiv.org/abs/2405.14407"
+    },
+    {
+      "title": "Empowering Federated Graph Rationale Learning with Latent Environments",
+      "authors": [
+        "Linan Yue",
+        "Qi Liu",
+        "Yawen Li",
+        "Fangzhou Yao",
+        "Weibo Gao",
+        "Junping Du"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "private-learning",
+      "idea_en": "Shares inferred environment prototypes to generate counterfactual graphs and contrastively aligns local and global rationales for heterogeneous federated graph learning.",
+      "idea_zh": "EaDA 共享推断的环境原型以生成反事实图，并通过对比学习对齐局部与全局图解释，缓解联邦图学习中的客户端异质性。",
+      "paper": "https://doi.org/10.1145/3696410.3714929",
+      "evidence": "https://archives.iw3c2.org/www2025/www2025-proceedings.pdf",
+      "tag": "EaDA",
+      "code": "https://github.com/yuelinan/Codes-of-EaDA"
+    },
+    {
+      "title": "Federated Graph Anomaly Detection via Disentangled Representation Learning",
+      "authors": [
+        "Zhengyang Liu",
+        "Hang Yu",
+        "Xiangfeng Luo"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "private-learning",
+      "idea_en": "Disentangles intrinsic node features from subgraph style and shares pseudo-nodes to restore cross-client aggregation, using conditional VAEs and contrastive learning to address imbalance.",
+      "idea_zh": "将节点固有特征与子图风格解耦，并共享伪节点以恢复跨客户端聚合，再用条件 VAE 和对比学习缓解类别不平衡。",
+      "paper": "https://doi.org/10.1145/3696410.3714567",
+      "evidence": "https://archives.iw3c2.org/www2025/www2025-proceedings.pdf"
+    },
+    {
+      "title": "Horizontal Federated Heterogeneous Graph Learning: A Multi-Scale Adaptive Solution to Data Distribution Challenges",
+      "authors": [
+        "Jia Wang",
+        "Yawen Li",
+        "Zhe Xue",
+        "Yingxia Shao",
+        "Zeli Guan",
+        "Wenling Li"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "private-learning",
+      "idea_en": "Combines masked higher-order topology mining and semantic reconstruction with clustering-coefficient-weighted aggregation for horizontal federated heterogeneous graphs.",
+      "idea_zh": "MAFedHGL 结合掩码高阶拓扑挖掘、语义重构及基于聚类系数的聚合权重，适应横向联邦异构图的数据分布差异。",
+      "paper": "https://doi.org/10.1145/3696410.3714722",
+      "evidence": "https://archives.iw3c2.org/www2025/www2025-proceedings.pdf",
+      "tag": "MAFedHGL"
+    },
+    {
+      "title": "NI-GDBA: Non-Intrusive Distributed Backdoor Attack Based on Adaptive Perturbation on Federated Graph Learning",
+      "authors": [
+        "Ken Li",
+        "Bin Shi",
+        "Jiazhe Wei",
+        "Bo Dong"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "backdoor",
+      "idea_en": "Each malicious client learns adaptive perturbation triggers from local graphs and the clean global GNN, then combines them at inference without poisoning federated training.",
+      "idea_zh": "NI-GDBA 让各恶意客户端利用本地图和干净全局 GNN 学习自适应扰动触发器，在推理时组合触发，而不污染联邦训练。",
+      "paper": "https://doi.org/10.1145/3696410.3714630",
+      "evidence": "https://archives.iw3c2.org/www2025/www2025-proceedings.pdf",
+      "tag": "NI-GDBA",
+      "code": "https://github.com/kiyotakali/NI-GDBA"
+    },
+    {
+      "title": "P4GCN: Vertical Federated Social Recommendation with Privacy-Preserving Two-Party Graph Convolution Network",
+      "authors": [
+        "Zheng Wang",
+        "Wanwan Wang",
+        "Yimin Huang",
+        "Zhaopeng Peng",
+        "Ziqi Yang",
+        "Ming Yao",
+        "Cheng Wang",
+        "Xiaoliang Fan"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "private-learning",
+      "idea_en": "Uses Sandwich-Encryption for two-party graph convolutions so vertically federated social recommendation exploits another platform’s social graph without exposing sensitive data.",
+      "idea_zh": "P4GCN 通过 Sandwich-Encryption 保护两方图卷积，使纵向联邦社交推荐在不暴露敏感数据的情况下利用另一平台的社交图。",
+      "paper": "https://doi.org/10.1145/3696410.3714721",
+      "evidence": "https://archives.iw3c2.org/www2025/www2025-proceedings.pdf",
+      "tag": "P4GCN",
+      "arxiv": "https://arxiv.org/abs/2410.13905"
+    },
+    {
+      "title": "Robust Graph Learning Against Adversarial Evasion Attacks via Prior-Free Diffusion-Based Structure Purification",
+      "authors": [
+        "Jiayi Luo",
+        "Qingyun Sun",
+        "Haonan Yuan",
+        "Xingcheng Fu",
+        "Jianxin Li"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "robustness",
+      "idea_en": "Learns clean graph distributions with diffusion, using anisotropic noising and transfer-entropy-guided denoising to purify adversarial structures without attack priors.",
+      "idea_zh": "DiffSP 用扩散模型学习干净图分布，通过各向异性加噪与图传递熵引导去噪，在无需攻击先验的情况下净化对抗结构。",
+      "paper": "https://doi.org/10.1145/3696410.3714815",
+      "evidence": "https://archives.iw3c2.org/www2025/www2025-proceedings.pdf",
+      "tag": "DiffSP",
+      "arxiv": "https://arxiv.org/abs/2502.05000",
+      "code": "https://github.com/RingBDStack/DiffSP"
+    },
+    {
+      "title": "SPEAR: A Structure-Preserving Manipulation Method for Graph Backdoor Attacks",
+      "authors": [
+        "Yuanhao Ding",
+        "Yang Liu",
+        "Yugang Ji",
+        "Weigao Wen",
+        "Qing He",
+        "Xiang Ao"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "backdoor",
+      "idea_en": "Selects globally important node features and generates neighborhood-aware attribute triggers to backdoor GNNs without changing graph topology.",
+      "idea_zh": "SPEAR 选择全局重要的节点特征，并利用邻域语义生成属性触发器，在不改变图拓扑的情况下向 GNN 植入后门。",
+      "paper": "https://doi.org/10.1145/3696410.3714665",
+      "evidence": "https://archives.iw3c2.org/www2025/www2025-proceedings.pdf",
+      "tag": "SPEAR",
+      "code": "https://github.com/yhDing/SPEAR"
+    },
+    {
+      "title": "Subgraph Federated Unlearning",
+      "authors": [
+        "Fan Liu",
+        "Hao Liu"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "unlearning",
+      "idea_en": "Uses reinforced subgraph sampling to reduce cross-client interference, then graph-prompt knowledge distillation and tailored gradient ascent to erase target-client contributions.",
+      "idea_zh": "ReGEnUnlearn 以强化学习采样子图来减少跨客户端干扰，再结合图提示知识蒸馏与定制梯度上升，消除目标客户端的贡献。",
+      "paper": "https://doi.org/10.1145/3696410.3714821",
+      "evidence": "https://archives.iw3c2.org/www2025/www2025-proceedings.pdf",
+      "tag": "ReGEnUnlearn"
+    },
+    {
+      "title": "Towards Collaborative Anti-Money Laundering Among Financial Institutions",
+      "authors": [
+        "Zhihua Tian",
+        "Yuan Ding",
+        "Xiang Yu",
+        "Enchao Gong",
+        "Jian Liu",
+        "Kui Ren"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "private-learning",
+      "idea_en": "Uses MinHash signatures and Bloom filters to match scatter-gather transaction sets across institutions without exchanging their private transaction graphs.",
+      "idea_zh": "CSGM 利用 MinHash 签名和 Bloom filter 匹配跨机构的分散—汇聚交易集合，无需交换各机构的私有交易图。",
+      "paper": "https://doi.org/10.1145/3696410.3714576",
+      "evidence": "https://archives.iw3c2.org/www2025/www2025-proceedings.pdf",
+      "tag": "CSGM",
+      "arxiv": "https://arxiv.org/abs/2502.19952v1",
+      "code": "https://github.com/zhihuat/Collaborative-AML"
+    }
+  ]
+}
