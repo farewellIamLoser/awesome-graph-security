@@ -1,0 +1,106 @@
+{
+  "venue": "CCS",
+  "year": 2026,
+  "edition": "ACM CCS 2026",
+  "checked_on": "2026-12-02",
+  "sources": [
+    "https://www.sigsac.org/ccs/CCS2026/",
+    "https://www.sigsac.org/ccs/CCS2026/program/schedule.html",
+    "https://api.crossref.org/works/10.1145/3830454"
+  ],
+  "notes": "Updated after reviewer fixes on 2026-12-02. Enumerated 486 unique main-conference papers (187 Cycle A, 299 Cycle B); re-fetched the official schedule and verified all 486 titles. Full abstract coverage is now 486/486: retained 120 cached abstracts, obtained 364 additional abstracts through two DOI-based Semantic Scholar batch calls, one via the arXiv export API, and one from the authors’ complete Thunderbolt preprint PDF. Thunderbolt’s author-hosted PDF is an earlier titled version; the revised abstract, exact current title and author order were separately checked in the updated author preprint obtained through the explicitly unofficial Open Cryptology mirror, and both versions were screened. Semantic Scholar was used only for abstracts, never venue proof. The first S2 batch returned 429 twice and succeeded after 30/60-second backoff; the second succeeded immediately. OpenAlex was not queried. All 486 title-plus-abstract records were broadly screened; 106 candidates (59 new) were judged on complete abstracts. No new candidate qualified; GIDS-Eval was removed because its main contribution is detector evaluation rather than an attack/defense specific to graph learning. All federated graph learning remains in scope. Five papers remain, all verified in the official schedule, with titles/full authors and DOI mappings additionally checked against publisher-deposited Crossref records. Triangle poisoning is explicitly listed as A#1308 in session C6, so remains official; its verified DOI is 10.1145/3830454.3832665. Exact-title, author-plus-triangle and DOI arXiv export searches returned zero results; no arXiv ID is guessed. ACM publisher pages remain access-limited; DOI links are backed by Crossref plus official schedule evidence. Drip optional code remains omitted because author ownership was not independently verified. Historical limitations in the original log are superseded by its Reviewer fixes section.",
+  "papers": [
+    {
+      "title": "AuditVotes: Elevating Provable Defense for GNNs with Efficient Augmentation and Conditional Smoothing",
+      "authors": [
+        "Yuni Lai",
+        "Yulin Zhu",
+        "Yixuan Sun",
+        "Yulun Wu",
+        "Bin Xiao",
+        "Gaolei Li",
+        "Jianhua Li",
+        "Qi Xie",
+        "Kai Zhou"
+      ],
+      "status": "official",
+      "topic": "certified",
+      "tag": "AuditVotes",
+      "idea_en": "AuditVotes denoises randomized graphs by rewiring and filters low-confidence smoothing votes while preserving certified robustness under arbitrary filtering functions.",
+      "idea_zh": "AuditVotes 通过重连为随机化图去噪，并过滤低置信度的平滑投票，同时证明任意过滤函数下仍保持认证鲁棒性。",
+      "paper": "https://doi.org/10.1145/3830454.3832651",
+      "arxiv": "https://arxiv.org/abs/2503.22998",
+      "code": "https://github.com/Yuni-Lai/AuditVotes-Certified-Robustness",
+      "evidence": "https://www.sigsac.org/ccs/CCS2026/program/schedule.html"
+    },
+    {
+      "title": "EdgeRefine: Privacy-Utility Balance for Graphs via Jaccard Sampling under Edge Differential Privacy",
+      "authors": [
+        "Wenxiu Ding",
+        "Muzhi Liu",
+        "Zheng Yan",
+        "Mingjun Wang",
+        "Yifan Zhao",
+        "Qiao Liu"
+      ],
+      "status": "official",
+      "topic": "private-learning",
+      "tag": "EdgeRefine",
+      "idea_en": "EdgeRefine ranks noisy edges using Jaccard-based existence probabilities, then controls true/false-edge sampling and sparsity to preserve graph utility under edge local DP.",
+      "idea_zh": "EdgeRefine 以基于 Jaccard 的存在概率对含噪边排序，再控制真伪边采样比例及稀疏度，在边级本地差分隐私下保留图效用。",
+      "paper": "https://doi.org/10.1145/3830454.3832750",
+      "arxiv": "https://arxiv.org/abs/2607.08659",
+      "code": "https://github.com/Liumz-1/EdgeRefine-open",
+      "evidence": "https://www.sigsac.org/ccs/CCS2026/program/schedule.html"
+    },
+    {
+      "title": "G-Fence: Secure, Efficient, and Differentially Private Graph Neural Network Training over Federated Graphs",
+      "authors": [
+        "Shuangqing Xu",
+        "Yifeng Zheng",
+        "Zhongyun Hua",
+        "Haibo Hu"
+      ],
+      "status": "official",
+      "topic": "private-learning",
+      "tag": "G-Fence",
+      "idea_en": "G-Fence avoids iterative embedding exchange and combines secure subgraph-topology sharing, secure noise sampling and integrity checks for edge-DP federated GNN training.",
+      "idea_zh": "G-Fence 避免迭代交换节点嵌入，结合安全子图拓扑共享、安全噪声采样及完整性检查，实现边级差分隐私的联邦 GNN 训练。",
+      "paper": "https://doi.org/10.1145/3830454.3846547",
+      "code": "https://github.com/Shuangqing-Xu/G-Fence",
+      "evidence": "https://www.sigsac.org/ccs/CCS2026/program/schedule.html"
+    },
+    {
+      "title": "Hitchhiking on Inherent Randomness: Diffusion-based Graph Generation under Differential Privacy",
+      "authors": [
+        "Renxuan Hou",
+        "Qingqing Ye",
+        "Lyu Xu",
+        "Xun Ran",
+        "Haibo Hu"
+      ],
+      "status": "official",
+      "topic": "private-learning",
+      "tag": "Drip",
+      "idea_en": "Drip combines diffusion randomness with injected DP noise in its privacy accounting and prunes parameter choices in two stages to generate synthetic graphs under edge DP.",
+      "idea_zh": "Drip 在隐私核算中结合扩散过程的随机性与额外差分隐私噪声，并以两阶段参数剪枝，在边级差分隐私下生成合成图。",
+      "paper": "https://doi.org/10.1145/3830454.3832628",
+      "evidence": "https://www.sigsac.org/ccs/CCS2026/program/schedule.html"
+    },
+    {
+      "title": "Towards Effective and Stealthy Data Poisoning Attacks to Locally Differentially Private Triangle Counting Protocols",
+      "authors": [
+        "Xinyu Li",
+        "Xuebin Ren",
+        "Shusen Yang",
+        "Cong Zhao"
+      ],
+      "status": "official",
+      "topic": "adv-attack",
+      "idea_en": "The attack drives LDP triangle-count estimates to a chosen target while enforcing per-user cross-round and group-level consistency constraints to evade detection.",
+      "idea_zh": "该攻击在满足单用户跨轮报告及群体统计一致性约束的同时，将本地差分隐私三角计数估计操纵至指定目标，以规避检测。",
+      "paper": "https://doi.org/10.1145/3830454.3832665",
+      "evidence": "https://www.sigsac.org/ccs/CCS2026/program/schedule.html"
+    }
+  ]
+}

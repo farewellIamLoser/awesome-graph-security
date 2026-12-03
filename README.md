@@ -10,7 +10,7 @@
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/stargazers"><img src="https://img.shields.io/github/stars/farewellIamLoser/awesome-graph-security?style=flat&color=yellow" alt="Stars"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/commits/main"><img src="https://img.shields.io/github/last-commit/farewellIamLoser/awesome-graph-security?style=flat" alt="Last commit"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat" alt="PRs welcome"></a>
-    <img src="https://img.shields.io/badge/papers-145-blue?style=flat" alt="Papers">
+    <img src="https://img.shields.io/badge/papers-150-blue?style=flat" alt="Papers">
   </p>
 </div>
 
@@ -44,6 +44,7 @@
 <details open>
 <summary><h3 id="update-log">📢 Update Log (Beijing Time, UTC+8)</h3></summary>
 
+- 2026-12-03 15:28 · Added CCS 2026 (5 papers)
 - 2026-12-03 04:55 · Added NeurIPS 2026 (28 papers)
 - 2026-12-03 04:51 · Added ICML 2026 (16 papers)
 - 2026-12-03 04:51 · Added ICML 2025 (15 papers)
@@ -104,13 +105,13 @@
 |  | EMNLP — <sub>Conference on Empirical Methods in Natural Language Processing</sub> | — | — | — |
 | Security &amp; Privacy | S&amp;P — <sub>IEEE Symposium on Security and Privacy</sub> | 1 | 3 | — |
 |  | USENIX Sec — <sub>USENIX Security Symposium</sub> | 3 | 5 | — |
-|  | CCS — <sub>ACM SIGSAC Conference on Computer and Communications Security</sub> | 6 | — | — |
+|  | CCS — <sub>ACM SIGSAC Conference on Computer and Communications Security</sub> | 6 | 5 | — |
 |  | NDSS — <sub>Network and Distributed System Security Symposium</sub> | 1 | 3 | — |
 |  | PoPETs — <sub>Proceedings on Privacy Enhancing Technologies</sub> | — | — | — |
 | Databases | SIGMOD — <sub>ACM SIGMOD International Conference on Management of Data</sub> | — | — | — |
 |  | VLDB — <sub>Proceedings of the VLDB Endowment (PVLDB)</sub> | — | — | — |
 |  | ICDE — <sub>IEEE International Conference on Data Engineering</sub> | — | — | — |
-| **Total** | **145** | 81 | 64 | 0 |
+| **Total** | **150** | 81 | 69 | 0 |
 
 `—` = not yet included or not yet announced; `0` = checked, no matching papers.
 
@@ -119,7 +120,7 @@
 
 
 <details open>
-<summary><h2 id="adv-attack">⚔️ Adversarial Attacks (Evasion &amp; Poisoning) (17)</h2></summary>
+<summary><h2 id="adv-attack">⚔️ Adversarial Attacks (Evasion &amp; Poisoning) (18)</h2></summary>
 
 | **Pub.** | **Title** | **Key Idea** | **Links** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
@@ -134,6 +135,7 @@
 | NeurIPS<br><sup>2026</sup> | When Graph Anomalies Learn to Hide: Test-Time Cloaking in Graph-Level Anomaly Detection `SGC / AST` <br> <sup><sub>*Jinyu Cai, Glynnis Lim, See-Kiong Ng*</sub></sup> | Minimizes graph anomaly scores through budgeted graph edits, then defends detectors with adversarial local score regularization on normal training graphs. | [Paper](https://openreview.net/forum?id=0IiGVatU7k) |
 | NeurIPS<br><sup>2026</sup> | Who Watches the Watchers? Semantically-Constrained Reinforcement Learning for Red-Teaming Provenance Intrusion Detectors `ProvRT` <br> <sup><sub>*Brayden Killeen, Derui Wang, Nasrin Sohrabi, Qin Wang, Zahir Tari, Minhui Xue*</sub></sup> | Learns semantically constrained graph-edit chains with a recurrent RL policy that models multi-step message passing to evade provenance-graph intrusion detectors. | [Paper](https://openreview.net/forum?id=7lUWeTEm0T) |
 | S&amp;P<br><sup>2026</sup> | A Context Is Worth a Thousand Lies: Evading Intrusion Detectors via Intelligent Context Distortion `Contorter` <br> <sup><sub>*Magdy Nasr, Vansh Rastogi, Azadeh Tabiban*</sub></sup> | Contorter selects benign same-type nodes with similar learned contexts and replicates their edges around malicious nodes to shift embeddings and evade provenance-graph detectors. | [Paper](https://doi.org/10.1109/sp63933.2026.00202)\|[Code](https://github.com/focusResearchLab/Contorter) |
+| CCS<br><sup>2026</sup> | Towards Effective and Stealthy Data Poisoning Attacks to Locally Differentially Private Triangle Counting Protocols <br> <sup><sub>*Xinyu Li, Xuebin Ren, Shusen Yang, Cong Zhao*</sub></sup> | The attack drives LDP triangle-count estimates to a chosen target while enforcing per-user cross-round and group-level consistency constraints to evade detection. | [Paper](https://doi.org/10.1145/3830454.3832665) |
 | ICLR<br><sup>2025</sup> | GOttack: Universal Adversarial Attacks on Graph Neural Networks via Graph Orbits Learning `GOttack` <br> <sup><sub>*Zulfikar Alom, Tran Gia Bao Ngo, Murat Kantarcioglu, Cuneyt Akcora*</sub></sup> | GOttack exploits graph-orbit topology to select subtle structural modifications that cause GNNs to misclassify target nodes. | [Paper](https://openreview.net/forum?id=YbURbViE7l)\|[Code](https://github.com/cakcora/GOttack) |
 | ICML<br><sup>2025</sup> | HyperNear: Unnoticeable Node Injection Attacks on Hypergraph Neural Networks `HyperNear` <br> <sup><sub>*Tingyi Cai, Yunliang Jiang, Ming Li, Lu Bai, Changqin Huang, Yi Wang*</sub></sup> | HyperNear injects adversarial nodes into hypergraphs while preserving homophily, jointly optimizing attack effectiveness and the stealth of structural changes against HNNs. | [Paper](https://proceedings.mlr.press/v267/cai25b.html)\|[Code](https://github.com/ca1man-2022/HyperNear) |
 | ICML<br><sup>2025</sup> | MemFreezing: A Novel Adversarial Attack on Temporal Graph Neural Networks under Limited Future Knowledge `MemFreezing` <br> <sup><sub>*Yue Dai, Liang Liu, Xulong Tang, Youtao Zhang, Jun Yang*</sub></sup> | MemFreezing injects fake nodes or edges that freeze temporal GNN memories, reducing responsiveness to future events and spreading persistent disruption through neighbors. | [Paper](https://proceedings.mlr.press/v267/dai25j.html) |
@@ -181,12 +183,13 @@
 
 
 <details open>
-<summary><h2 id="certified">📐 Certified Robustness (6)</h2></summary>
+<summary><h2 id="certified">📐 Certified Robustness (7)</h2></summary>
 
 | **Pub.** | **Title** | **Key Idea** | **Links** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
 | ICML<br><sup>2026</sup> | Certifying Graph Neural Networks Against Label and Structure Poisoning `ST-GPA` <br> <sup><sub>*Lukas Gosch, Xichuan Chen, Yan Scholten, Stephan Günnemann*</sub></sup> | ST-GPA enriches sparse graph partitions with self-trained pseudo-labels and synthetic edges, then aggregates partition predictions to certify label and structure poisoning robustness. | [Paper](https://proceedings.mlr.press/v306/gosch26a.html)\|[arXiv](https://arxiv.org/abs/2611.03350)\|[Code](https://github.com/p-CXTN/ST-GPA) |
 | NeurIPS<br><sup>2026</sup> | Joint Certification for Attributed Graphs: Beyond Topology-Only Robustness <br> <sup><sub>*Blaise Delattre, Hengyu WU, Wei Yang Bryan Lim, Yang Cao*</sub></sup> | Couples edge randomized smoothing with continuous-feature smoothing and Neyman-Pearson optimization to certify GNN predictions against joint edge flips and feature changes. | [Paper](https://openreview.net/forum?id=RhmrtYOQxz)\|[Code](https://github.com/tdsai-lab/hybrid-rs-graph) |
+| CCS<br><sup>2026</sup> | AuditVotes: Elevating Provable Defense for GNNs with Efficient Augmentation and Conditional Smoothing `AuditVotes` <br> <sup><sub>*Yuni Lai, Yulin Zhu, Yixuan Sun, Yulun Wu, Bin Xiao, Gaolei Li, et al.*</sub></sup> | AuditVotes denoises randomized graphs by rewiring and filters low-confidence smoothing votes while preserving certified robustness under arbitrary filtering functions. | [Paper](https://doi.org/10.1145/3830454.3832651)\|[arXiv](https://arxiv.org/abs/2503.22998)\|[Code](https://github.com/Yuni-Lai/AuditVotes-Certified-Robustness) |
 | ICLR<br><sup>2025</sup> | Exact Certification of (Graph) Neural Networks Against Label Poisoning <br> <sup><sub>*Mahalakshmi Sabanayagam, Lukas Gosch, Stephan Günnemann, Debarghya Ghoshdastidar*</sub></sup> | An NTK model of wide-network training converts label-flipping bilevel optimization into a MILP, yielding exact individual and collective GNN robustness certificates. | [Paper](https://openreview.net/forum?id=d9aWa875kj)\|[arXiv](https://arxiv.org/abs/2412.00537)\|[Code](https://github.com/saper0/qpcert) |
 | ICLR<br><sup>2025</sup> | Provably Robust Explainable Graph Neural Networks against Graph Perturbation Attacks `XGNNCert` <br> <sup><sub>*Jiate Li, Meng Pang, Yun Dong, Jinyuan Jia, Binghui Wang*</sub></sup> | XGNNCert hashes edges into hybrid subgraphs and aggregates GNN predictions and explanations by voting, bounding how many edge changes can alter the output. | [Paper](https://openreview.net/forum?id=iFK0xoceR0)\|[arXiv](https://arxiv.org/abs/2502.04224)\|[Code](https://github.com/JetRichardLee/XGNNCert) |
 | NeurIPS<br><sup>2025</sup> | Improved Robust Estimation for Erdős-Rényi Graphs: The Sparse Regime and Optimal Breakdown Point <br> <sup><sub>*Hongjie Chen, Jingqiu Ding, Yiding Hua, Stefan Tiegel*</sub></sup> | Sum-of-squares certificates enable near-optimal edge-density estimation in sparse Erdős–Rényi graphs despite adversarial edge changes incident to a fraction of nodes. | [Paper](https://proceedings.neurips.cc/paper_files/paper/2025/hash/b9f14874e61ff77e7bd71f6877c9be89-Abstract-Conference.html)\|[arXiv](https://arxiv.org/abs/2503.03923) |
@@ -256,7 +259,7 @@
 
 
 <details open>
-<summary><h2 id="private-learning">🔐 Differential Privacy, Federated &amp; Private Graph Analytics (64)</h2></summary>
+<summary><h2 id="private-learning">🔐 Differential Privacy, Federated &amp; Private Graph Analytics (67)</h2></summary>
 
 | **Pub.** | **Title** | **Key Idea** | **Links** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
@@ -281,6 +284,9 @@
 | NeurIPS<br><sup>2026</sup> | One-Shot Federated Graph Learning via High-Fidelity Proxies and Transferability-Guided Collaboration `FedHFT` <br> <sup><sub>*Jia Jiang, Zihan Tan, Wenke Huang, Bin Yang, Mang Ye*</sub></sup> | Refines shareable graph proxies to preserve local topology and semantics, then personalizes one-shot federation using estimated cross-client transferability. | [Paper](https://openreview.net/forum?id=LEYRzmVnb3)\|[arXiv](https://arxiv.org/abs/2611.12131)\|[Code](https://github.com/Jumpy-Juice/FedHFT) |
 | NeurIPS<br><sup>2026</sup> | Publishing Below-Threshold Triangle Counts under Local Weight Differential Privacy <br> <sup><sub>*Kevin Pfisterer, Quentin Hillebrand, Vorapong Suppakitpaisarn*</sub></sup> | Uses public topology in a two-round local weight-DP protocol to count below-threshold triangles, reducing covariance and computing smooth sensitivity efficiently. | [Paper](https://openreview.net/forum?id=ocQWtpw7Ib)\|[arXiv](https://arxiv.org/abs/2601.01710) |
 | USENIX Sec<br><sup>2026</sup> | CTA: Clip-then-Aggregate, a Differentially Private Learning Algorithm for Graph Data `CTA` <br> <sup><sub>*Jianxin Wei*</sub></sup> | CTA clips node embeddings before forward aggregation and separately bounds backward gradient components, tightening sensitivity for differentially private end-to-end graph learning. | [Paper](https://www.usenix.org/conference/usenixsecurity26/presentation/wei-jianxin)\|[Code](https://doi.org/10.5281/zenodo.20416326) |
+| CCS<br><sup>2026</sup> | EdgeRefine: Privacy-Utility Balance for Graphs via Jaccard Sampling under Edge Differential Privacy `EdgeRefine` <br> <sup><sub>*Wenxiu Ding, Muzhi Liu, Zheng Yan, Mingjun Wang, Yifan Zhao, Qiao Liu*</sub></sup> | EdgeRefine ranks noisy edges using Jaccard-based existence probabilities, then controls true/false-edge sampling and sparsity to preserve graph utility under edge local DP. | [Paper](https://doi.org/10.1145/3830454.3832750)\|[arXiv](https://arxiv.org/abs/2607.08659)\|[Code](https://github.com/Liumz-1/EdgeRefine-open) |
+| CCS<br><sup>2026</sup> | G-Fence: Secure, Efficient, and Differentially Private Graph Neural Network Training over Federated Graphs `G-Fence` <br> <sup><sub>*Shuangqing Xu, Yifeng Zheng, Zhongyun Hua, Haibo Hu*</sub></sup> | G-Fence avoids iterative embedding exchange and combines secure subgraph-topology sharing, secure noise sampling and integrity checks for edge-DP federated GNN training. | [Paper](https://doi.org/10.1145/3830454.3846547)\|[Code](https://github.com/Shuangqing-Xu/G-Fence) |
+| CCS<br><sup>2026</sup> | Hitchhiking on Inherent Randomness: Diffusion-based Graph Generation under Differential Privacy `Drip` <br> <sup><sub>*Renxuan Hou, Qingqing Ye, Lyu Xu, Xun Ran, Haibo Hu*</sub></sup> | Drip combines diffusion randomness with injected DP noise in its privacy accounting and prunes parameter choices in two stages to generate synthetic graphs under edge DP. | [Paper](https://doi.org/10.1145/3830454.3832628) |
 | NDSS<br><sup>2026</sup> | Convergent Privacy Framework for Multi-layer GNNs through Contractive Message Passing `CARIBOU` <br> <sup><sub>*Yu Zheng, Chenang Li, Zhou Li, Qingsong Wang*</sub></sup> | CARIBOU uses contractive graph layers and privacy amplification during noisy message passing so multi-layer GNN privacy costs converge rather than grow linearly with depth. | [Paper](https://www.ndss-symposium.org/ndss-paper/convergent-privacy-framework-for-multi-layer-gnns-through-contractive-message-passing/)\|[arXiv](https://arxiv.org/abs/2506.22727)\|[Code](https://github.com/yuzhengcuhk/caribou-public) |
 | NDSS<br><sup>2026</sup> | Entente: Cross-silo Intrusion Detection on Network Log Graphs with Federated Learning `ENTENTE` <br> <sup><sub>*Jiacen Xu, Chenang Li, Yu Zheng, Zhou Li*</sub></sup> | ENTENTE combines reference-graph synthesis, graph sketching and adaptive contribution scaling to train cross-silo GNNs without centralizing logs while limiting poisoning. | [Paper](https://www.ndss-symposium.org/ndss-paper/entente-cross-silo-intrusion-detection-on-network-log-graphs-with-federated-learning/)\|[arXiv](https://arxiv.org/abs/2503.14284)\|[Code](https://github.com/uci-dsp-lab/ENTENTE) |
 | NDSS<br><sup>2026</sup> | PACS: Privacy-Preserving Attribute-Driven Community Search over Attributed Graphs `PACS` <br> <sup><sub>*Fangyuan Sun, Yaxi Yang, Jia Yu, Jianying Zhou*</sub></sup> | PACS uses an inner-product-encrypted community index to score encrypted attributes and a BGN-encrypted edge table to retrieve communities without exposing graph structure or search results. | [Paper](https://www.ndss-symposium.org/ndss-paper/pacs-privacy-preserving-attribute-driven-community-search-over-attributed-graphs/)\|[Code](https://github.com/sakurasfy/PACS) |
