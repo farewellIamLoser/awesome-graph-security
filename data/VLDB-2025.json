@@ -1,0 +1,176 @@
+{
+  "venue": "VLDB",
+  "year": 2025,
+  "edition": "VLDB 2025 (PVLDB Volume 18), London",
+  "checked_on": "2026-12-02",
+  "sources": [
+    "https://www.vldb.org/pvldb/volumes/18/",
+    "https://www.vldb.org/pvldb/vol18/FrontMatterVol18No5.pdf",
+    "https://www.vldb.org/pvldb/vol18/FrontMatterVol18No11.pdf",
+    "https://www.vldb.org/pvldb/vol18/FrontMatterVol18No12.pdf",
+    "https://www.vldb.org/pvldb/vol18/FrontMatterVol18No13.pdf",
+    "https://www.vldb.org/pvldb/vol18/p1305-li.pdf",
+    "https://www.vldb.org/pvldb/vol18/p3382-xu.pdf",
+    "https://www.vldb.org/pvldb/vol18/p3601-fan.pdf",
+    "https://www.vldb.org/pvldb/vol18/p4199-mundra.pdf",
+    "https://www.vldb.org/pvldb/vol18/p4214-li.pdf",
+    "https://www.vldb.org/pvldb/vol18/p4602-zhou.pdf",
+    "https://www.vldb.org/pvldb/vol18/p4682-zheng.pdf",
+    "https://api.crossref.org/works/10.14778/3718057.3718061",
+    "https://api.crossref.org/works/10.14778/3748191.3748202",
+    "https://api.crossref.org/works/10.14778/3748191.3748218",
+    "https://api.crossref.org/works/10.14778/3749646.3749687",
+    "https://api.crossref.org/works/10.14778/3749646.3749688",
+    "https://api.crossref.org/works/10.14778/3749646.3749716",
+    "https://api.crossref.org/works/10.14778/3749646.3749722"
+  ],
+  "notes": "Enumerated all 13 issues of PVLDB Volume 18 (496 entries: 483 non-front-matter items). The London main-paper list has 388 papers: 354 Research papers in issues 1–11 and 34 Industrial papers in issue 12; demos, tutorials, panels and invited/award/keynote contributions are excluded. Issue 13 explicitly belongs to VLDB 2026 Boston (16 research papers plus one erratum); it was also screened and is preserved in supplementary volume-wide coverage files. Screened all 483 available publisher abstracts, repairing two placeholder abstracts from official PDFs. Reviewed 70 broad title+abstract keyword hits plus 47 supplemental title-review cases (117 total, 101 London main papers); seven are included, all private-learning. OpenFGL is included under the explicit all-FGL exception. Pistis is classified as private graph analytics because its ownership preservation is cryptographic access control and verifiable encrypted KG querying, not watermarking. All seven code repositories returned HTTP 200; three arXiv versions were exact-title matched through the export API, and four successful searches had no matches. The web tool could not parse p4199-mundra.pdf, but urllib downloaded the official PDF with HTTP 200; its official volume abstract, publisher-deposited Crossref record and author-hosted paper were readable. No CAPTCHA or rate-limit response was encountered. See work/logs/VLDB-2025.md for scope decisions and validation.",
+  "papers": [
+    {
+      "title": "OpenFGL: A Comprehensive Benchmark for Federated Graph Learning",
+      "authors": [
+        "Xunkai Li",
+        "Yinlin Zhu",
+        "Boyang Pang",
+        "Guochen Yan",
+        "Yeyu Yan",
+        "Zening Li",
+        "Zhengyu Wu",
+        "Wentao Zhang",
+        "Rong-Hua Li",
+        "Guoren Wang"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "private-learning",
+      "idea_en": "OpenFGL standardizes Graph-FL and Subgraph-FL evaluation with 42 graph datasets, eight federated data simulations, five tasks and a unified API for 18 algorithms.",
+      "idea_zh": "OpenFGL 以 42 个图数据集、八种联邦数据模拟、五类任务和集成 18 种算法的统一接口，规范 Graph-FL 与 Subgraph-FL 的评测。",
+      "paper": "https://www.vldb.org/pvldb/vol18/p1305-li.pdf",
+      "code": "https://github.com/xkLi-Allen/OpenFGL",
+      "evidence": "https://www.vldb.org/pvldb/volumes/18/",
+      "tag": "OpenFGL",
+      "arxiv": "https://arxiv.org/abs/2408.16288"
+    },
+    {
+      "title": "Sectric: Towards Accurate, Privacy-preserving and Efficient Triangle Counting",
+      "authors": [
+        "Minze Xu",
+        "Zhentai Xie",
+        "Zhibin Wang",
+        "Guangzhan Wang",
+        "Longbin Lai",
+        "Yuan Zhang",
+        "Chen Tian",
+        "Sheng Zhong"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "private-learning",
+      "idea_en": "Sectric represents neighborhoods as sets and uses server-aided cryptographic triangle counting with DP noise to match central-DP accuracy without a trusted server.",
+      "idea_zh": "Sectric 将邻域表示为集合，通过服务器辅助的密码学三角形计数与差分隐私噪声，在无需可信服务器的情况下达到中心化差分隐私的精度。",
+      "paper": "https://www.vldb.org/pvldb/vol18/p3382-xu.pdf",
+      "code": "https://github.com/zhentaixie/Sectric",
+      "evidence": "https://www.vldb.org/pvldb/volumes/18/",
+      "tag": "Sectric"
+    },
+    {
+      "title": "GORAM: Graph-oriented ORAM for Efficient Ego-centric Queries on Federated Graphs",
+      "authors": [
+        "Xiaoyu Fan",
+        "Kun Chen",
+        "Jiping Yu",
+        "Xiaowei Zhu",
+        "Yunyi Chen",
+        "Huanchen Zhang",
+        "Wei Xu"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "private-learning",
+      "idea_en": "GORAM partitions federated graphs and accesses one partition through an ORAM-inspired index under secure multiparty computation, hiding graph contents and query keys.",
+      "idea_zh": "GORAM 对联邦图分区，在安全多方计算下通过受 ORAM 启发的索引仅访问一个分区，从而隐藏图内容与查询键。",
+      "paper": "https://www.vldb.org/pvldb/vol18/p3601-fan.pdf",
+      "code": "https://github.com/Fannxy/GORAM-ABY3",
+      "evidence": "https://www.vldb.org/pvldb/volumes/18/",
+      "tag": "GORAM",
+      "arxiv": "https://arxiv.org/abs/2410.02234"
+    },
+    {
+      "title": "Practical and Accurate Local Edge Differentially Private Graph Algorithms",
+      "authors": [
+        "Pranay Mundra",
+        "Charalampos Papamanthou",
+        "Julian Shun",
+        "Quanquan C. Liu"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "private-learning",
+      "idea_en": "Private degree bounds and low-out-degree orientations reduce noise in local edge-DP k-core decomposition and triangle counting, with error tied to degree and degeneracy.",
+      "idea_zh": "通过隐私度数界与低出度定向，降低局部边差分隐私下 k-core 分解及三角形计数的噪声，使误差依赖度数和退化度。",
+      "paper": "https://www.vldb.org/pvldb/vol18/p4199-mundra.pdf",
+      "code": "https://github.com/mundrapranay/DistributedLEDPGraphAlgos",
+      "evidence": "https://www.vldb.org/pvldb/volumes/18/",
+      "arxiv": "https://arxiv.org/abs/2506.20828"
+    },
+    {
+      "title": "Continuous Publication of Weighted Graphs with Local Differential Privacy",
+      "authors": [
+        "Wen Xu",
+        "Pengpeng Qiao",
+        "Shang Liu",
+        "Zhirun Zheng",
+        "Yang Cao",
+        "Zhetao Li"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "private-learning",
+      "idea_en": "WGT-LDP combines population-split sampling, weight-range estimation and noisy aggregate collection to synthesize weighted graph snapshots under w-event edge-weight local DP.",
+      "idea_zh": "WGT-LDP 结合群体划分采样、权重范围估计与加噪聚合信息收集，在 w-event 边权重局部差分隐私下持续合成加权图快照。",
+      "paper": "https://www.vldb.org/pvldb/vol18/p4214-li.pdf",
+      "code": "https://github.com/xuwen22/WGT-LDP",
+      "evidence": "https://www.vldb.org/pvldb/volumes/18/",
+      "tag": "WGT-LDP"
+    },
+    {
+      "title": "Pistis: A Decentralized Knowledge Graph Platform Enabling Ownership-Preserving SPARQL Querying",
+      "authors": [
+        "Enyuan Zhou",
+        "Song Guo",
+        "Zicong Hong",
+        "Christian S. Jensen",
+        "Yang Xiao",
+        "Jinwen Liang",
+        "Dalin Zhang"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "private-learning",
+      "idea_en": "Pistis combines owner-managed encryption with a secret-shared authenticated index and collaborative verification to return verifiable SPARQL results over multi-owner encrypted KGs.",
+      "idea_zh": "Pistis 将所有者管理的加密、基于秘密共享的认证索引和协作验证结合，为多所有者的加密知识图谱提供可验证的 SPARQL 查询结果。",
+      "paper": "https://www.vldb.org/pvldb/vol18/p4602-zhou.pdf",
+      "code": "https://github.com/garlicZhou/Pistis",
+      "evidence": "https://www.vldb.org/pvldb/volumes/18/",
+      "tag": "Pistis"
+    },
+    {
+      "title": "PrivAGM: Secure Construction of Differentially Private Directed Attributed Graph Models on Decentralized Social Graphs",
+      "authors": [
+        "Songlei Wang",
+        "Yifeng Zheng",
+        "Xiaohua Jia",
+        "Haibo Hu"
+      ],
+      "status": "official",
+      "track": "Research",
+      "topic": "private-learning",
+      "idea_en": "PrivAGM combines differential privacy, secure multiparty computation and generative graph modeling to synthesize directed attributed social graphs from decentralized local views.",
+      "idea_zh": "PrivAGM 结合差分隐私、安全多方计算和生成式图建模，从分散的局部视图中合成保留边方向及属性关联的有向属性社交图。",
+      "paper": "https://www.vldb.org/pvldb/vol18/p4682-zheng.pdf",
+      "code": "https://github.com/songleiW/PrivAGM",
+      "evidence": "https://www.vldb.org/pvldb/volumes/18/",
+      "tag": "PrivAGM"
+    }
+  ]
+}

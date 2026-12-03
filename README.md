@@ -10,7 +10,7 @@
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/stargazers"><img src="https://img.shields.io/github/stars/farewellIamLoser/awesome-graph-security?style=flat&color=yellow" alt="Stars"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/commits/main"><img src="https://img.shields.io/github/last-commit/farewellIamLoser/awesome-graph-security?style=flat" alt="Last commit"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat" alt="PRs welcome"></a>
-    <img src="https://img.shields.io/badge/papers-150-blue?style=flat" alt="Papers">
+    <img src="https://img.shields.io/badge/papers-157-blue?style=flat" alt="Papers">
   </p>
 </div>
 
@@ -44,6 +44,7 @@
 <details open>
 <summary><h3 id="update-log">📢 Update Log (Beijing Time, UTC+8)</h3></summary>
 
+- 2026-12-03 15:30 · Added VLDB 2025 (7 papers)
 - 2026-12-03 15:28 · Added CCS 2026 (5 papers)
 - 2026-12-03 04:55 · Added NeurIPS 2026 (28 papers)
 - 2026-12-03 04:51 · Added ICML 2026 (16 papers)
@@ -109,9 +110,9 @@
 |  | NDSS — <sub>Network and Distributed System Security Symposium</sub> | 1 | 3 | — |
 |  | PoPETs — <sub>Proceedings on Privacy Enhancing Technologies</sub> | — | — | — |
 | Databases | SIGMOD — <sub>ACM SIGMOD International Conference on Management of Data</sub> | — | — | — |
-|  | VLDB — <sub>Proceedings of the VLDB Endowment (PVLDB)</sub> | — | — | — |
+|  | VLDB — <sub>Proceedings of the VLDB Endowment (PVLDB)</sub> | 7 | — | — |
 |  | ICDE — <sub>IEEE International Conference on Data Engineering</sub> | — | — | — |
-| **Total** | **150** | 81 | 69 | 0 |
+| **Total** | **157** | 88 | 69 | 0 |
 
 `—` = not yet included or not yet announced; `0` = checked, no matching papers.
 
@@ -259,7 +260,7 @@
 
 
 <details open>
-<summary><h2 id="private-learning">🔐 Differential Privacy, Federated &amp; Private Graph Analytics (67)</h2></summary>
+<summary><h2 id="private-learning">🔐 Differential Privacy, Federated &amp; Private Graph Analytics (74)</h2></summary>
 
 | **Pub.** | **Title** | **Key Idea** | **Links** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
@@ -330,6 +331,13 @@
 | CCS<br><sup>2025</sup> | CryptGNN: Enabling Secure Inference for Graph Neural Networks `CryptGNN` <br> <sup><sub>*Pritam Sen, Yao Ma, Cristian Borcea*</sub></sup> | CryptGNN secures GNN message passing and feature transformations with distributed MPC, hiding graph structure, node features and model weights even if all but one cloud party collude. | [Paper](https://doi.org/10.1145/3719027.3765232)\|[arXiv](https://arxiv.org/abs/2509.09107)\|[Code](https://zenodo.org/records/17169228) |
 | CCS<br><sup>2025</sup> | RingSG: Optimal Secure Vertex-Centric Computation for Collaborative Graph Processing `RingSG` <br> <sup><sub>*Zhenhua Zou, Zhuotao Liu, Jinyong Shan, Qi Li, Ke Xu, Mingwei Xu*</sub></sup> | RingSG partitions private vertex-centric graph computation into rings of parallel, non-overlapping MPC tasks, using share conversion and oblivious group aggregation to reduce cost. | [Paper](https://doi.org/10.1145/3719027.3744824)\|[Code](https://github.com/CBackyx/RingSG) |
 | CCS<br><sup>2025</sup> | Safeguarding Graph Neural Networks against Topology Inference Attacks `PGR` <br> <sup><sub>*Jie Fu, Yuan Hong, Zhili Chen, Wendy Hui Wang*</sub></sup> | PGR jointly updates a GNN and a synthetic training graph through bi-level meta-gradient optimization to reduce topology reconstruction from black-box model access. | [Paper](https://doi.org/10.1145/3719027.3765173)\|[arXiv](https://arxiv.org/abs/2509.05429)\|[Code](https://github.com/JeffffffFu/PGR) |
+| VLDB<br><sup>2025</sup> | Continuous Publication of Weighted Graphs with Local Differential Privacy `WGT-LDP` <br> <sup><sub>*Wen Xu, Pengpeng Qiao, Shang Liu, Zhirun Zheng, Yang Cao, Zhetao Li*</sub></sup> | WGT-LDP combines population-split sampling, weight-range estimation and noisy aggregate collection to synthesize weighted graph snapshots under w-event edge-weight local DP. | [Paper](https://www.vldb.org/pvldb/vol18/p4214-li.pdf)\|[Code](https://github.com/xuwen22/WGT-LDP) |
+| VLDB<br><sup>2025</sup> | GORAM: Graph-oriented ORAM for Efficient Ego-centric Queries on Federated Graphs `GORAM` <br> <sup><sub>*Xiaoyu Fan, Kun Chen, Jiping Yu, Xiaowei Zhu, Yunyi Chen, Huanchen Zhang, et al.*</sub></sup> | GORAM partitions federated graphs and accesses one partition through an ORAM-inspired index under secure multiparty computation, hiding graph contents and query keys. | [Paper](https://www.vldb.org/pvldb/vol18/p3601-fan.pdf)\|[arXiv](https://arxiv.org/abs/2410.02234)\|[Code](https://github.com/Fannxy/GORAM-ABY3) |
+| VLDB<br><sup>2025</sup> | OpenFGL: A Comprehensive Benchmark for Federated Graph Learning `OpenFGL` <br> <sup><sub>*Xunkai Li, Yinlin Zhu, Boyang Pang, Guochen Yan, Yeyu Yan, Zening Li, et al.*</sub></sup> | OpenFGL standardizes Graph-FL and Subgraph-FL evaluation with 42 graph datasets, eight federated data simulations, five tasks and a unified API for 18 algorithms. | [Paper](https://www.vldb.org/pvldb/vol18/p1305-li.pdf)\|[arXiv](https://arxiv.org/abs/2408.16288)\|[Code](https://github.com/xkLi-Allen/OpenFGL) |
+| VLDB<br><sup>2025</sup> | Pistis: A Decentralized Knowledge Graph Platform Enabling Ownership-Preserving SPARQL Querying `Pistis` <br> <sup><sub>*Enyuan Zhou, Song Guo, Zicong Hong, Christian S. Jensen, Yang Xiao, Jinwen Liang, et al.*</sub></sup> | Pistis combines owner-managed encryption with a secret-shared authenticated index and collaborative verification to return verifiable SPARQL results over multi-owner encrypted KGs. | [Paper](https://www.vldb.org/pvldb/vol18/p4602-zhou.pdf)\|[Code](https://github.com/garlicZhou/Pistis) |
+| VLDB<br><sup>2025</sup> | Practical and Accurate Local Edge Differentially Private Graph Algorithms <br> <sup><sub>*Pranay Mundra, Charalampos Papamanthou, Julian Shun, Quanquan C. Liu*</sub></sup> | Private degree bounds and low-out-degree orientations reduce noise in local edge-DP k-core decomposition and triangle counting, with error tied to degree and degeneracy. | [Paper](https://www.vldb.org/pvldb/vol18/p4199-mundra.pdf)\|[arXiv](https://arxiv.org/abs/2506.20828)\|[Code](https://github.com/mundrapranay/DistributedLEDPGraphAlgos) |
+| VLDB<br><sup>2025</sup> | PrivAGM: Secure Construction of Differentially Private Directed Attributed Graph Models on Decentralized Social Graphs `PrivAGM` <br> <sup><sub>*Songlei Wang, Yifeng Zheng, Xiaohua Jia, Haibo Hu*</sub></sup> | PrivAGM combines differential privacy, secure multiparty computation and generative graph modeling to synthesize directed attributed social graphs from decentralized local views. | [Paper](https://www.vldb.org/pvldb/vol18/p4682-zheng.pdf)\|[Code](https://github.com/songleiW/PrivAGM) |
+| VLDB<br><sup>2025</sup> | Sectric: Towards Accurate, Privacy-preserving and Efficient Triangle Counting `Sectric` <br> <sup><sub>*Minze Xu, Zhentai Xie, Zhibin Wang, Guangzhan Wang, Longbin Lai, Yuan Zhang, et al.*</sub></sup> | Sectric represents neighborhoods as sets and uses server-aided cryptographic triangle counting with DP noise to match central-DP accuracy without a trusted server. | [Paper](https://www.vldb.org/pvldb/vol18/p3382-xu.pdf)\|[Code](https://github.com/zhentaixie/Sectric) |
 
 </details>
 

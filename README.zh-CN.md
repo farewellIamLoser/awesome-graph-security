@@ -11,7 +11,7 @@
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/stargazers"><img src="https://img.shields.io/github/stars/farewellIamLoser/awesome-graph-security?style=flat&color=yellow" alt="Stars"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/commits/main"><img src="https://img.shields.io/github/last-commit/farewellIamLoser/awesome-graph-security?style=flat" alt="Last commit"></a>
     <a href="https://github.com/farewellIamLoser/awesome-graph-security/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat" alt="PRs welcome"></a>
-    <img src="https://img.shields.io/badge/papers-150-blue?style=flat" alt="Papers">
+    <img src="https://img.shields.io/badge/papers-157-blue?style=flat" alt="Papers">
   </p>
 </div>
 
@@ -45,6 +45,7 @@
 <details open>
 <summary><h3 id="update-log">📢 更新日志（北京时间）</h3></summary>
 
+- 2026-12-03 15:30 · 新增 VLDB 2025（7 篇）
 - 2026-12-03 15:28 · 新增 CCS 2026（5 篇）
 - 2026-12-03 04:55 · 新增 NeurIPS 2026（28 篇）
 - 2026-12-03 04:51 · 新增 ICML 2026（16 篇）
@@ -110,9 +111,9 @@
 |  | NDSS — <sub>Network and Distributed System Security Symposium</sub> | 1 | 3 | — |
 |  | PoPETs — <sub>Proceedings on Privacy Enhancing Technologies</sub> | — | — | — |
 | 数据库 | SIGMOD — <sub>ACM SIGMOD International Conference on Management of Data</sub> | — | — | — |
-|  | VLDB — <sub>Proceedings of the VLDB Endowment (PVLDB)</sub> | — | — | — |
+|  | VLDB — <sub>Proceedings of the VLDB Endowment (PVLDB)</sub> | 7 | — | — |
 |  | ICDE — <sub>IEEE International Conference on Data Engineering</sub> | — | — | — |
-| **合计** | **150** | 81 | 69 | 0 |
+| **合计** | **157** | 88 | 69 | 0 |
 
 `—` = 尚未收录或尚未公布；`0` = 已核查，无相关论文。
 
@@ -260,7 +261,7 @@
 
 
 <details open>
-<summary><h2 id="private-learning">🔐 差分隐私、联邦图学习与隐私图分析 (67)</h2></summary>
+<summary><h2 id="private-learning">🔐 差分隐私、联邦图学习与隐私图分析 (74)</h2></summary>
 
 | **发表** | **标题** | **核心思路** | **链接** |
 | :------: | :----------------------------------------------------------- | :----------------------------------------- | :------: |
@@ -331,6 +332,13 @@
 | CCS<br><sup>2025</sup> | CryptGNN: Enabling Secure Inference for Graph Neural Networks `CryptGNN` <br> <sup><sub>*Pritam Sen, Yao Ma, Cristian Borcea*</sub></sup> | CryptGNN 以分布式多方安全计算保护 GNN 消息传递和特征变换，即使除一方外的云参与方均串谋，也能隐藏图结构、节点特征及模型权重。 | [论文](https://doi.org/10.1145/3719027.3765232)\|[arXiv](https://arxiv.org/abs/2509.09107)\|[代码](https://zenodo.org/records/17169228) |
 | CCS<br><sup>2025</sup> | RingSG: Optimal Secure Vertex-Centric Computation for Collaborative Graph Processing `RingSG` <br> <sup><sub>*Zhenhua Zou, Zhuotao Liu, Jinyong Shan, Qi Li, Ke Xu, Mingwei Xu*</sub></sup> | RingSG 将私有顶点中心图计算分为环状并行且互不重叠的多方安全计算任务，并以份额转换和不经意分组聚合降低开销。 | [论文](https://doi.org/10.1145/3719027.3744824)\|[代码](https://github.com/CBackyx/RingSG) |
 | CCS<br><sup>2025</sup> | Safeguarding Graph Neural Networks against Topology Inference Attacks `PGR` <br> <sup><sub>*Jie Fu, Yuan Hong, Zhili Chen, Wendy Hui Wang*</sub></sup> | PGR 通过双层元梯度优化联合更新 GNN 与合成训练图，降低黑盒模型访问导致的图拓扑重构泄露。 | [论文](https://doi.org/10.1145/3719027.3765173)\|[arXiv](https://arxiv.org/abs/2509.05429)\|[代码](https://github.com/JeffffffFu/PGR) |
+| VLDB<br><sup>2025</sup> | Continuous Publication of Weighted Graphs with Local Differential Privacy `WGT-LDP` <br> <sup><sub>*Wen Xu, Pengpeng Qiao, Shang Liu, Zhirun Zheng, Yang Cao, Zhetao Li*</sub></sup> | WGT-LDP 结合群体划分采样、权重范围估计与加噪聚合信息收集，在 w-event 边权重局部差分隐私下持续合成加权图快照。 | [论文](https://www.vldb.org/pvldb/vol18/p4214-li.pdf)\|[代码](https://github.com/xuwen22/WGT-LDP) |
+| VLDB<br><sup>2025</sup> | GORAM: Graph-oriented ORAM for Efficient Ego-centric Queries on Federated Graphs `GORAM` <br> <sup><sub>*Xiaoyu Fan, Kun Chen, Jiping Yu, Xiaowei Zhu, Yunyi Chen, Huanchen Zhang, et al.*</sub></sup> | GORAM 对联邦图分区，在安全多方计算下通过受 ORAM 启发的索引仅访问一个分区，从而隐藏图内容与查询键。 | [论文](https://www.vldb.org/pvldb/vol18/p3601-fan.pdf)\|[arXiv](https://arxiv.org/abs/2410.02234)\|[代码](https://github.com/Fannxy/GORAM-ABY3) |
+| VLDB<br><sup>2025</sup> | OpenFGL: A Comprehensive Benchmark for Federated Graph Learning `OpenFGL` <br> <sup><sub>*Xunkai Li, Yinlin Zhu, Boyang Pang, Guochen Yan, Yeyu Yan, Zening Li, et al.*</sub></sup> | OpenFGL 以 42 个图数据集、八种联邦数据模拟、五类任务和集成 18 种算法的统一接口，规范 Graph-FL 与 Subgraph-FL 的评测。 | [论文](https://www.vldb.org/pvldb/vol18/p1305-li.pdf)\|[arXiv](https://arxiv.org/abs/2408.16288)\|[代码](https://github.com/xkLi-Allen/OpenFGL) |
+| VLDB<br><sup>2025</sup> | Pistis: A Decentralized Knowledge Graph Platform Enabling Ownership-Preserving SPARQL Querying `Pistis` <br> <sup><sub>*Enyuan Zhou, Song Guo, Zicong Hong, Christian S. Jensen, Yang Xiao, Jinwen Liang, et al.*</sub></sup> | Pistis 将所有者管理的加密、基于秘密共享的认证索引和协作验证结合，为多所有者的加密知识图谱提供可验证的 SPARQL 查询结果。 | [论文](https://www.vldb.org/pvldb/vol18/p4602-zhou.pdf)\|[代码](https://github.com/garlicZhou/Pistis) |
+| VLDB<br><sup>2025</sup> | Practical and Accurate Local Edge Differentially Private Graph Algorithms <br> <sup><sub>*Pranay Mundra, Charalampos Papamanthou, Julian Shun, Quanquan C. Liu*</sub></sup> | 通过隐私度数界与低出度定向，降低局部边差分隐私下 k-core 分解及三角形计数的噪声，使误差依赖度数和退化度。 | [论文](https://www.vldb.org/pvldb/vol18/p4199-mundra.pdf)\|[arXiv](https://arxiv.org/abs/2506.20828)\|[代码](https://github.com/mundrapranay/DistributedLEDPGraphAlgos) |
+| VLDB<br><sup>2025</sup> | PrivAGM: Secure Construction of Differentially Private Directed Attributed Graph Models on Decentralized Social Graphs `PrivAGM` <br> <sup><sub>*Songlei Wang, Yifeng Zheng, Xiaohua Jia, Haibo Hu*</sub></sup> | PrivAGM 结合差分隐私、安全多方计算和生成式图建模，从分散的局部视图中合成保留边方向及属性关联的有向属性社交图。 | [论文](https://www.vldb.org/pvldb/vol18/p4682-zheng.pdf)\|[代码](https://github.com/songleiW/PrivAGM) |
+| VLDB<br><sup>2025</sup> | Sectric: Towards Accurate, Privacy-preserving and Efficient Triangle Counting `Sectric` <br> <sup><sub>*Minze Xu, Zhentai Xie, Zhibin Wang, Guangzhan Wang, Longbin Lai, Yuan Zhang, et al.*</sub></sup> | Sectric 将邻域表示为集合，通过服务器辅助的密码学三角形计数与差分隐私噪声，在无需可信服务器的情况下达到中心化差分隐私的精度。 | [论文](https://www.vldb.org/pvldb/vol18/p3382-xu.pdf)\|[代码](https://github.com/zhentaixie/Sectric) |
 
 </details>
 
